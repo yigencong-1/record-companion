@@ -16,7 +16,7 @@
 在仓库根目录运行，只做构建，无烧录步骤：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File local/engineering/electronics/s3-audio-validation/build.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File firmware/prototypes/s3-audio-validation/build.ps1
 ```
 
 脚本从IDF_PATH、IDF_TOOLS_PATH、IDF_PYTHON_ENV_PATH读取本机环境，或通过参数覆盖；干净 SDK 从 v5.5.2 提交 `30aaf645...` 及准确子模块提取。保持该目录以支持本次构建缓存，不移动运行文件。新环境按原型 README 安装同版 SDK。
@@ -24,7 +24,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File local/engineering/electr
 源码读错误回归：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding=[System.Text.Encoding]::UTF8; & $env:IDF_PYTHON_ENV_PATH/Scripts/python.exe 'local/engineering/electronics/s3-audio-validation/check-file-reader.py' --output-dir '<TASK_TEMP_DIRECTORY>/s3-audio-first-test/20261010/reader-regression'"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding=[System.Text.Encoding]::UTF8; & $env:IDF_PYTHON_ENV_PATH/Scripts/python.exe 'firmware/prototypes/s3-audio-validation/check-file-reader.py' --output-dir '<TASK_TEMP_DIRECTORY>/s3-audio-first-test/20261010/reader-regression'"
 ```
 
 最终构建日志 `<TASK_TEMP_DIRECTORY>/s3-audio-first-test/20261010/build-v2-final.log`，读错误回归输出 `reader-regression.txt`。原始长日志留在构建临时目录；脱敏后的阶段结论在原型 `evidence/2026-10-10.md`，不把本机路径带入公开工程。

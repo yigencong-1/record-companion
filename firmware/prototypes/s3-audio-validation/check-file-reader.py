@@ -86,7 +86,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=pathlib.Path, required=True)
     args = parser.parse_args()
-    project = pathlib.Path(__file__).resolve().parents[4]
+    project = pathlib.Path(__file__).resolve().parents[3]
     prototype = project / "firmware/prototypes/s3-audio-board"
     gcc = shutil.which("gcc")
     if not gcc:

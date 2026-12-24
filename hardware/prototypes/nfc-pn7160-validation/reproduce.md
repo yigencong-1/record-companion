@@ -58,11 +58,11 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEnc
 
 ```powershell
 
-powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; node .agents/skills/easyeda-api/scripts/native-client.mjs exec --session SESSION --file local/engineering/electronics/nfc-pn7160-validation/scripts/read_design_B.js --output <TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/B-recheck.json"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; node .agents/skills/easyeda-api/scripts/native-client.mjs exec --session SESSION --file hardware/prototypes/nfc-pn7160-validation/scripts/read_design_B.js --output <TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/B-recheck.json"
 
-powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; node .agents/skills/easyeda-api/scripts/native-client.mjs exec --session SESSION --file local/engineering/electronics/nfc-pn7160-validation/scripts/export_netlist_B.js --binary <TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/B-recheck.enet"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; node .agents/skills/easyeda-api/scripts/native-client.mjs exec --session SESSION --file hardware/prototypes/nfc-pn7160-validation/scripts/export_netlist_B.js --binary <TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/B-recheck.enet"
 
-powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; python -X utf8 local/engineering/electronics/nfc-pn7160-validation/scripts/check_netlist.py <TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/B-recheck.enet --output <TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/B-netlist-check.json"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; python -X utf8 hardware/prototypes/nfc-pn7160-validation/scripts/check_netlist.py <TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/B-recheck.enet --output <TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/B-netlist-check.json"
 
 ```
 
@@ -74,7 +74,7 @@ B版读回脚本读取器件/焊盘/原理图连线/PCB线段/过孔/铜面/源�
 
 ```powershell
 
-powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; node .agents/skills/easyeda-api/scripts/native-client.mjs exec --session SESSION --file local/engineering/electronics/nfc-pn7160-validation/scripts/export_schematic_png_B.js --binary <TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/B-schematic.zip"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; node .agents/skills/easyeda-api/scripts/native-client.mjs exec --session SESSION --file hardware/prototypes/nfc-pn7160-validation/scripts/export_schematic_png_B.js --binary <TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/B-schematic.zip"
 
 ```
 
@@ -90,7 +90,7 @@ PCB辅助图可脱离EDA，按B版保存读回中的板框、焊盘、线段、�
 
 ```powershell
 
-powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; python -X utf8 local/engineering/electronics/nfc-pn7160-validation/scripts/render_redesign_B.py"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; python -X utf8 hardware/prototypes/nfc-pn7160-validation/scripts/render_redesign_B.py"
 
 ```
 

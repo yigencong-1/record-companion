@@ -102,7 +102,7 @@ def main():
 '''
     assert '## 实际SW预览与原生装配' not in text
     readme.write_text(text+append,encoding='utf-8')
-    public=ROOT.parents[3]/'features/enclosure/README.md'
+    public=ROOT.parents[2]/'features/enclosure/README.md'
     assert public.suffix=='.md' and public.stat().st_size<65536
     text=public.read_text(encoding='utf-8')
     old='当前参数计划已生成，零件正在创建，尚未报装配验证完成。'

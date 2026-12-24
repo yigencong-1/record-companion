@@ -10,7 +10,7 @@ import pythoncom
 from win32com.client import VARIANT
 
 ROOT = Path(__file__).resolve().parent
-WORKSPACE = ROOT.parents[3]
+WORKSPACE = ROOT.parents[2]
 sys.path.insert(0, str(WORKSPACE / '.agents/skills/solidworks-automation/scripts'))
 sys.stdout.reconfigure(encoding='utf-8')
 from sw_session import SolidWorksSession
@@ -32,7 +32,7 @@ for _node in ast.walk(_fully_node):
 exec(compile(ast.Module(body=[_fully_node],type_ignores=[]),_sketch_quality.__file__,'exec'))
 
 # Reuse only the verified contour function, without executing V2 module-level writes.
-v2_source = WORKSPACE / 'local/engineering/mechanical/enclosure-concept-v2-20261009/build_concept.py'
+v2_source = WORKSPACE / 'mechanical/archive/enclosure-concept-v2-20261009/build_concept.py'
 tree = ast.parse(v2_source.read_text(encoding='utf-8'))
 node = next(n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == 'rounded_rectangle')
 exec(compile(ast.Module(body=[node], type_ignores=[]), str(v2_source), 'exec'))

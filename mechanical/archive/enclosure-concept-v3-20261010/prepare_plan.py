@@ -5,7 +5,7 @@ import json
 import sys
 
 ROOT = Path(__file__).resolve().parent
-WORKSPACE = ROOT.parents[3]
+WORKSPACE = ROOT.parents[2]
 SKILL = WORKSPACE / '.agents/skills/solidworks-automation'
 
 PARAMETERS = {

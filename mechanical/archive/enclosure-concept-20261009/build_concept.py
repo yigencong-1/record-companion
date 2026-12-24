@@ -7,7 +7,7 @@ import pythoncom
 from win32com.client import VARIANT
 
 ROOT = Path(__file__).resolve().parent
-WORKSPACE = ROOT.parents[3]
+WORKSPACE = ROOT.parents[2]
 SKILL = WORKSPACE / ".agents/skills/solidworks-automation/scripts"
 sys.path.insert(0, str(SKILL))
 sys.stdout.reconfigure(encoding="utf-8")

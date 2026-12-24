@@ -8,7 +8,7 @@ $ProgressPreference = 'SilentlyContinue'
 foreach ($entry in @(@('IDF_PATH', $IdfPath), @('IDF_TOOLS_PATH', $ToolsPath), @('IDF_PYTHON_ENV_PATH', $PythonEnvironment))) {
     if ([string]::IsNullOrWhiteSpace($entry[1])) { throw "Set $($entry[0]) to the local ESP-IDF installation before building." }
 }
-$project = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../../..'))
+$project = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../..'))
 $prototype = Join-Path $project 'firmware/prototypes/s3-audio-board'
 $env:IDF_TOOLS_PATH = $ToolsPath
 $env:IDF_PYTHON_ENV_PATH = $PythonEnvironment

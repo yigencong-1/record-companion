@@ -1,6 +1,6 @@
 # HXB外设首轮验证
 
-本轮只做一件事：让已有HXB板成为能复现下载/恢复、随后接墨水屏的外设台架。先板级接入，再静态图/中文/刷新，旋钮按材料准备，NFC模块齐备后按既有方案推进。原NFC与挂件接口保留在[识别专项](../../../../features/records/README.md)。本工程与音频板工程分离，不提供产品菜单、网页、电池、电机或CAD实现。
+本轮只做一件事：让已有HXB板成为能复现下载/恢复、随后接墨水屏的外设台架。先板级接入，再静态图/中文/刷新，旋钮按材料准备，NFC模块齐备后按既有方案推进。原NFC与挂件接口保留在[识别专项](../../../features/records/README.md)。本工程与音频板工程分离，不提供产品菜单、网页、电池、电机或CAD实现。
 
 ## 当前阶段
 
@@ -39,9 +39,9 @@
 在项目根运行：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File local/engineering/electronics/hxb-peripherals/tools/list-ports.ps1
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File local/engineering/electronics/hxb-peripherals/tools/build.ps1 -Profile uart
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File local/engineering/electronics/hxb-peripherals/tools/build.ps1 -Profile usb
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File firmware/prototypes/hxb-peripherals/tools/list-ports.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File firmware/prototypes/hxb-peripherals/tools/build.ps1 -Profile uart
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File firmware/prototypes/hxb-peripherals/tools/build.ps1 -Profile usb
 ```
 
 UART控制台固定115200，默认TX43/RX44；USB控制台为USB Serial/JTAG（19/20），不是USB-OTG自定义应用。Flash暂用4MiB/DIO/40MHz保守构建且不启用PSRAM，**不表示实板只有4MiB或没有PSRAM**。应用分别打印固件/SDK、芯片信息、Flash读取结果、复位原因和5秒心跳；不打印私人配置。实际容量由ROM探测与应用物理读取核对，不能用构建配置当测量。
