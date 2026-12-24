@@ -1,6 +1,16 @@
 # 本地资料
 
-`local/` 原为本机协作资料区，本轮按所有者要求完整上传，供 Claude 规整工程、资料与任务。范围见根目录 [完整交接说明](../CLAUDE_HANDOFF.md)。当前工作基线与入口见[工作区说明](coordination/workspace.md)。
+`local/` 存放材料观察、历史协作记录和归档。工程已于2026-12-24移到各专业目录，历史文件中的旧路径按下表对应。整体范围见根目录 [完整交接说明](../CLAUDE_HANDOFF.md)。
+
+| 旧路径 | 现在的位置 |
+|---|---|
+| `local/engineering/electronics/nfc-pn7160-validation/` | `hardware/prototypes/` |
+| `local/engineering/electronics/hxb-peripherals/`、`s3-audio-validation/` | `firmware/prototypes/` |
+| `local/engineering/mechanical/l3-integrated-sw-20261014/` | `mechanical/studies/` |
+| `local/engineering/mechanical/enclosure-concept*/` | `mechanical/archive/` |
+| `local/engineering/software/playback-controller-sim/` | `firmware/archive/` |
+
+当前工作基线与入口见[工作区说明](coordination/workspace.md)。
 
 | 位置 | 用途 |
 |---|---|

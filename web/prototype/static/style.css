@@ -1,0 +1,88 @@
+:root {
+  --cream: #f4efe4; --card: #fffdf8; --ink: #2b2622; --soft: #6b6058;
+  --line: #d9cfbf; --walnut: #6d4630; --bad: #a3301f; --paper: #e6e5dc;
+  font-family: system-ui, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  color: var(--ink); background: var(--cream); line-height: 1.5;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0 auto; max-width: 1180px; padding: 20px; }
+h1 { font-size: 1.4rem; margin: 0; }
+h2 { font-size: 1.05rem; margin: 0 0 10px; }
+h3 { font-size: .95rem; margin: 14px 0 6px; }
+header p { margin: 4px 0 16px; color: var(--soft); }
+p { margin: 6px 0; }
+.note, small { color: var(--soft); font-size: .85rem; }
+small { display: block; }
+.bad, #offline { color: var(--bad); }
+
+main { display: grid; gap: 24px 32px; align-items: start; grid-template-columns: minmax(0, 1fr) 390px;
+  grid-template-areas: "body phone" "bench phone"; }
+#body-panel { grid-area: body; } #phone-panel { grid-area: phone; } #bench-panel { grid-area: bench; }
+
+button, select, input { font: inherit; color: inherit; background: var(--card); min-height: 40px;
+  border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; }
+button { cursor: pointer; }
+button:hover:not(:disabled) { border-color: var(--walnut); }
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 3px solid #c78a52; outline-offset: 2px; }
+.main { background: var(--walnut); border-color: var(--walnut); color: #fff; }
+.danger { background: var(--bad); border-color: var(--bad); color: #fff; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+
+/* 本体：296×128 墨水屏按 2 倍显示 */
+.case { background: var(--walnut); border-radius: 16px; padding: 20px; max-width: 640px; }
+.screen { position: relative; background: var(--paper); border-radius: 4px; width: 100%;
+  aspect-ratio: 296 / 128; padding: 14px 18px; overflow: hidden; font-size: 1.05rem; }
+.bar { display: flex; justify-content: space-between; gap: 12px; }
+.screen > .bar:first-child { border-bottom: 2px solid var(--ink); padding-bottom: 4px; margin-bottom: 6px; }
+.screen .song { font-size: 1.9rem; font-weight: 700; margin: 10px 0 2px; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis; }
+.screen .low { margin-top: 10px; }
+.screen ul { list-style: none; margin: 0; padding: 0; }
+.screen li { padding: 2px 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.screen li.on { background: var(--ink); color: var(--paper); }
+.screen .hint { padding: 0 8px 4px; }
+.notice { position: absolute; inset: auto 0 0; padding: 6px 18px; background: var(--ink); color: var(--paper);
+  font-size: .95rem; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.knob { border-radius: 999px; padding-inline: 20px; }
+
+/* 手机 */
+.phone { background: var(--card); border: 1px solid var(--line); border-radius: 22px; overflow: hidden;
+  display: flex; flex-direction: column; height: 720px; }
+#tabs { display: flex; border-bottom: 1px solid var(--line); }
+#tabs button { flex: 1; border: 0; border-radius: 0; background: none; min-height: 48px; }
+#tabs [aria-selected="true"] { font-weight: 700; color: var(--walnut); box-shadow: inset 0 -3px var(--walnut); }
+#page { flex: 1; overflow-y: auto; padding: 12px 16px; }
+#toast { margin: 0; padding: 10px 16px; border-top: 1px solid var(--line); min-height: 45px; }
+.now .song { font-size: 1.5rem; font-weight: 700; margin: 10px 0 0; }
+.block { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 4px; }
+.item { display: flex; align-items: center; gap: 6px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.item > div { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.item button { padding: 4px 10px; flex: none; }
+#page ol { padding-left: 1.4em; margin: 6px 0; }
+#page li.on { font-weight: 700; color: var(--walnut); }
+#page ol:has(.item) { padding: 0; }
+.tip { background: #f3e6cf; border-radius: 8px; padding: 8px 10px; }
+label { display: block; margin: 10px 0; }
+label input, label select { display: block; width: 100%; margin-top: 4px; }
+
+.disc { border-radius: 999px; }
+.disc.on { background: var(--walnut); color: #fff; }
+
+body[data-view="phone"] :is(header h1, header p:not(#offline), h2, #body-panel, #bench-panel) { display: none; }
+body[data-view="phone"] { padding: 0; }
+body[data-view="phone"] main { display: block; }
+body[data-view="phone"] .phone { border: 0; border-radius: 0; height: 100dvh; }
+
+@media (max-width: 900px) {
+  main { grid-template-columns: minmax(0, 1fr); grid-template-areas: "body" "bench" "phone"; }
+  .phone { height: 640px; }
+}
+@media (max-width: 560px) {
+  body { padding: 14px; }
+  .case { padding: 12px; }
+  .screen { aspect-ratio: auto; min-height: 210px; font-size: .95rem; padding: 10px 12px; }
+  .screen .song { font-size: 1.4rem; }
+}

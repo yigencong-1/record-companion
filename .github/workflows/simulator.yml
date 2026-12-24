@@ -5,11 +5,13 @@ on:
     paths:
       - "firmware/simulator/**"
       - "firmware/simulations/playback-controller/**"
+      - "web/prototype/**"
       - ".github/workflows/simulator.yml"
   pull_request:
     paths:
       - "firmware/simulator/**"
       - "firmware/simulations/playback-controller/**"
+      - "web/prototype/**"
       - ".github/workflows/simulator.yml"
 
 permissions:
@@ -29,3 +31,5 @@ jobs:
       - name: Run playback and content scenarios
         working-directory: firmware/simulations/playback-controller
         run: python -B run.py --batch all --output "$RUNNER_TEMP/playback-regression"
+      - name: Run interaction prototype tests
+        run: python -B -m unittest discover -s web/prototype/tests -v

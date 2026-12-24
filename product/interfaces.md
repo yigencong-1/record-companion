@@ -118,7 +118,7 @@ flowchart LR
 
 ### RC-PROT-01 · 面向复用原型的驱动/行为接口边界（建议，未实现）
 
-将外部参考工程按模块职责拆开：`ReaderAdapter`（RF芯片/总线和原始UID）、`PresenceFilter`（离座候选/置信状态）、`CardActionResolver`（本体数字身份→A/B/C类型与内容ID）、`ModeSessionController`（会话、事件序号、模式切换）、`AudioService`（本地SD与左右I2S）、`WebBodyCommands`（统一命令和设备状态）。只是接口分工建议，未冻结源文件名、API签名或具体SDK。
+将外部参考工程按模块职责拆开：`ReaderAdapter`（RF芯片/总线和原始UID）、`PresenceFilter`（离座候选/置信状态）、`CardActionResolver`（本体数字身份→A/B/C类型与内容ID）、`ModeSessionController`（会话、事件序号、模式切换）、`AudioService`（本地SD与左右I2S）、`WebBodyCommands`（统一命令和设备状态）。只是接口分工建议，未冻结源文件名、API签名或具体SDK。PC主控制器已按此拆分，对应关系见[其README](../firmware/simulator/README.md#结构)。
 
 ```mermaid
 flowchart LR
@@ -225,7 +225,7 @@ PC工程`0.2.2-batch2`已验证上述确定场景、真实SQLite保存和进程�
 | NFC | UID、可信`placement_id`、健康/不确定、可信空座及重新放置门禁 | 明确技术类型、完整UID字节/长度和字符串编码；07诊断UID/IRQ不能直接当可信放取 |
 | 音频 | `async_audio=True`的PC启动中/成功/失败事件；token携带启动代次、会话、操作、曲目/媒体版本，旧START/EOF/读错回调失效 | 真正音频后端的命令队列/STOP屏障、时间戳、解码供数与线程仲裁，不能将假后端事件注入称为实板联调 |
 | 配置/媒体 | JSON原回执与最新设备状态分开，保存版/活动快照分开；媒体版本错误隔离、修复不插播 | 完整文件校验/发布/旧句柄释放仍参考补充工程另行适配；最终文件系统、回执保留期和多客户端服务需验证 |
-| 本体/AP | 统一Controller入口和`device_state()`，包括普通选择、绑定交互、活动会话、音频及错误 | 页面与HTTP路由尚未实现；客户端需防旧通知覆盖新状态，AP不能依赖外网资源 |
+| 本体/AP | 统一Controller入口和`device_state()`，包括普通选择、绑定交互、活动会话、音频及错误 | [PC交互原型](../web/prototype/README.md)已有页面、命令约定、按请求编号去重和旧状态丢弃；设备端HTTP、AP与墨水屏仍未实现，页面不能依赖外网资源 |
 
 `event_seq`、`placement_id`、`session_id`、音频操作代次与成功`commit_seq`各有职责。明确执行在位新绑定可关联当前可信放置并新建会话；不能伪造新放片，旧会话回调不能影响新会话。绑定捕获仅拦截自动播放资格，不拦截真实移除和故障。
 

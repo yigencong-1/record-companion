@@ -1,0 +1,27 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  repository:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check links, forbidden files and credentials
+        run: python tools/check_repo.py
+      - name: Compile and run NFC diagnostic tests on PC
+        working-directory: hardware/prototypes/nfc-pn7160-validation
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Werror diagnostic/test_nci.cpp -o "$RUNNER_TEMP/test_nci"
+          "$RUNNER_TEMP/test_nci"
+      - name: Run audio file reader regression on PC
+        run: python firmware/prototypes/s3-audio-validation/check-file-reader.py --output-dir "$RUNNER_TEMP/reader"

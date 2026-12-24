@@ -16,7 +16,7 @@ main 已按所有者要求纳入整理后的项目资料，供 Claude 直接整�
 
 Record Companion 是一个可共同设计的音乐唱片桌搭：本体离线播放本地音乐，配合前置显示、灯光和可选的唱片转动；小唱片既是内容入口，也可以作为书包挂件。首批共八张以圆形为基础的卡：两张歌手卡、通用1–5和近圆形蛋糕生日0，基础功能不依赖互联网。
 
-后续软件以[ABC控制器整合版](firmware/simulator/README.md)为主，普通选曲开机静音恢复、绑定页放片不播放、暂停NEXT仍暂停已实现并通过PC回归；首次失败、故障保护及补充工程的异步/恢复场景也已融入，见[V023](product/validation.md#v0232026-10-14-软件主版本实质整合)。建模以已收录的[L3空间研究](mechanical/studies/l3-v01/README.md)继续，更新真实读卡板外形及维护研究；SW原生装配、可编辑研究源、STEP和完整证据现均随main 交接。主控仍先ESP32-S3模块验证、成品ESP32-S31；准确成品模组、外围、外壳尺寸和材料依实物证据收敛，AI留后续。
+后续软件以[ABC控制器整合版](firmware/simulator/README.md)为主，普通选曲开机静音恢复、绑定页放片不播放、暂停NEXT仍暂停已实现并通过PC回归；首次失败、故障保护及补充工程的异步/恢复场景也已融入，见[V023](product/validation.md#v0232026-10-14-软件主版本实质整合)。建模以已收录的[L3空间研究](mechanical/studies/l3-v01/README.md)继续，更新真实读卡板外形及维护研究，原生SolidWorks工程在[同级目录](mechanical/studies/l3-integrated-sw-20261014/README.md)；SW原生装配、可编辑研究源、STEP和完整证据现均随main 交接。主控仍先ESP32-S3模块验证、成品ESP32-S31；准确成品模组、外围、外壳尺寸和材料依实物证据收敛，AI留后续。
 
 ## 先看这里
 
@@ -25,7 +25,8 @@ Record Companion 是一个可共同设计的音乐唱片桌搭：本体离线播
 | 入口 | 内容 |
 |---|---|
 | [术语与编号速查](GLOSSARY.md) | A/B/C模式、D/F/P/T/X/RC等编号与平台术语的解释 |
-| [当前任务清单](TASKS.md) | RC-08可实施待办、准入门槛、阶段验证和仓库缺失文件检查 |
+| [分工与任务清单](TASKS.md) | 五条工作线的目录与交接、可执行待办、准入门槛和待决事项 |
+| [本体与网页交互原型](web/prototype/README.md) | 在电脑上走查放片、登记、歌单编辑和故障场景，不出声 |
 | [播放与内容PC仿真](firmware/simulations/playback-controller/README.md) | 补充验证归档：SQLite、合成WAV发布、旧句柄及进程恢复；不作为第二主控制器 |
 | [ABC控制器仿真](firmware/simulator/README.md) | 软件唯一开发入口，已融入D093–D095、故障/迟到回调和JSON恢复；实际回归见V023 |
 | [L3空间研究](mechanical/studies/l3-v01/README.md) | 已选定的L3建模主线（D092）；可编辑模型、STEP与离线查看器，尺寸未冻结 |

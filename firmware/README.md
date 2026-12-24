@@ -1,5 +1,13 @@
 # 固件工程入口
 
+| 目录 | 内容 |
+|---|---|
+| [simulator](simulator/README.md) | 控制规则的唯一开发入口，PC 上运行 |
+| [simulations/playback-controller](simulations/playback-controller/README.md) | 补充故障实验 |
+| [prototypes/s3-audio-board](prototypes/s3-audio-board/README.md) | S3 音频板固件；[s3-audio-validation](prototypes/s3-audio-validation/README.md) 是它的构建与回归脚本 |
+| [prototypes/hxb-peripherals](prototypes/hxb-peripherals/README.md) | HXB 板下载恢复、屏幕与外设验证 |
+| [archive](archive/README.md) | 历史仿真与证据，只读 |
+
 本机S3音频板基线已固定ESP-IDF v5.5.2和组件依赖，构建、烧录和运行命令通过；SD读取、WAV/MP3发声及完整播放器实测仍待材料。完整板级工程在 prototypes/s3-audio-board/交接，尚未通过播放验证。成品SDK及集成固件未定。固件应负责本地播放、内容保存、唱片状态、屏幕、灯光/运动控制、本体菜单和网络配合；管理网页源码归 [web](../web/README.md)。
 
 后续软件统一从[ABC控制器整合版](simulator/README.md)开发和调用。本轮在协作者代码上落实普通选曲开机静音恢复、绑定捕获、暂停切歌，以及首次失败/读卡故障保护；同时迁入异步音频token、媒体版本隔离和JSON进程恢复验收。实际结果及命令见[V023](../product/validation.md#v0232026-10-14-软件主版本实质整合)与主目录README。
