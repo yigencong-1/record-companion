@@ -1,0 +1,190 @@
+{
+  "assembly": "record-companion_v3_flat_dock_section.SLDASM",
+  "component_count": 5,
+  "placements": [
+    {
+      "part": "flat_base_half",
+      "position_mm": [
+        125.0,
+        108,
+        150
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "flat_base",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        0.125,
+        0.108,
+        -0.15,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_flat_base_half.SLDPRT"
+    },
+    {
+      "part": "flat_rim_half",
+      "position_mm": [
+        125.0,
+        110,
+        150
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "flat_rim",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        0.125,
+        0.11,
+        -0.15,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_flat_rim_half.SLDPRT"
+    },
+    {
+      "part": "flat_antenna_half",
+      "position_mm": [
+        125.0,
+        110,
+        150
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "flat_antenna",
+      "role": "assumed_device",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        0.125,
+        0.11,
+        -0.15,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_flat_antenna_half.SLDPRT"
+    },
+    {
+      "part": "flat_window_half",
+      "position_mm": [
+        125.0,
+        111.5,
+        150
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "flat_window",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        0.125,
+        0.1115,
+        -0.15,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_flat_window_half.SLDPRT"
+    },
+    {
+      "part": "thick_round_flat_half",
+      "position_mm": [
+        125.0,
+        113,
+        150
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": true,
+      "label": "3p5mm_card_envelope",
+      "role": "physical",
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -6.123233995736766e-17,
+        -1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        0.125,
+        0.113,
+        -0.15,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_thick_round_flat_half.SLDPRT"
+    }
+  ],
+  "checks": {
+    "rebuild_succeeded": true,
+    "model_available": true,
+    "previews_created": true,
+    "previews_not_blank": true,
+    "expected_outputs_exist": true,
+    "feature_summary_available": true,
+    "geometry_measurements_available": false,
+    "geometry_measurements_error_free": true,
+    "feature_errors_absent": true
+  },
+  "interference": {
+    "status": "pass",
+    "interference_count": 0,
+    "items": [],
+    "severity": "none",
+    "manual_review_required": true,
+    "options": {
+      "treat_subassemblies_as_components": false,
+      "treat_coincidence_as_interference": false,
+      "ignore_hidden_bodies": false,
+      "show_ignored_interferences": true,
+      "include_multibody_part_interferences": false
+    },
+    "errors": [],
+    "max_volume_mm3": null
+  },
+  "review_status": "pass",
+  "report": "evidence\\flat_dock_section_review_report.json"
+}

@@ -1,0 +1,39 @@
+{
+  "implementation_version": "0.1.1-batch1",
+  "shared_baseline": "5262430cb385316403daadc68f4142c04d6f2259",
+  "executed_at_utc": "2026-10-09T19:52:02.870150+00:00",
+  "runtime": "3.13.5",
+  "source_sha256": {
+    "controller.py": "5e8503a0c83da9f11219eb040360201ef00b439c7d98c65cd4a2a3abb464bdab",
+    "scenarios.py": "9e77118db0057e8f88249b2a621399ecbd5150cfaa99f11a2af323b684988b9b",
+    "run.py": "4897a0177b751c5382d02527f7e442f67e1ee99460137cfcab923bcb521ea1b2"
+  },
+  "fault_threshold_ms": 1000,
+  "evidence_kind": "PC_VIRTUAL_CONTROLLER_ONLY",
+  "counts": {
+    "PASS": 0,
+    "FAIL": 2,
+    "UNRESOLVED": 0,
+    "DEFERRED": 0
+  },
+  "cases": [
+    {
+      "id": "BOOT02",
+      "title": "boot-held eligibility survives reader recovery",
+      "status": "FAIL",
+      "coverage": "D052,D073;L19",
+      "assertions": 1,
+      "failure": "Traceback (most recent call last):\n  File \"<WORKSPACE>/local/engineering/software/playback-controller-sim/run.py\", line 42, in main\n    test(rig)\n    ~~~~^^^^^\n  File \"<WORKSPACE>/local/engineering/software/playback-controller-sim/scenarios.py\", line 370, in boot_recovery\n    r.check(\"recovery cannot change boot-held intent\", r.s.presence.state, \"BOOT_HELD\")\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<WORKSPACE>/local/engineering/software/playback-controller-sim/scenarios.py\", line 35, in check\n    raise AssertionError(f\"{label}: expected {expected!r}, actual {actual!r}\")\nAssertionError: recovery cannot change boot-held intent: expected 'BOOT_HELD', actual 'PRESENT'\n",
+      "unresolved_paths": []
+    },
+    {
+      "id": "ADAPTER02",
+      "title": "fault cannot be erased by queued placement/removal",
+      "status": "FAIL",
+      "coverage": "D072;adapter boundary",
+      "assertions": 1,
+      "failure": "Traceback (most recent call last):\n  File \"<WORKSPACE>/local/engineering/software/playback-controller-sim/run.py\", line 42, in main\n    test(rig)\n    ~~~~^^^^^\n  File \"<WORKSPACE>/local/engineering/software/playback-controller-sim/scenarios.py\", line 380, in fault_queued_placement\n    r.check(\"queued placement during fault cannot start\", result, \"REJECTED_READER_UNHEALTHY\")\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<WORKSPACE>/local/engineering/software/playback-controller-sim/scenarios.py\", line 35, in check\n    raise AssertionError(f\"{label}: expected {expected!r}, actual {actual!r}\")\nAssertionError: queued placement during fault cannot start: expected 'REJECTED_READER_UNHEALTHY', actual 'STARTING'\n",
+      "unresolved_paths": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "file": "AN12988-official.pdf",
+  "url": "https://cache.nxp.com/docs/en/application-note/AN12988.pdf",
+  "bytes": 7305201,
+  "pages": 33,
+  "title": "PN7160 hardware design guide",
+  "front": "AN12988\nPN7160 hardware design guide\nRev. 1.6 — 7 May 2025\nApplication note\nDocument information\nInformation\nContent\nKeywords\nPN7160 hardware design guide, power modes, clock, IC interfaces\nAbstract\nThis document is intended to provide an overview on how to integrate the NFC contactless\nfrontend from hardware perspective. It presents the different hardware design options offered\nby the IC and provides guidelines on how to select the most appropriate ones for a given\nimplementation. This document highlights the different IC power states and how to operate them\nin order to minimize the average power consumption.\n"
+}

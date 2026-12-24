@@ -1,0 +1,574 @@
+{
+  "purpose": "V2：打印框架＋亚克力板件的SolidWorks结构粗模，非制造设计",
+  "units": "mm",
+  "axes": "布局参数为X左右/Y高度/depth向后；SolidWorks使用Z=-depth",
+  "shell_placeholder_mm": [
+    320,
+    170,
+    100
+  ],
+  "wall_placeholder_mm": 3,
+  "chamber_geometric_interior_mm": [
+    80,
+    94,
+    164
+  ],
+  "chamber_geometric_volume_l_each": 1.23328,
+  "net_chamber_volume_l_each": null,
+  "assumptions": [
+    "外壳、壁厚、大盘146mm和主板120x90mm均为可调整概念占位，不是已批准尺寸",
+    "几何腔体未扣单元、承托条、固定与密封排量，不等于音频建议的净容积",
+    "电池采用电源专项Adafruit5035外形参照，未批准该电池",
+    "功放裸板资料18x18x7.1mm；SD安装高度12mm为假设，另需插拔/排针与线束",
+    "左右单元直径64mm和背部40x36mm为示意，需准确机械图替换",
+    "小卡直径50mm厚3mm和槽口3.8mm只作姿态对照，不作为卡座制造公差",
+    "屏幕、控件、USB以包络块表达；不冻结控件数量、开窗或引脚",
+    "白色打印件、深灰顶板与唱片下方乳白柔光环是参考图试配色，不是最终配色或材料牌号",
+    "环形灯槽内的灯板圆环是假设安装带，不是已选整圈PCB、LED数量或功耗",
+    "柔光环与承载盘轴向间隙2mm、与唱片6mm，仅为粗模净空，盘跳动与混光未测",
+    "轴肩/锁紧环和轮毂仅表达轴向定位候选，真实轴承轴向承载、紧固与摩擦未验证",
+    "亚克力面板3mm和轮廓圆角4/5mm是粗模占位，不是加工厚度与公差",
+    "圆形网罩孔仅表达出声通路，没有批准孔径、开孔率或声学效果",
+    "轴承、轴、联轴和直角出轴电机均为占位，不对应已选型号或真实传动结构",
+    "读卡包络36x23x1.2mm是假设，无真实天线读区与金属避让验证",
+    "组件固定为布局占位；未创建旋转配合、Motion、线束、密封条、螺钉、嵌件或接缝公差"
+  ],
+  "material_intent": {
+    "printed": "分块底座、侧框、音腔障板/隔板、承托条、卡座、灯槽与内部固定",
+    "opaque_acrylic": "顶板与前面板，实际厚度待样片",
+    "milky_acrylic": "唱片外缘下方固定柔光环，混光与均匀度未测",
+    "appearance_only": true
+  },
+  "review_plan": [
+    "原生文件保存重开",
+    "草图无Fix且完全定义",
+    "几何包络/体积回读",
+    "组件位姿和固定状态回读",
+    "四视图及对应剖开图目视复核"
+  ],
+  "parts": {
+    "floor_center": [
+      "box",
+      [
+        148,
+        3,
+        170
+      ],
+      "shell"
+    ],
+    "floor_side": [
+      "box",
+      [
+        83,
+        3,
+        170
+      ],
+      "shell"
+    ],
+    "side": [
+      "box",
+      [
+        3,
+        94,
+        170
+      ],
+      "shell"
+    ],
+    "divider": [
+      "box",
+      [
+        3,
+        94,
+        164
+      ],
+      "wall"
+    ],
+    "baffle": [
+      "frame",
+      [
+        83,
+        94,
+        3,
+        32
+      ],
+      "shell"
+    ],
+    "front_center": [
+      "center_frame",
+      [
+        148,
+        94,
+        3
+      ],
+      "shell"
+    ],
+    "front_acrylic": [
+      "front_panel",
+      [
+        314,
+        90,
+        3,
+        4
+      ],
+      "front"
+    ],
+    "rear_side": [
+      "box",
+      [
+        83,
+        94,
+        3
+      ],
+      "shell"
+    ],
+    "rear_header": [
+      "box",
+      [
+        148,
+        17,
+        3
+      ],
+      "shell"
+    ],
+    "rear_sill": [
+      "box",
+      [
+        148,
+        3,
+        3
+      ],
+      "shell"
+    ],
+    "rear_jamb": [
+      "box",
+      [
+        4,
+        74,
+        3
+      ],
+      "shell"
+    ],
+    "rear_hatch": [
+      "box",
+      [
+        140,
+        74,
+        3
+      ],
+      "shell"
+    ],
+    "lid": [
+      "rounded_deck",
+      [
+        320,
+        170,
+        3,
+        10,
+        5
+      ],
+      "acrylic"
+    ],
+    "cutaway_rear_roof": [
+      "box",
+      [
+        320,
+        3,
+        65
+      ],
+      "acrylic"
+    ],
+    "top_ledge": [
+      "box",
+      [
+        8,
+        5,
+        164
+      ],
+      "shell"
+    ],
+    "board_placeholder": [
+      "box",
+      [
+        120,
+        4,
+        90
+      ],
+      "board"
+    ],
+    "battery_reference_5035": [
+      "box",
+      [
+        66.6,
+        18.7,
+        55.3
+      ],
+      "battery"
+    ],
+    "amplifier_reference": [
+      "box",
+      [
+        18,
+        7.1,
+        18
+      ],
+      "board"
+    ],
+    "sd_install_placeholder": [
+      "box",
+      [
+        36.25,
+        12,
+        23.25
+      ],
+      "metal"
+    ],
+    "bridge": [
+      "carrier",
+      [
+        140,
+        25,
+        3,
+        6
+      ],
+      "shell"
+    ],
+    "post": [
+      "box",
+      [
+        6,
+        69,
+        8
+      ],
+      "metal"
+    ],
+    "motor_placeholder": [
+      "box",
+      [
+        32,
+        14,
+        20
+      ],
+      "metal"
+    ],
+    "motor_cradle_base": [
+      "box",
+      [
+        40,
+        4,
+        20
+      ],
+      "shell"
+    ],
+    "motor_cradle_side": [
+      "box",
+      [
+        4,
+        21,
+        20
+      ],
+      "shell"
+    ],
+    "motor_shaft": [
+      "circle",
+      [
+        3,
+        7
+      ],
+      "metal"
+    ],
+    "independent_shaft": [
+      "circle",
+      [
+        3,
+        37
+      ],
+      "metal"
+    ],
+    "coupler": [
+      "ring",
+      [
+        5,
+        3.1,
+        10
+      ],
+      "gold"
+    ],
+    "bearing_pedestal": [
+      "ring",
+      [
+        14,
+        5.2,
+        3
+      ],
+      "shell"
+    ],
+    "bearing_holder": [
+      "ring",
+      [
+        14,
+        8,
+        14
+      ],
+      "shell"
+    ],
+    "bearing_envelope": [
+      "ring",
+      [
+        8,
+        3.1,
+        14
+      ],
+      "metal"
+    ],
+    "platter": [
+      "circle",
+      [
+        64,
+        4
+      ],
+      "metal"
+    ],
+    "shaft_collar": [
+      "ring",
+      [
+        4.5,
+        3,
+        3
+      ],
+      "metal"
+    ],
+    "platter_hub": [
+      "ring",
+      [
+        8,
+        3,
+        14
+      ],
+      "metal"
+    ],
+    "large_record": [
+      "circle",
+      [
+        73,
+        2
+      ],
+      "black"
+    ],
+    "large_label": [
+      "circle",
+      [
+        15,
+        0.8
+      ],
+      "gold"
+    ],
+    "speaker_front": [
+      "circle",
+      [
+        32,
+        6
+      ],
+      "speaker"
+    ],
+    "speaker_back": [
+      "circle",
+      [
+        20,
+        36
+      ],
+      "metal"
+    ],
+    "speaker_center": [
+      "circle",
+      [
+        11,
+        1
+      ],
+      "black"
+    ],
+    "grille": [
+      "perforated",
+      [
+        33,
+        1.2
+      ],
+      "grille"
+    ],
+    "screen_placeholder": [
+      "box",
+      [
+        75,
+        32,
+        3
+      ],
+      "screen"
+    ],
+    "controls_reserve": [
+      "box",
+      [
+        28,
+        36,
+        3
+      ],
+      "reserve"
+    ],
+    "light_ring_frame": [
+      "ring",
+      [
+        76,
+        61,
+        2
+      ],
+      "channel"
+    ],
+    "light_ring_diffuser": [
+      "ring",
+      [
+        74,
+        64,
+        2
+      ],
+      "diffuser"
+    ],
+    "light_ring_shield": [
+      "ring",
+      [
+        76,
+        74,
+        5
+      ],
+      "channel"
+    ],
+    "light_inner_shield": [
+      "ring",
+      [
+        64,
+        61,
+        5
+      ],
+      "channel"
+    ],
+    "light_ring_board": [
+      "ring",
+      [
+        73,
+        65,
+        1
+      ],
+      "board"
+    ],
+    "light_wire_guide": [
+      "guide",
+      [
+        12,
+        12,
+        8
+      ],
+      "channel"
+    ],
+    "foot": [
+      "circle",
+      [
+        6,
+        6
+      ],
+      "channel"
+    ],
+    "usb_reserve": [
+      "box",
+      [
+        18,
+        8,
+        5
+      ],
+      "reserve"
+    ],
+    "flat_dock_floor": [
+      "ring",
+      [
+        30,
+        22.5,
+        2
+      ],
+      "shell"
+    ],
+    "flat_reader_cover": [
+      "circle",
+      [
+        30,
+        1
+      ],
+      "shell"
+    ],
+    "flat_dock_rim": [
+      "ring",
+      [
+        30,
+        26,
+        3
+      ],
+      "shell"
+    ],
+    "reader_placeholder": [
+      "box",
+      [
+        36,
+        23,
+        1.2
+      ],
+      "board"
+    ],
+    "small_record": [
+      "circle",
+      [
+        25,
+        3
+      ],
+      "black"
+    ],
+    "small_label": [
+      "circle",
+      [
+        5,
+        0.8
+      ],
+      "gold"
+    ],
+    "hanger": [
+      "ring",
+      [
+        4,
+        2.2,
+        1.5
+      ],
+      "metal"
+    ],
+    "slot_floor": [
+      "box",
+      [
+        60,
+        4,
+        12
+      ],
+      "shell"
+    ],
+    "slot_rail": [
+      "box",
+      [
+        60,
+        4,
+        4.1
+      ],
+      "shell"
+    ],
+    "slot_end": [
+      "box",
+      [
+        7,
+        4,
+        3.8
+      ],
+      "shell"
+    ]
+  }
+}

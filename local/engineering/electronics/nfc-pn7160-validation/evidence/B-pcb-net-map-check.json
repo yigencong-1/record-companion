@@ -1,0 +1,64 @@
+{
+  "pins_checked": 119,
+  "differences": [],
+  "component_attribute_differences": [
+    {
+      "ref": "C1",
+      "field": "name",
+      "schematic": "4.7uF",
+      "pcb": "={Value}"
+    },
+    {
+      "ref": "C2",
+      "field": "name",
+      "schematic": "100nF",
+      "pcb": "={Value}"
+    },
+    {
+      "ref": "C3",
+      "field": "name",
+      "schematic": "4.7uF",
+      "pcb": "={Value}"
+    },
+    {
+      "ref": "C4",
+      "field": "name",
+      "schematic": "1uF",
+      "pcb": "={Value}"
+    },
+    {
+      "ref": "C5",
+      "field": "name",
+      "schematic": "2.2uF",
+      "pcb": "={Value}"
+    },
+    {
+      "ref": "C6",
+      "field": "name",
+      "schematic": "2.2uF",
+      "pcb": "={Value}"
+    },
+    {
+      "ref": "C7",
+      "field": "name",
+      "schematic": "2.2uF",
+      "pcb": "={Value}"
+    },
+    {
+      "ref": "C8",
+      "field": "name",
+      "schematic": "2.2uF",
+      "pcb": "={Value}"
+    },
+    {
+      "ref": "C9",
+      "field": "name",
+      "schematic": "100nF",
+      "pcb": "={Value}"
+    }
+  ],
+  "limits": [
+    "Connectivity and attributes only; no RF or physical testing",
+    "PCB library properties may normalize placeholders such as ={Value}"
+  ]
+}

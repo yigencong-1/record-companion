@@ -1,0 +1,50 @@
+[
+  {
+    "file": "PN7160_PN7161-official.pdf",
+    "url": "https://cache.nxp.com/docs/en/data-sheet/PN7160_PN7161.pdf",
+    "bytes": 811872,
+    "pages": 70,
+    "title": "Near Field Communication (NFC) controller",
+    "front": "PN7160_PN7161\nNear Field Communication (NFC) controller\nRev. 4.2 — 22 July 2026\nProduct data sheet\n1   Introduction\nThis data sheet describes the PN7160 and PN7161 NFC controllers with NCI interface and integrated firmware.\nThe PN7161 supports all fe",
+    "ok": true
+  },
+  {
+    "file": "AN13217-official.pdf",
+    "url": "https://cache.nxp.com/docs/en/application-note/AN13217.pdf",
+    "bytes": 990346,
+    "pages": 11,
+    "title": "GUI Guider Peripheral Interaction",
+    "front": "1 Introduction\nThe GUI Guider, by NXP, is a powerful development tool when creating\ngraphical user interface applications. It allows for quick development of\ngraphical displays. Often, however, applications have to do more than just\noperate a display",
+    "ok": true
+  },
+  {
+    "file": "AN13219-official.pdf",
+    "url": "https://cache.nxp.com/docs/en/application-note/AN13219.pdf",
+    "bytes": 11595724,
+    "pages": 67,
+    "title": "PN7160 antenna design and matching guide",
+    "front": "AN13219\nPN7160 antenna design and matching guide\nRev. 1.6 — 25 June 2026\nApplication note\nDocument information\nInformation\nContent\nKeywords\nNFC, PN7160, antenna design, antenna matching/tuning\nAbstract\nThis application note provides guidelines to des",
+    "ok": true
+  },
+  {
+    "file": "AN13218-official.pdf",
+    "url": "https://cache.nxp.com/docs/en/application-note/AN13218.pdf",
+    "bytes": 19053428,
+    "pages": 64,
+    "title": "PN7160 RF settings guide",
+    "front": "AN13218\nPN7160 RF settings guide\nRev. 1.4 — 31 July 2024\nApplication note\nDocument information\nInformation\nContent\nKeywords\nNFC, PN7160, NCI, RF settings\nAbstract\nThis document provides further information about the PN7160 RF settings and offers guid",
+    "ok": true
+  },
+  {
+    "file": "UM11495-official.pdf",
+    "url": "https://cache.nxp.com/docs/en/user-guide/UM11495.pdf",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "UM11496-official.pdf",
+    "url": "https://cache.nxp.com/docs/en/user-guide/UM11496.pdf",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+  }
+]

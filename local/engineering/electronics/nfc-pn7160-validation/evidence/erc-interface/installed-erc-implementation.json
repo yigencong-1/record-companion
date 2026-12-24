@@ -1,0 +1,78 @@
+{
+  "versions": {
+    "app": "4.1.60.198f38ab",
+    "pro-api": "0.3.38.25cc6d44",
+    "pro-ui": "4.1.62.5e01457f",
+    "pro-sch": "4.1.54.bfdf9a4d"
+  },
+  "excerpts": [
+    {
+      "label": "API forwards flags",
+      "path": "<LCEDA_INSTALLATION>/resources/app/assets/pro-api/0.3.38.25cc6d44/api.js",
+      "bytes": 1959192,
+      "offset": 1511012,
+      "excerpt": "pcCall(\"extensionApi.SCH_Document.autoLayout\",i)}};var W0=class{async check(t=!0,i=!1,n=!1){return await _.extensionApiMessageBus2.rpcCall(\"extensionApi.SCH_Drc.check\",{userInterface:i,strict:t,includeVerboseError:n})}};var pC=(i=>(i.SELECTED=\"selected\",i.CLEAR_SELECTED=\"clearSelected\",i))(pC||{}),h"
+    },
+    {
+      "label": "ERC detail mode returns counts",
+      "path": "<LCEDA_INSTALLATION>/resources/app/assets/pro-ui/4.1.62.5e01457f/js/ui.js",
+      "bytes": 19837810,
+      "offset": 19533815,
+      "excerpt": "Vt();ho();var BFt=class{static async check(e){if(mt()!==re.SCH)throw new Error(`SCH_DrcUtil: doctype(${mt()}) not support check sch drc`);let{strict:i,userInterface:o,includeVerboseError:r}=e,n=!0,a=await jn(\"checkERC\",o);if((a!=null&&a.error||a!=null&&a.fatalError||a!=null&&a.warn&&i)&&(n=!1),r){let s=[];return a!=null&&a.fatalError&&a.fatalError>0&&s.push({type:\"fatalError\",count:a.fatalError}),a!=null&&a.error&&a.error>0&&s.push({type:\"error\",count:a.error}),a!=null&&a.warn&&a.warn>0&&s.push({type:\"warn\",count:a.warn}),s}else return n}};as();H0t();var Ebe=class{static showProgressBar(e){MAe(e.progress,e.title)}static destroyProgressBar(){xAe()}stati"
+    },
+    {
+      "label": "ERC checks current schematic scope",
+      "path": "<LCEDA_INSTALLATION>/resources/app/assets/pro-sch/4.1.54.bfdf9a4d/js/sch.js",
+      "bytes": 6897218,
+      "offset": 6741855,
+      "excerpt": "async function _U(i=!0){let t=Fe();if(Gr.getTabDocType(t)===Le.SCH){I.messageBus.publish(\"logClear\",\"schDrcLog\"),I.messageBus.publish(\"bottomBarLogGroupStart\",\"schDrcLog\");let e=kc(t);I.messageBus.publish(\"bottomBarLog\",{type:\"info\",tabType:\"schDrcLog\",openTab:i,msg:[hi(\"Start Design Rule Checking.\")]}),await xb(0,n=>n.startsWith(e),{isVerifyNow:!0});let r=_pe();return I.messageBus.publish(\"bottomBarLog\",{type:\"info\",tabType:\"schDrcLog\",openTab:i,msg:[hi(\"Finish Design Rule Checking.\"),b_()]}),I.messageBus.publish(\"bottomBarLogGroupEnd\",\"schDrcLog\"),r}else if(Gr.getTabDocType(t)===Le.PART){let e=ny.initSymbolDesignRule();ny.verifySymbolDesignRules(e)}}async function xb(i,t,e={},r=[]){let n={};Ope();let s=Ny(\"fatalError\"),a=[],o=new Set,l={},c={},u={}"
+    },
+    {
+      "label": "Sheet traversal",
+      "path": "<LCEDA_INSTALLATION>/resources/app/assets/pro-sch/4.1.54.bfdf9a4d/js/sch.js",
+      "bytes": 6897218,
+      "offset": 6742515,
+      "excerpt": "async function xb(i,t,e={},r=[]){let n={};Ope();let s=Ny(\"fatalError\"),a=[],o=new Set,l={},c={},u={};try{I.actionRunner.start({name:\"designRule actionRunner\",history:\"inherit\"}),await ft(q.pureSchematics,async(h,d)=>{await HY(q,d,\"id\",\"\",\"\",null,async(p,g)=>{let m=d.uuid,y=m+\"_\"+g.replace(/\\/g,\"_\"),b=[],_=[],O=[],S=[];if(t(y)){if(gut(n,p,a),g===\"\"&&(iut(p,is,i),sut(p,i),await yut(p,i),rut(p,is,i)),await ft(Object.keys(p.sheets),async(x,v)=>{let T=xt(y,v),C=us(T),E=ia(C);V(E.typeSymbols.block_symbol,(D,P)=>{P.maskRegion||gPe(P,y)});let{nlSymbolCollects:M}=ea(m,3);if(M[T])for(let D of M[T].values()){let P=e!=null&&e.isConvert2Pcb?D.attrs[\"Convert to PCB\"]===\"yes\":!0,A=e!=null&&e.isAddInBom?D.attrs[\"Add into BOM\"]===\"yes\":!0,k=!P||!A?\"info\":\"\";if(cut(D,C,e.isVerifyNow,k),lut(D,C,k,i),out(D,C,k,i),aut(D,C,k,i),i===0&&I.designRule.CHECKFLOATPIN.enforce){let F=D.originSymbol.cmdKey===\"nonElectrical_symbol\";V(D.purepins,(B,R)=>{if((R.net.length===0||!R.originPin.wire)&&R.originPin.noConnect="
+    },
+    {
+      "label": "Schematic scope helper",
+      "path": "<LCEDA_INSTALLATION>/resources/app/assets/pro-sch/4.1.54.bfdf9a4d/js/sch.js",
+      "bytes": 6897218,
+      "offset": 6831200,
+      "excerpt": "function kc(i){let t=di(i);return Wg(t)?t.split(\"_\")[0]:ui(t)}function GTe(i){let t=di(i);return Wg("
+    },
+    {
+      "label": "SYS_Log reads general Log only",
+      "path": "<LCEDA_INSTALLATION>/resources/app/assets/pro-ui/4.1.62.5e01457f/js/ui.js",
+      "bytes": 19837810,
+      "offset": 19593543,
+      "excerpt": "static sort(e){let i=[];return e?(e.forEach(o=>{let r=Ip(\"Log\").getLogList(o).map(n=>({type:n.type,message:n.content,timestamp:n.timestamp}));i=i.concat(r)}),zB.setShowLogType(e.map(o=>xrs[o]).filter(o=>!!o)),iX()):i=Ip(\"Log\").getLogList(\"all\").map(r=>({type:r.type,message:r.content,timestamp:r.timestamp})),i}static find({message:e,types:i}){if(!e)return[];let o=t.sort(i),r=o.filter(n=>n.message.indexOf(e)>-1);return o.filter(n=>n.message.indexOf(e)>-1)}};Ti();ZTi();zn();Si()"
+    }
+  ],
+  "target": {
+    "projectUuid": "cec94cd4c3e030ec513b687f2d4dfc97aa5782930656346f855680d737863ae9",
+    "schematics": [
+      {
+        "uuid": "448c6c5f80763b43",
+        "name": "Schematic1",
+        "page": [
+          {
+            "uuid": "f491049689531f10",
+            "name": "P1",
+            "parentSchematicUuid": "448c6c5f80763b43"
+          },
+          {
+            "uuid": "e478054ed7185f2b",
+            "name": "P2",
+            "parentSchematicUuid": "448c6c5f80763b43"
+          },
+          {
+            "uuid": "0555a131af835473",
+            "name": "P3",
+            "parentSchematicUuid": "448c6c5f80763b43"
+          }
+        ]
+      }
+    ]
+  }
+}

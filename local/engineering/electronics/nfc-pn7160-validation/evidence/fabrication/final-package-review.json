@@ -1,0 +1,526 @@
+{
+  "revision": "B_FREE_FINAL_PACKAGE_REVIEW_2026-10-11",
+  "status": "PASS_PACKAGE_CONTENT_AND_PERSISTED_GEOMETRY",
+  "path_base_zh": "本报告所在目录；所有报告引用为相对路径。",
+  "scope_zh": "核对最终裸板ZIP与存档官方原包的成员、CRC、内容一致性、声明过滤、0.8mm J1孔及保存副本重载后的天线修正几何。不新增EDA或硬件实测。",
+  "manifest": "../../fabrication/free-sample-manifest.json",
+  "fabrication_parameters": {
+    "material": "FR-4",
+    "thickness_mm": 1.6,
+    "solder_mask": "green",
+    "silkscreen": "white",
+    "surface_finish": "OSP",
+    "outer_copper_oz": 1,
+    "inner_copper": "Standard factory 4-layer stack; confirm quoted default",
+    "delivery": "single boards",
+    "impedance_control": false,
+    "vippo": false,
+    "smt": false,
+    "stencil": false
+  },
+  "packages": [
+    {
+      "board": "Core",
+      "final_zip": "../../fabrication/RC07-B-Free-Core-4L-Gerber.zip",
+      "official_raw_zip": "B-free-core-official-raw-Gerber.zip",
+      "quantity": 5,
+      "copper_layer_files": [
+        "Gerber_TopLayer.GTL",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2"
+      ],
+      "copper_layer_count": 4,
+      "outline_size_mm": [
+        44.999998999999995,
+        32
+      ],
+      "outline_closed": true,
+      "manifest_size_mm": [
+        45,
+        32
+      ],
+      "manifest_member_list_exact": true,
+      "manifest_excluded_exact": true,
+      "final_zip_bytes": 46260,
+      "manifest_zip_bytes_match": true,
+      "final_zip_crc_integrity": true,
+      "raw_zip_crc_integrity": true,
+      "member_crc_checks": [
+        {
+          "member": "Gerber_TopLayer.GTL",
+          "uncompressed_size_bytes": 13339,
+          "final_crc32": "4c9fd8b0",
+          "raw_crc32": "4c9fd8b0",
+          "recomputed_crc32": "4c9fd8b0",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_BottomLayer.GBL",
+          "uncompressed_size_bytes": 3360,
+          "final_crc32": "d5f200a0",
+          "raw_crc32": "d5f200a0",
+          "recomputed_crc32": "d5f200a0",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_TopSilkscreenLayer.GTO",
+          "uncompressed_size_bytes": 44937,
+          "final_crc32": "d2faeeac",
+          "raw_crc32": "d2faeeac",
+          "recomputed_crc32": "d2faeeac",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_BottomSilkscreenLayer.GBO",
+          "uncompressed_size_bytes": 636,
+          "final_crc32": "b5fe96da",
+          "raw_crc32": "b5fe96da",
+          "recomputed_crc32": "b5fe96da",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_TopSolderMaskLayer.GTS",
+          "uncompressed_size_bytes": 4990,
+          "final_crc32": "9c5810f1",
+          "raw_crc32": "9c5810f1",
+          "recomputed_crc32": "9c5810f1",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_BottomSolderMaskLayer.GBS",
+          "uncompressed_size_bytes": 1311,
+          "final_crc32": "3b58ad1d",
+          "raw_crc32": "3b58ad1d",
+          "recomputed_crc32": "3b58ad1d",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_BoardOutlineLayer.GKO",
+          "uncompressed_size_bytes": 745,
+          "final_crc32": "25b020d8",
+          "raw_crc32": "25b020d8",
+          "recomputed_crc32": "25b020d8",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_DocumentLayer.GDL",
+          "uncompressed_size_bytes": 879,
+          "final_crc32": "081c3564",
+          "raw_crc32": "081c3564",
+          "recomputed_crc32": "081c3564",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_InnerLayer1.G1",
+          "uncompressed_size_bytes": 33045,
+          "final_crc32": "4f156f51",
+          "raw_crc32": "4f156f51",
+          "recomputed_crc32": "4f156f51",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_InnerLayer2.G2",
+          "uncompressed_size_bytes": 2485,
+          "final_crc32": "3530a659",
+          "raw_crc32": "3530a659",
+          "recomputed_crc32": "3530a659",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_DrillDrawingLayer.GDD",
+          "uncompressed_size_bytes": 93685,
+          "final_crc32": "0acf9fe0",
+          "raw_crc32": "0acf9fe0",
+          "recomputed_crc32": "0acf9fe0",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Drill_PTH_Through.DRL",
+          "uncompressed_size_bytes": 1277,
+          "final_crc32": "1816119b",
+          "raw_crc32": "1816119b",
+          "recomputed_crc32": "1816119b",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "PCB下单必读.txt",
+          "uncompressed_size_bytes": 94,
+          "final_crc32": "a6567801",
+          "raw_crc32": "a6567801",
+          "recomputed_crc32": "a6567801",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        }
+      ],
+      "removed_raw_members": [
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Drill_PTH_Through_Via.DRL"
+      ],
+      "manufacturing_holes": {
+        "file": "Drill_PTH_Through.DRL",
+        "hole_count": 51,
+        "drill_size_counts": {
+          "0.299720": 2,
+          "0.299999": 38,
+          "0.304800": 1,
+          "0.799998": 8,
+          "1.199998": 2
+        }
+      },
+      "j1_holes": [
+        {
+          "x_mm": 21.889999,
+          "y_mm": 4,
+          "diameter_mm": 0.799998
+        },
+        {
+          "x_mm": 19.349999,
+          "y_mm": 4,
+          "diameter_mm": 0.799998
+        },
+        {
+          "x_mm": 16.809999,
+          "y_mm": 4,
+          "diameter_mm": 0.799998
+        },
+        {
+          "x_mm": 14.269999,
+          "y_mm": 4,
+          "diameter_mm": 0.799998
+        },
+        {
+          "x_mm": 11.729999,
+          "y_mm": 4,
+          "diameter_mm": 0.799998
+        },
+        {
+          "x_mm": 9.189999,
+          "y_mm": 4,
+          "diameter_mm": 0.799998
+        },
+        {
+          "x_mm": 6.649999,
+          "y_mm": 4,
+          "diameter_mm": 0.799998
+        },
+        {
+          "x_mm": 4.109999,
+          "y_mm": 4,
+          "diameter_mm": 0.799998
+        }
+      ],
+      "whole_retained_content_equal": true,
+      "j1_nominal_hole_mm": 0.8,
+      "j1_eight_holes_0_8mm_verified": true
+    },
+    {
+      "board": "Antenna",
+      "final_zip": "../../fabrication/RC07-B-Free-Antenna-2L-Gerber.zip",
+      "official_raw_zip": "B-free-antenna-official-raw-Gerber.zip",
+      "quantity": 5,
+      "copper_layer_files": [
+        "Gerber_TopLayer.GTL",
+        "Gerber_BottomLayer.GBL"
+      ],
+      "copper_layer_count": 2,
+      "outline_size_mm": [
+        44.000001,
+        44.000001
+      ],
+      "outline_closed": true,
+      "manifest_size_mm": [
+        44,
+        44
+      ],
+      "manifest_member_list_exact": true,
+      "manifest_excluded_exact": true,
+      "final_zip_bytes": 15669,
+      "manifest_zip_bytes_match": true,
+      "final_zip_crc_integrity": true,
+      "raw_zip_crc_integrity": true,
+      "member_crc_checks": [
+        {
+          "member": "Gerber_TopLayer.GTL",
+          "uncompressed_size_bytes": 1275,
+          "final_crc32": "5550cb68",
+          "raw_crc32": "5550cb68",
+          "recomputed_crc32": "5550cb68",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_BottomLayer.GBL",
+          "uncompressed_size_bytes": 902,
+          "final_crc32": "b9b3bd4f",
+          "raw_crc32": "b9b3bd4f",
+          "recomputed_crc32": "b9b3bd4f",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_TopSilkscreenLayer.GTO",
+          "uncompressed_size_bytes": 627,
+          "final_crc32": "de51d341",
+          "raw_crc32": "de51d341",
+          "recomputed_crc32": "de51d341",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_BottomSilkscreenLayer.GBO",
+          "uncompressed_size_bytes": 630,
+          "final_crc32": "5c68fc37",
+          "raw_crc32": "5c68fc37",
+          "recomputed_crc32": "5c68fc37",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_TopSolderMaskLayer.GTS",
+          "uncompressed_size_bytes": 706,
+          "final_crc32": "17c5c24a",
+          "raw_crc32": "17c5c24a",
+          "recomputed_crc32": "17c5c24a",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_BottomSolderMaskLayer.GBS",
+          "uncompressed_size_bytes": 709,
+          "final_crc32": "5f2c3ca0",
+          "raw_crc32": "5f2c3ca0",
+          "recomputed_crc32": "5f2c3ca0",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_BoardOutlineLayer.GKO",
+          "uncompressed_size_bytes": 739,
+          "final_crc32": "a8202c7b",
+          "raw_crc32": "a8202c7b",
+          "recomputed_crc32": "a8202c7b",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Gerber_DrillDrawingLayer.GDD",
+          "uncompressed_size_bytes": 55771,
+          "final_crc32": "6029d6c0",
+          "raw_crc32": "6029d6c0",
+          "recomputed_crc32": "6029d6c0",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "Drill_PTH_Through.DRL",
+          "uncompressed_size_bytes": 288,
+          "final_crc32": "3fa610aa",
+          "raw_crc32": "3fa610aa",
+          "recomputed_crc32": "3fa610aa",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        },
+        {
+          "member": "PCB下单必读.txt",
+          "uncompressed_size_bytes": 94,
+          "final_crc32": "a6567801",
+          "raw_crc32": "a6567801",
+          "recomputed_crc32": "a6567801",
+          "crc_and_size_match": true,
+          "bytes_equal": true
+        }
+      ],
+      "removed_raw_members": [
+        "Drill_PTH_Through_Via.DRL"
+      ],
+      "manufacturing_holes": {
+        "file": "Drill_PTH_Through.DRL",
+        "hole_count": 3,
+        "drill_size_counts": {
+          "0.299720": 1,
+          "0.700001": 2
+        }
+      },
+      "j1_holes": [],
+      "whole_retained_content_equal": true
+    }
+  ],
+  "filtering_zh": {
+    "core": "仅移除Gerber_TopPasteMaskLayer.GTP和Drill_PTH_Through_Via.DRL。裸板包不需要焊膏文件；原EP整窗不能当钢网设计。",
+    "antenna": "仅移除Drill_PTH_Through_Via.DRL。完整Drill_PTH_Through.DRL保留全部3个实际孔。",
+    "preservation": "原始官方ZIP和原CAM报告未被改写或删除；最终保留成员的CRC与实际内容均一致。"
+  },
+  "persistence": {
+    "evidence": "persistence-check.json",
+    "api_readback": "B-free-persisted-board-readback.json",
+    "saved_copy_reload_verified": true,
+    "pad_net_readback_checks": 119,
+    "core_j1_holes_mm": [
+      0.7999983999999999,
+      0.7999983999999999,
+      0.7999983999999999,
+      0.7999983999999999,
+      0.7999983999999999,
+      0.7999983999999999,
+      0.7999983999999999,
+      0.7999983999999999
+    ],
+    "antenna_three_corrected_objects_persisted": true,
+    "core_strict_drc": [],
+    "antenna_strict_drc": [],
+    "formal_native_geometry_matches_persisted": {
+      "core": true,
+      "antenna": true
+    },
+    "corrected_objects_vs_plan": [
+      {
+        "id": "a8bd594ca1056fd0",
+        "type": "VIA",
+        "maximum_delta_from_correction_plan_mm": 7.000000002221895e-7,
+        "tolerance_mm": 0.000003,
+        "matches": true
+      },
+      {
+        "id": "f422c2ee4936c9a4",
+        "type": "POLY",
+        "maximum_delta_from_correction_plan_mm": 7.000000045536581e-7,
+        "tolerance_mm": 0.000003,
+        "matches": true
+      },
+      {
+        "id": "1f0773ed47cbae3c",
+        "type": "POLY",
+        "maximum_delta_from_correction_plan_mm": 7.000000002221895e-7,
+        "tolerance_mm": 0.000003,
+        "matches": true
+      }
+    ],
+    "correction_plan": "antenna-correction-plan.json"
+  },
+  "antenna_raw_audit_reconciliation": {
+    "raw_cam_evidence": "antenna-cam-review.json",
+    "raw_audit_source_basis": {
+      "type": "OFFICIAL_API_SOURCE_AFTER_SAVE",
+      "saved": true,
+      "reopen_verified": false,
+      "layer_count_basis": "Two-layer antenna baseline; edits only two POLY and one VIA, CAM has two copper layers."
+    },
+    "raw_audit_issue_codes": [
+      "DUPLICATE_VIA_DRILL_FILE"
+    ],
+    "explanation_zh": "原CAM报告审阅的是保存后的官方原包，当时未进行该修正的副本重载，因此reopen_verified=false真实且保留。后续persistence-check.json及B-free-persisted-board-readback.json补证保存副本重载：两板DRC为空、天线三个修正对象仍在。本报告逐对象比较修正计划，并核最终保留CAM成员与原包一致。旧DUPLICATE_VIA_DRILL_FILE警告仅描述原包；最终包已移除该子集，完整PTH仍保留。",
+    "final_geometry_basis": {
+      "desired_path": {
+        "pad1_to_top_coil": true,
+        "top_coil_to_via": true,
+        "bottom_via_to_pad2": true,
+        "full_terminal_path_present": true
+      },
+      "unintended_top_terminal_short": false,
+      "pad2_closest_top_stroke": {
+        "segment": 1,
+        "a_mm": [
+          2.200001,
+          2.550001
+        ],
+        "b_mm": [
+          41.8,
+          2.550001
+        ],
+        "signed_pad2_to_trace_gap_mm": 0.29943156000000004
+      },
+      "minimum_nonadjacent_trace_gap": {
+        "segments": [
+          0,
+          4
+        ],
+        "gap_mm": 0.2999989999999999
+      },
+      "minimum_copper_to_board_edge_mm": 0.5494300000000001,
+      "top_copper_components": 2,
+      "bottom_copper_components": 2,
+      "copper_bounds_mm": [
+        1.44907,
+        0.5494300000000001,
+        41.999999499999994,
+        42.349999499999996
+      ]
+    },
+    "raw_stale_warning_not_a_final_package_member": true
+  },
+  "remaining_unverified": {
+    "erc_supplier_attribute_reconciliation": false,
+    "core_manual_factory_cam_review": false,
+    "antenna_drill_process_explicit_factory_reply": false,
+    "production_start_and_shipment": false,
+    "connector_mating_fit": false,
+    "ep_solder_quality_and_capacitor_dc_bias": false,
+    "power_current_and_crystal": false,
+    "mcu_hal_compile_and_nci": false,
+    "rf_impedance_tuning_agc_uid_and_placement": false
+  },
+  "erc_current_observation": {
+    "evidence": "../erc-interface/B-erc-ui-observation.json",
+    "fatal": 0,
+    "error": 0,
+    "unique_warning_count": 1,
+    "reason_located": true,
+    "reason_zh": "元件的属性与供应商编号不匹配，编辑器建议使用器件标准化。",
+    "status_zh": "已定位唯一warning；供应商属性协调尚未完成。三页API计数是同一原理图级warning的重复返回，不是三条独立警告。"
+  },
+  "limitations_zh": [
+    "CRC及内容一致性不等于电气、焊接或射频通过。",
+    "孔径为文件几何：J1标称0.8mm，CAM为0.799998mm；部分via为0.29972mm。线圈整体厂审已通过，但普通0.3mm钻孔只有订单备注，没有单独明确的厂方回复。",
+    "本报告继承已存在的官方API保存副本重载证据，没有另行操作EDA重新加载。",
+    "两包均不含SMT、钢网、阻抗控制或VIPPO；两单均已零元确认/支付。核心系统自动审单不能证明人工CAM完成，排产及发货尚未证实。"
+  ],
+  "snapshot_note_zh": "原制造几何与raw审阅证据保留；remaining_unverified与当前订单摘要已按后续报价、支付及厂审事实更新，脱敏原始记录见subsequent_evidence。",
+  "subsequent_evidence": {
+    "orders": "jlc-orders.json",
+    "quotes": [
+      "jlc-core-quote.json",
+      "jlc-antenna-quote.json"
+    ],
+    "procurement": "../procurement/B-procurement-audit.json"
+  },
+  "current_status_zh": "核心Y12与线圈Y13均零元确认/支付完成；最终列表均为下单完成、￥0.00包邮，待发货2单，无未付款订单。Y13明细厂审通过；采购身份已核，1条ERC警告保留，实物未测。排产/发货未证实。",
+  "current_order_completion": {
+    "both_zero_cny_confirmation_and_payment_completed": true,
+    "latest_order_list_observed_date": "2026-10-11",
+    "latest_order_status_observed_at": "2026-10-10T21:34:32.7870172Z",
+    "both_list_status_zh": "下单完成",
+    "each_total_cny": 0,
+    "each_shipping_cny": 0,
+    "awaiting_shipment_count": 2,
+    "unpaid_order_count": 0,
+    "antenna_factory_review_passed": true,
+    "antenna_market_review_time_local": "2026-10-11 04:37:29",
+    "antenna_factory_reply_zh": "5片、单片出货，并提示排产截止时间",
+    "antenna_payment_reference": "JPay20261011005897",
+    "antenna_checkout_cny": {
+      "pcb": 0,
+      "shipping": 0,
+      "tax": 0,
+      "fee": 0,
+      "receipt": 0,
+      "coupon_discount": 20
+    },
+    "core_manual_cam_review_verified": false,
+    "antenna_drill_process_explicit_reply_verified": false,
+    "production_started_verified": false,
+    "shipment_verified": false
+  }
+}

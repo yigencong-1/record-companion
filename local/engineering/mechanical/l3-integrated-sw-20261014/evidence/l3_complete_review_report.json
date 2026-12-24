@@ -1,0 +1,595 @@
+{
+  "model": {
+    "title": "record_companion_l3_integrated_complete.SLDASM",
+    "path": "<WORKSPACE>/local/engineering/mechanical/l3-integrated-sw-20261014/record_companion_l3_integrated_complete.SLDASM",
+    "type": 2,
+    "feature_count": 68,
+    "features": [
+      {
+        "name": "收藏",
+        "type": "FavoriteFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "历史记录",
+        "type": "HistoryFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "选择集",
+        "type": "SelectionSetFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "传感器",
+        "type": "SensorFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "设计活页夹",
+        "type": "DocsFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "注解",
+        "type": "DetailCabinet",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "标注",
+        "type": "InkMarkupFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "光源与相机",
+        "type": "EnvFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "备注",
+        "type": "CommentsFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "方程式",
+        "type": "EqnFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "前视基准面",
+        "type": "RefPlane",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "上视基准面",
+        "type": "RefPlane",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "右视基准面",
+        "type": "RefPlane",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "原点",
+        "type": "OriginProfileFeature",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "01_decorative_shell-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "02_walnut_visual_top-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "03_base_perimeter-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "04_central_bottom_hatch-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "05_rear_service_cover-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "rail_left-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "rail_right-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "frame_front-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "frame_rear-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "post_1-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "post_2-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "post_3-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "post_4-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "06_bearing_support_plate-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "plate_fastener_1-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "plate_fastener_2-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "plate_fastener_3-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "plate_fastener_4-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "07_bearing_placeholder-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "08_main_shaft-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "motor_hanger_L-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "motor_tray_bolt_L-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "motor_hanger_R-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "motor_tray_bolt_R-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "09_motor_tray-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "10_motor_envelope-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "11_motor_output_shaft-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "12_coupling_placeholder-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "13_platter-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "14_decorative_disc-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "15_fixed_light_diffuser-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "speaker_box_L-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "speaker_driver_L-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "speaker_box_R-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "speaker_driver_R-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "rear_bridge_lower_crossmember-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "rear_bridge_post_0-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "rear_bridge_post_1-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "16_rear_seat_bridge-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "17_ring_carrier-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "18_flush_low_ring-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "19_shallow_seat_S1_study-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "20_tag_dummy-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "25_nfc_antenna_removable_tray-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "21_nfc_antenna_envelope-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "22_display_envelope-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "23_battery_envelope-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "24_control_board_envelope-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "26_battery_bottom_service_tray-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "27_reader_rear_service_tray-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "28_pn7160_core_board-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "29_reader_support_L-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "29_reader_support_R-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "配合",
+        "type": "MateGroup",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      }
+    ],
+    "faulty_features": [],
+    "warning_features": [],
+    "unknown_feature_health": []
+  },
+  "cad_spec": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": null,
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [],
+    "cylindrical_faces": [],
+    "errors": [],
+    "unsupported_doc_type": 2,
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "sketch_quality": null,
+  "interference": {
+    "status": "pass",
+    "interference_count": 0,
+    "items": [],
+    "severity": "none",
+    "manual_review_required": true,
+    "options": {
+      "treat_subassemblies_as_components": false,
+      "treat_coincidence_as_interference": false,
+      "ignore_hidden_bodies": false,
+      "show_ignored_interferences": true,
+      "include_multibody_part_interferences": false
+    },
+    "errors": [],
+    "max_volume_mm3": null
+  },
+  "drawing_structure": null,
+  "drawing_layout": null,
+  "previews": [
+    {
+      "path": "<WORKSPACE>/local/engineering/mechanical/l3-integrated-sw-20261014/evidence/l3_complete_isometric.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 145,
+      "dark_pixel_ratio": 1.0,
+      "likely_blank": false
+    },
+    {
+      "path": "<WORKSPACE>/local/engineering/mechanical/l3-integrated-sw-20261014/evidence/l3_complete_front.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 81,
+      "dark_pixel_ratio": 1.0,
+      "likely_blank": false
+    },
+    {
+      "path": "<WORKSPACE>/local/engineering/mechanical/l3-integrated-sw-20261014/evidence/l3_complete_top.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 185,
+      "dark_pixel_ratio": 1.0,
+      "likely_blank": false
+    },
+    {
+      "path": "<WORKSPACE>/local/engineering/mechanical/l3-integrated-sw-20261014/evidence/l3_complete_right.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 114,
+      "dark_pixel_ratio": 0.9814453125,
+      "likely_blank": false
+    }
+  ],
+  "expected_outputs": [
+    {
+      "path": "<WORKSPACE>/local/engineering/mechanical/l3-integrated-sw-20261014/record_companion_l3_integrated_complete.SLDASM",
+      "exists": true,
+      "size_bytes": 237907
+    }
+  ],
+  "checks": {
+    "rebuild_succeeded": true,
+    "model_available": true,
+    "previews_created": true,
+    "previews_not_blank": true,
+    "expected_outputs_exist": true,
+    "feature_summary_available": true,
+    "geometry_measurements_available": false,
+    "geometry_measurements_error_free": true,
+    "feature_errors_absent": true
+  },
+  "review_notes": [
+    "人工或视觉模型仍需检查预览图中的主体、比例、方向、关键部件、重叠/悬空问题。",
+    "若 previews_not_blank 为 false，优先检查视图缩放、模型是否为空、SaveBMP 是否成功。",
+    "若 expected_outputs_exist 为 false，优先检查保存/导出路径和 COM 错误码。"
+  ],
+  "evaluation": {
+    "status": "pass",
+    "score": 100,
+    "issues": [],
+    "recommendations": [],
+    "manual_review_required": true,
+    "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+  },
+  "summary_path": "<WORKSPACE>/local/engineering/mechanical/l3-integrated-sw-20261014/evidence/l3_complete_review_summary.md"
+}

@@ -1,0 +1,13 @@
+{
+  "sketch": {
+    "observed": "SW绘图自动推断相切，将部分目标4.2mm安装孔改为4.373134mm，并导致零厚度拉伸失败。",
+    "resolution": "几何创建时AddToDB=True；尺寸约束时排除Equal=1和Tangent=8（mask1014）；通过原生体积及BRep孔径/孔位复核。",
+    "SDK_signatures": "Installed SW2026 PIA reflection verified Boolean ISketchManager.AddToDB and FullyDefineSketch(Boolean,Boolean,Int32,Boolean,Int32,Object,Int32,Object,Int32,Int32)."
+  },
+  "loading": {
+    "observed": "可用物理内存不足1GB、可用虚拟约2GB；逐个打开组件窗口后OpenDoc6返回空对象且错误码0。",
+    "resolution": "保存关闭仅本轮未完成装配及组件；55个原文档保留且无dirty。用DocumentVisible(False,1)隐藏新零件窗口加载，finally恢复True；基准装配完成后SW私有内存约16GB。",
+    "SDK_signature": "Void ISldWorks.DocumentVisible(Boolean,Int32)"
+  },
+  "obsolete_part": "1mm未使用垫条已删除；最终独立腔顶板由两侧全高壁承接外顶板。"
+}

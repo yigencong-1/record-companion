@@ -1,0 +1,2872 @@
+{
+  "project_uuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+  "closed_and_reopened": true,
+  "eda_version": "4.1.60.198f38ab",
+  "checked_utc": "2026-10-10T13:06:04.331069+00:00",
+  "pages": [
+    {
+      "info": {
+        "documentType": 1,
+        "uuid": "f491049689531f10",
+        "tabId": "f491049689531f10@f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+        "parentProjectUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77"
+      },
+      "wire_count": 47,
+      "components": [
+        {
+          "ref": "U1",
+          "name": "={Value}",
+          "id": "47a26bd715b99190",
+          "supplier": "C3303790",
+          "footprint": {
+            "uuid": "cf7976713cf75a78",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "HVQFN-40_L6.0-W6.0-P0.50-BL-EP4.1"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "近场通信（NFC）控制器",
+            "Supplier Footprint": "HVQFN-40(6x6)",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://www.nxp.com/docs/en/data-sheet/PN7160_PN7161.pdf",
+            "agreement": "FeliCa,ISO 14443A,ISO 14443B,ISO 15693,MIFARE,NFC",
+            "Interface": "I2C",
+            "transmission rate": "-",
+            "Value": "13.56MHz",
+            "Voltage - Supply": "3V~3.6V；1.65V~1.95V",
+            "Quiescent Current": "10.5uA",
+            "Features": "内置天线驱动；低功耗唤醒；内置非易失性存储",
+            "Description": "协议:FeliCa,ISO 14443A,ISO 14443B,ISO 15693,MIFARE,NFC;接口类型:I2C;传输速率:-;"
+          }
+        },
+        {
+          "ref": "J1",
+          "name": "HOST 1x8 / 2.54mm",
+          "id": "e4414daf90ccead5",
+          "supplier": "C9900018349",
+          "footprint": {
+            "uuid": "d1a370b931839b14",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "HDR-TH_8P-P2.54-V-M-3"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "TH2.54_8P_0.6",
+            "Supplier Footprint": "HDR-TH-8P",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "",
+            "Description": "",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "R1",
+          "name": "4.7k pullup - removable",
+          "id": "e613beda339e539f",
+          "supplier": "C23162",
+          "footprint": {
+            "uuid": "479bf030839cf7a2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 4.7kΩ ±1%",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF4701T5E/23889.html",
+            "Type": "厚膜电阻",
+            "Value": "4.7kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "R2",
+          "name": "4.7k pullup - removable",
+          "id": "73be6b5b0f1fd9fc",
+          "supplier": "C23162",
+          "footprint": {
+            "uuid": "479bf030839cf7a2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 4.7kΩ ±1%",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF4701T5E/23889.html",
+            "Type": "厚膜电阻",
+            "Value": "4.7kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "R3",
+          "name": "10k VEN default LOW",
+          "id": "d76243070dc95f01",
+          "supplier": "C25804",
+          "footprint": {
+            "uuid": "479bf030839cf7a2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "R4",
+          "name": "10k DWL default LOW",
+          "id": "6c4182cd02566ad3",
+          "supplier": "C25804",
+          "footprint": {
+            "uuid": "479bf030839cf7a2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "R5",
+          "name": "10k wake default LOW",
+          "id": "5a513d53b39f5653",
+          "supplier": "C25804",
+          "footprint": {
+            "uuid": "479bf030839cf7a2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        }
+      ]
+    },
+    {
+      "info": {
+        "documentType": 1,
+        "uuid": "e478054ed7185f2b",
+        "tabId": "e478054ed7185f2b@f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+        "parentProjectUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77"
+      },
+      "wire_count": 26,
+      "components": [
+        {
+          "ref": "C1",
+          "name": "={Value}",
+          "id": "f06d7a9133bfc706",
+          "supplier": "C19666",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "4.7uF ±10% 16V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/CL10A475KO8NNNC/20375.html",
+            "Value": "4.7uF",
+            "Tolerance": "±10%",
+            "Voltage Rating": "16V",
+            "Temperature Coefficient": "X5R",
+            "Description": "容值:4.7uF;精度:±10%;额定电压:16V;温度系数:X5R;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "C3",
+          "name": "={Value}",
+          "id": "079a7d2aabfa98fe",
+          "supplier": "C19666",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "4.7uF ±10% 16V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/CL10A475KO8NNNC/20375.html",
+            "Value": "4.7uF",
+            "Tolerance": "±10%",
+            "Voltage Rating": "16V",
+            "Temperature Coefficient": "X5R",
+            "Description": "容值:4.7uF;精度:±10%;额定电压:16V;温度系数:X5R;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "C2",
+          "name": "={Value}",
+          "id": "14ff61c29be3116a",
+          "supplier": "C14663",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "100nF ±10% 50V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+            "Value": "100nF",
+            "Tolerance": "±10%",
+            "Voltage Rating": "50V",
+            "Temperature Coefficient": "X7R",
+            "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "C9",
+          "name": "={Value}",
+          "id": "fe32446254a54ccf",
+          "supplier": "C14663",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "100nF ±10% 50V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+            "Value": "100nF",
+            "Tolerance": "±10%",
+            "Voltage Rating": "50V",
+            "Temperature Coefficient": "X7R",
+            "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "C4",
+          "name": "={Value}",
+          "id": "5ef0181615a49bc4",
+          "supplier": "C15849",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "1uF ±10% 50V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/CL10A105KB8NNNC/16531.html",
+            "Value": "1uF",
+            "Tolerance": "±10%",
+            "Voltage Rating": "50V",
+            "Temperature Coefficient": "X5R",
+            "Description": "容值:1uF;精度:±10%;额定电压:50V;温度系数:X5R;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "C5",
+          "name": "={Value}",
+          "id": "1cd00c5ab6985465",
+          "supplier": "C23630",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "2.2uF ±10% 16V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/CL10A225KO8NNNC/24366.html",
+            "Value": "2.2uF",
+            "Tolerance": "±10%",
+            "Voltage Rating": "16V",
+            "Temperature Coefficient": "X5R",
+            "Description": "容值:2.2uF;精度:±10%;额定电压:16V;温度系数:X5R;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "C6",
+          "name": "={Value}",
+          "id": "79546d628db88e84",
+          "supplier": "C23630",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "2.2uF ±10% 16V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/CL10A225KO8NNNC/24366.html",
+            "Value": "2.2uF",
+            "Tolerance": "±10%",
+            "Voltage Rating": "16V",
+            "Temperature Coefficient": "X5R",
+            "Description": "容值:2.2uF;精度:±10%;额定电压:16V;温度系数:X5R;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "C7",
+          "name": "={Value}",
+          "id": "90ea1463614f8acb",
+          "supplier": "C23630",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "2.2uF ±10% 16V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/CL10A225KO8NNNC/24366.html",
+            "Value": "2.2uF",
+            "Tolerance": "±10%",
+            "Voltage Rating": "16V",
+            "Temperature Coefficient": "X5R",
+            "Description": "容值:2.2uF;精度:±10%;额定电压:16V;温度系数:X5R;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "C8",
+          "name": "={Value}",
+          "id": "4570114a31d77c58",
+          "supplier": "C23630",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "2.2uF ±10% 16V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/CL10A225KO8NNNC/24366.html",
+            "Value": "2.2uF",
+            "Tolerance": "±10%",
+            "Voltage Rating": "16V",
+            "Temperature Coefficient": "X5R",
+            "Description": "容值:2.2uF;精度:±10%;额定电压:16V;温度系数:X5R;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "Y1",
+          "name": "27.12MHz - candidate, verify CL/ESR",
+          "id": "73d7d5611b76acb7",
+          "supplier": "C2149103",
+          "footprint": {
+            "uuid": "99ba7a81a4b17ca5",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "CRYSTAL-SMD_4P-L3.2-W2.5-BL"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "27.12MHz ±10ppm 20pF",
+            "Supplier Footprint": "SMD3225-4P",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/3TJ427120ZYFBC/2240761.html",
+            "Type": "贴片晶振",
+            "Value": "27.12MHz",
+            "Normal temperature Frequency Tolerance": "±10ppm",
+            "Load Capacitance": "20pF",
+            "Frequency Stability": "±30ppm",
+            "Equivalent Series Resistance(ESR)": "60Ω",
+            "Operating Temperature": "-40℃~+85℃",
+            "Description": "晶振类型:贴片晶振;频率:27.12MHz;常温频差:±10ppm;负载电容:20pF;频率稳定度:±30ppm;",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "C10",
+          "name": "CL1 TUNE / C0G",
+          "id": "2ce77b148ae7b78a",
+          "supplier": "C9900029884",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "C0603",
+            "Supplier Footprint": "C0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "",
+            "Description": "",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "C11",
+          "name": "CL2 TUNE / C0G",
+          "id": "984958247fea5574",
+          "supplier": "C9900029884",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "C0603",
+            "Supplier Footprint": "C0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "",
+            "Description": "",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        }
+      ]
+    },
+    {
+      "info": {
+        "documentType": 1,
+        "uuid": "0555a131af835473",
+        "tabId": "0555a131af835473@f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+        "parentProjectUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77"
+      },
+      "wire_count": 34,
+      "components": [
+        {
+          "ref": "L1",
+          "name": "L0 TUNE / 160nH reference only",
+          "id": "9adc72fc782933a5",
+          "supplier": "C437367",
+          "footprint": {
+            "uuid": "dfdae53596a7dd8a",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "IND-SMD_L1.6-W0.8-1"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "160nH ±5%",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20191016/C437367_397461E80D86244659B73BD109111241.pdf",
+            "Value": "160nH",
+            "Tolerance": "±5%",
+            "Rated Current": "1A",
+            "Saturation Current (Isat)": "-",
+            "DC Resistance (DCR)": "100mΩ",
+            "Q @ Freq": "-",
+            "Frequency - Self Resonant": "900MHz",
+            "Ratings": "-",
+            "Description": "电感值:160nH;精度:±5%;额定电流:1A;饱和电流(Isat):-;直流电阻(DCR):100mΩ;",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "L2",
+          "name": "L0 TUNE / 160nH reference only",
+          "id": "06afcab4b32b8ba0",
+          "supplier": "C437367",
+          "footprint": {
+            "uuid": "dfdae53596a7dd8a",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "IND-SMD_L1.6-W0.8-1"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "160nH ±5%",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20191016/C437367_397461E80D86244659B73BD109111241.pdf",
+            "Value": "160nH",
+            "Tolerance": "±5%",
+            "Rated Current": "1A",
+            "Saturation Current (Isat)": "-",
+            "DC Resistance (DCR)": "100mΩ",
+            "Q @ Freq": "-",
+            "Frequency - Self Resonant": "900MHz",
+            "Ratings": "-",
+            "Description": "电感值:160nH;精度:±5%;额定电流:1A;饱和电流(Isat):-;直流电阻(DCR):100mΩ;",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "C12",
+          "name": "C0 TUNE",
+          "id": "2b30582a8420a874",
+          "supplier": "C9900029884",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "C0603",
+            "Supplier Footprint": "C0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "",
+            "Description": "",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "C13",
+          "name": "C0 TUNE",
+          "id": "a0da574ef3d6df23",
+          "supplier": "C9900029884",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "C0603",
+            "Supplier Footprint": "C0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "",
+            "Description": "",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "C14",
+          "name": "C1 TUNE",
+          "id": "43d869a0027ea52a",
+          "supplier": "C9900029884",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "C0603",
+            "Supplier Footprint": "C0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "",
+            "Description": "",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "C15",
+          "name": "C1 TUNE",
+          "id": "da5fb389649ff639",
+          "supplier": "C9900029884",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "C0603",
+            "Supplier Footprint": "C0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "",
+            "Description": "",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "C16",
+          "name": "C2 TUNE",
+          "id": "33aa00d14fba3ccf",
+          "supplier": "C9900029884",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "C0603",
+            "Supplier Footprint": "C0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "",
+            "Description": "",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "C17",
+          "name": "C2 TUNE",
+          "id": "48463190a6a8efdd",
+          "supplier": "C9900029884",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "C0603",
+            "Supplier Footprint": "C0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "",
+            "Description": "",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "R6",
+          "name": "Rq TUNE",
+          "id": "c0ed26f8c2470237",
+          "supplier": "C25804",
+          "footprint": {
+            "uuid": "479bf030839cf7a2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "R7",
+          "name": "Rq TUNE",
+          "id": "498b3b02c3381602",
+          "supplier": "C25804",
+          "footprint": {
+            "uuid": "479bf030839cf7a2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "R8",
+          "name": "2.2k initial / LARGE / TUNE",
+          "id": "944ce0102c92c364",
+          "supplier": "C25804",
+          "footprint": {
+            "uuid": "479bf030839cf7a2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "R9",
+          "name": "2.2k initial / LARGE / TUNE",
+          "id": "69ff2e9685a31e01",
+          "supplier": "C25804",
+          "footprint": {
+            "uuid": "479bf030839cf7a2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+            "DesignStatus": "TEMPLATE_NOT_FOR_ORDER"
+          }
+        },
+        {
+          "ref": "R10",
+          "name": "DNP / 6.8k initial SMALL",
+          "id": "b96be54b114bbb31",
+          "supplier": "C25804",
+          "footprint": {
+            "uuid": "479bf030839cf7a2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "R11",
+          "name": "DNP / 6.8k initial SMALL",
+          "id": "c8cf35875f6f4ccd",
+          "supplier": "C25804",
+          "footprint": {
+            "uuid": "479bf030839cf7a2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "J2",
+          "name": "SPLIT COIL / paired lead",
+          "id": "bf154094738f7bcf",
+          "supplier": "C9900010030",
+          "footprint": {
+            "uuid": "e9923b45edd3a8c3",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "HDR-TH_2P-P2.54-V-M"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "HEAD2",
+            "Supplier Footprint": "HDR-TH_2P-P2.54",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "",
+            "Description": "",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "C18",
+          "name": "1nF C0G / RX AC coupling",
+          "id": "56abd0faa7621170",
+          "supplier": "C77026",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "1nF ±5% 50V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200305/C490387_23319AE8C154DEB24C505E6C82A8106A.pdf",
+            "Value": "1nF",
+            "Tolerance": "±5%",
+            "Voltage Rated": "50V",
+            "Temperature Coefficient": "C0G",
+            "Description": "容值:1nF;精度:±5%;额定电压:50V;材质(温度系数):C0G;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        },
+        {
+          "ref": "C19",
+          "name": "1nF C0G / RX AC coupling",
+          "id": "795c01beeab8474a",
+          "supplier": "C77026",
+          "footprint": {
+            "uuid": "6e3cdb69556bce16",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "C0603"
+          },
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "1nF ±5% 50V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200305/C490387_23319AE8C154DEB24C505E6C82A8106A.pdf",
+            "Value": "1nF",
+            "Tolerance": "±5%",
+            "Voltage Rated": "50V",
+            "Temperature Coefficient": "C0G",
+            "Description": "容值:1nF;精度:±5%;额定电压:50V;材质(温度系数):C0G;",
+            "DesignStatus": "CANDIDATE_VERIFY_DC_BIAS_AND_PACKAGE"
+          }
+        }
+      ]
+    }
+  ],
+  "pcbs": [
+    {
+      "info": {
+        "documentType": 3,
+        "uuid": "40a956c37debed6c",
+        "tabId": "40a956c37debed6c@f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+        "parentProjectUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77"
+      },
+      "layers": 4,
+      "components": [
+        {
+          "ref": "U1",
+          "id": "509c54f5823e700a",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "cf7976713cf75a78",
+            "name": "HVQFN-40_L6.0-W6.0-P0.50-BL-EP4.1"
+          },
+          "pads": [
+            {
+              "id": "509c54f5823e700ae4",
+              "number": "1",
+              "x": 502,
+              "y": 588.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "509c54f5823e700ae5",
+              "number": "2",
+              "x": 521.7,
+              "y": 588.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "DWL_REQ"
+            },
+            {
+              "id": "509c54f5823e700ae6",
+              "number": "3",
+              "x": 541.3,
+              "y": 588.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "509c54f5823e700ae7",
+              "number": "4",
+              "x": 561,
+              "y": 588.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "509c54f5823e700ae8",
+              "number": "5",
+              "x": 580.7,
+              "y": 588.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "SDA"
+            },
+            {
+              "id": "509c54f5823e700ae9",
+              "number": "6",
+              "x": 600.4,
+              "y": 588.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "+3V3_IO"
+            },
+            {
+              "id": "509c54f5823e700ae10",
+              "number": "7",
+              "x": 620.1,
+              "y": 588.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "SCL"
+            },
+            {
+              "id": "509c54f5823e700ae11",
+              "number": "8",
+              "x": 639.8,
+              "y": 588.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "IRQ"
+            },
+            {
+              "id": "509c54f5823e700ae12",
+              "number": "9",
+              "x": 659.5,
+              "y": 588.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "509c54f5823e700ae13",
+              "number": "10",
+              "x": 679.1,
+              "y": 588.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "VEN"
+            },
+            {
+              "id": "509c54f5823e700ae14",
+              "number": "11",
+              "x": 710.6,
+              "y": 620.1,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae15",
+              "number": "12",
+              "x": 710.6,
+              "y": 639.8,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "+5V_READER"
+            },
+            {
+              "id": "509c54f5823e700ae16",
+              "number": "13",
+              "x": 710.6,
+              "y": 659.5,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "+5V_READER"
+            },
+            {
+              "id": "509c54f5823e700ae17",
+              "number": "14",
+              "x": 710.6,
+              "y": 679.1,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "TXLDO_OUT"
+            },
+            {
+              "id": "509c54f5823e700ae18",
+              "number": "15",
+              "x": 710.6,
+              "y": 698.8,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "RXN"
+            },
+            {
+              "id": "509c54f5823e700ae19",
+              "number": "16",
+              "x": 710.6,
+              "y": 718.5,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "RXP"
+            },
+            {
+              "id": "509c54f5823e700ae20",
+              "number": "17",
+              "x": 710.6,
+              "y": 738.2,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "VMID"
+            },
+            {
+              "id": "509c54f5823e700ae21",
+              "number": "18",
+              "x": 710.6,
+              "y": 757.9,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "TXLDO_OUT"
+            },
+            {
+              "id": "509c54f5823e700ae22",
+              "number": "19",
+              "x": 710.6,
+              "y": 777.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "TX2"
+            },
+            {
+              "id": "509c54f5823e700ae23",
+              "number": "20",
+              "x": 710.6,
+              "y": 797.2,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "509c54f5823e700ae24",
+              "number": "21",
+              "x": 679.1,
+              "y": 828.7,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "TX1"
+            },
+            {
+              "id": "509c54f5823e700ae25",
+              "number": "22",
+              "x": 659.5,
+              "y": 828.7,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "TXLDO_OUT"
+            },
+            {
+              "id": "509c54f5823e700ae26",
+              "number": "23",
+              "x": 639.8,
+              "y": 828.7,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae27",
+              "number": "24",
+              "x": 620.1,
+              "y": 828.7,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae28",
+              "number": "25",
+              "x": 600.4,
+              "y": 828.7,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae29",
+              "number": "26",
+              "x": 580.7,
+              "y": 828.7,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "CORE_1V8"
+            },
+            {
+              "id": "509c54f5823e700ae30",
+              "number": "27",
+              "x": 561,
+              "y": 828.7,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "CORE_1V8"
+            },
+            {
+              "id": "509c54f5823e700ae31",
+              "number": "28",
+              "x": 541.3,
+              "y": 828.7,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "+5V_READER"
+            },
+            {
+              "id": "509c54f5823e700ae32",
+              "number": "29",
+              "x": 521.7,
+              "y": 828.7,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "XTAL2"
+            },
+            {
+              "id": "509c54f5823e700ae33",
+              "number": "30",
+              "x": 502,
+              "y": 828.7,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "XTAL1"
+            },
+            {
+              "id": "509c54f5823e700ae34",
+              "number": "31",
+              "x": 470.5,
+              "y": 797.2,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "CORE_1V8"
+            },
+            {
+              "id": "509c54f5823e700ae35",
+              "number": "32",
+              "x": 470.5,
+              "y": 777.6,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae36",
+              "number": "33",
+              "x": 470.5,
+              "y": 757.9,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae37",
+              "number": "34",
+              "x": 470.5,
+              "y": 738.2,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae38",
+              "number": "35",
+              "x": 470.5,
+              "y": 718.5,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae39",
+              "number": "36",
+              "x": 470.5,
+              "y": 698.8,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae40",
+              "number": "37",
+              "x": 470.5,
+              "y": 679.1,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae41",
+              "number": "38",
+              "x": 470.5,
+              "y": 659.5,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae42",
+              "number": "39",
+              "x": 470.5,
+              "y": 639.8,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": "WKUP_REQ"
+            },
+            {
+              "id": "509c54f5823e700ae43",
+              "number": "40",
+              "x": 470.5,
+              "y": 620.1,
+              "shape": [
+                "RECT",
+                11.4,
+                35.4,
+                0
+              ],
+              "net": ""
+            },
+            {
+              "id": "509c54f5823e700ae44",
+              "number": "41",
+              "x": 590.6,
+              "y": 708.7,
+              "shape": [
+                "RECT",
+                161.4,
+                161.4,
+                0
+              ],
+              "net": "GND"
+            }
+          ]
+        },
+        {
+          "ref": "J1",
+          "id": "f9b8f03bd72ffcb2",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "d1a370b931839b14",
+            "name": "HDR-TH_8P-P2.54-V-M-3"
+          },
+          "pads": [
+            {
+              "id": "f9b8f03bd72ffcb2e16",
+              "number": "8",
+              "x": 118.1,
+              "y": 979.9,
+              "shape": [
+                "ELLIPSE",
+                59.1,
+                59.1
+              ],
+              "net": "DWL_REQ"
+            },
+            {
+              "id": "f9b8f03bd72ffcb2e17",
+              "number": "7",
+              "x": 118.1,
+              "y": 879.9,
+              "shape": [
+                "ELLIPSE",
+                59.1,
+                59.1
+              ],
+              "net": "VEN"
+            },
+            {
+              "id": "f9b8f03bd72ffcb2e18",
+              "number": "6",
+              "x": 118.1,
+              "y": 779.9,
+              "shape": [
+                "ELLIPSE",
+                59.1,
+                59.1
+              ],
+              "net": "IRQ"
+            },
+            {
+              "id": "f9b8f03bd72ffcb2e19",
+              "number": "5",
+              "x": 118.1,
+              "y": 679.9,
+              "shape": [
+                "ELLIPSE",
+                59.1,
+                59.1
+              ],
+              "net": "SCL"
+            },
+            {
+              "id": "f9b8f03bd72ffcb2e20",
+              "number": "4",
+              "x": 118.1,
+              "y": 579.9,
+              "shape": [
+                "ELLIPSE",
+                59.1,
+                59.1
+              ],
+              "net": "SDA"
+            },
+            {
+              "id": "f9b8f03bd72ffcb2e21",
+              "number": "3",
+              "x": 118.1,
+              "y": 479.9,
+              "shape": [
+                "ELLIPSE",
+                59.1,
+                59.1
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "f9b8f03bd72ffcb2e22",
+              "number": "2",
+              "x": 118.1,
+              "y": 379.9,
+              "shape": [
+                "ELLIPSE",
+                59.1,
+                59.1
+              ],
+              "net": "+3V3_IO"
+            },
+            {
+              "id": "f9b8f03bd72ffcb2e23",
+              "number": "1",
+              "x": 118.1,
+              "y": 279.9,
+              "shape": [
+                "RECT",
+                59.1,
+                66.9,
+                0
+              ],
+              "net": "+5V_READER"
+            }
+          ]
+        },
+        {
+          "ref": "R1",
+          "id": "1607058fa8f14003",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "479bf030839cf7a2",
+            "name": "R0603"
+          },
+          "pads": [
+            {
+              "id": "1607058fa8f14003e7",
+              "number": "2",
+              "x": 305.3,
+              "y": 275.6,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "SDA"
+            },
+            {
+              "id": "1607058fa8f14003e8",
+              "number": "1",
+              "x": 245.9,
+              "y": 275.6,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "+3V3_IO"
+            }
+          ]
+        },
+        {
+          "ref": "R2",
+          "id": "0c1d7685dc476f01",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "479bf030839cf7a2",
+            "name": "R0603"
+          },
+          "pads": [
+            {
+              "id": "0c1d7685dc476f01e7",
+              "number": "2",
+              "x": 305.3,
+              "y": 157.5,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "SCL"
+            },
+            {
+              "id": "0c1d7685dc476f01e8",
+              "number": "1",
+              "x": 245.9,
+              "y": 157.5,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "+3V3_IO"
+            }
+          ]
+        },
+        {
+          "ref": "R3",
+          "id": "24e2b8b2ba6c8029",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "479bf030839cf7a2",
+            "name": "R0603"
+          },
+          "pads": [
+            {
+              "id": "24e2b8b2ba6c8029e7",
+              "number": "2",
+              "x": 423.4,
+              "y": 472.4,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "24e2b8b2ba6c8029e8",
+              "number": "1",
+              "x": 364,
+              "y": 472.4,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "VEN"
+            }
+          ]
+        },
+        {
+          "ref": "R4",
+          "id": "ae068cbde0b7e77c",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "479bf030839cf7a2",
+            "name": "R0603"
+          },
+          "pads": [
+            {
+              "id": "ae068cbde0b7e77ce7",
+              "number": "2",
+              "x": 423.4,
+              "y": 590.6,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "ae068cbde0b7e77ce8",
+              "number": "1",
+              "x": 364,
+              "y": 590.6,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "DWL_REQ"
+            }
+          ]
+        },
+        {
+          "ref": "R5",
+          "id": "478a73a298a5919a",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "479bf030839cf7a2",
+            "name": "R0603"
+          },
+          "pads": [
+            {
+              "id": "478a73a298a5919ae7",
+              "number": "2",
+              "x": 305.3,
+              "y": 1063,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "478a73a298a5919ae8",
+              "number": "1",
+              "x": 245.9,
+              "y": 1063,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "WKUP_REQ"
+            }
+          ]
+        },
+        {
+          "ref": "C1",
+          "id": "404ae2ebeeec3419",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "404ae2ebeeec3419e14",
+              "number": "2",
+              "x": 393.7,
+              "y": 854.3,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "404ae2ebeeec3419e15",
+              "number": "1",
+              "x": 393.7,
+              "y": 799.2,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "+5V_READER"
+            }
+          ]
+        },
+        {
+          "ref": "C2",
+          "id": "9621b54f1d9fc548",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "9621b54f1d9fc548e14",
+              "number": "2",
+              "x": 393.7,
+              "y": 736.2,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "9621b54f1d9fc548e15",
+              "number": "1",
+              "x": 393.7,
+              "y": 681.1,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "+5V_READER"
+            }
+          ]
+        },
+        {
+          "ref": "C3",
+          "id": "97e9c8c8690ca247",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "97e9c8c8690ca247e14",
+              "number": "2",
+              "x": 551.2,
+              "y": 933.1,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "97e9c8c8690ca247e15",
+              "number": "1",
+              "x": 551.2,
+              "y": 878,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "+5V_READER"
+            }
+          ]
+        },
+        {
+          "ref": "C4",
+          "id": "964545de68fe3945",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "964545de68fe3945e14",
+              "number": "2",
+              "x": 393.7,
+              "y": 972.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "964545de68fe3945e15",
+              "number": "1",
+              "x": 393.7,
+              "y": 917.3,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "+3V3_IO"
+            }
+          ]
+        },
+        {
+          "ref": "C5",
+          "id": "0bf171f601e26d4d",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "0bf171f601e26d4de14",
+              "number": "2",
+              "x": 748,
+              "y": 933.1,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "0bf171f601e26d4de15",
+              "number": "1",
+              "x": 748,
+              "y": 878,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "CORE_1V8"
+            }
+          ]
+        },
+        {
+          "ref": "C6",
+          "id": "db5a9acd7b2edc81",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "db5a9acd7b2edc81e14",
+              "number": "2",
+              "x": 826.8,
+              "y": 933.1,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "db5a9acd7b2edc81e15",
+              "number": "1",
+              "x": 826.8,
+              "y": 878,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "CORE_1V8"
+            }
+          ]
+        },
+        {
+          "ref": "C7",
+          "id": "08c48c51d62835e9",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "08c48c51d62835e9e14",
+              "number": "2",
+              "x": 590.6,
+              "y": 539.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "08c48c51d62835e9e15",
+              "number": "1",
+              "x": 590.6,
+              "y": 484.3,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "TXLDO_OUT"
+            }
+          ]
+        },
+        {
+          "ref": "C8",
+          "id": "0c224eb453d8ca31",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "0c224eb453d8ca31e14",
+              "number": "2",
+              "x": 826.8,
+              "y": 539.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "0c224eb453d8ca31e15",
+              "number": "1",
+              "x": 826.8,
+              "y": 484.3,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "TXLDO_OUT"
+            }
+          ]
+        },
+        {
+          "ref": "C9",
+          "id": "ccd0d8a95b0ebf5d",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "ccd0d8a95b0ebf5de14",
+              "number": "2",
+              "x": 787.4,
+              "y": 657.5,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "ccd0d8a95b0ebf5de15",
+              "number": "1",
+              "x": 787.4,
+              "y": 602.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "VMID"
+            }
+          ]
+        },
+        {
+          "ref": "Y1",
+          "id": "3d86c8ef305da466",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "99ba7a81a4b17ca5",
+            "name": "CRYSTAL-SMD_4P-L3.2-W2.5-BL"
+          },
+          "pads": [
+            {
+              "id": "3d86c8ef305da466e13",
+              "number": "1",
+              "x": 547.2,
+              "y": 1029.5,
+              "shape": [
+                "RECT",
+                55.1,
+                47.2,
+                0
+              ],
+              "net": "XTAL1"
+            },
+            {
+              "id": "3d86c8ef305da466e14",
+              "number": "2",
+              "x": 633.9,
+              "y": 1029.5,
+              "shape": [
+                "RECT",
+                55.1,
+                47.2,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "3d86c8ef305da466e15",
+              "number": "3",
+              "x": 633.9,
+              "y": 1096.5,
+              "shape": [
+                "RECT",
+                55.1,
+                47.2,
+                0
+              ],
+              "net": "XTAL2"
+            },
+            {
+              "id": "3d86c8ef305da466e16",
+              "number": "4",
+              "x": 547.2,
+              "y": 1096.5,
+              "shape": [
+                "RECT",
+                55.1,
+                47.2,
+                0
+              ],
+              "net": "GND"
+            }
+          ]
+        },
+        {
+          "ref": "C10",
+          "id": "136a4cf994966975",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "136a4cf994966975e14",
+              "number": "2",
+              "x": 433.1,
+              "y": 1090.6,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "136a4cf994966975e15",
+              "number": "1",
+              "x": 433.1,
+              "y": 1035.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "XTAL1"
+            }
+          ]
+        },
+        {
+          "ref": "C11",
+          "id": "52b1cd28fa6f1f9e",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "52b1cd28fa6f1f9ee14",
+              "number": "2",
+              "x": 748,
+              "y": 1090.6,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "52b1cd28fa6f1f9ee15",
+              "number": "1",
+              "x": 748,
+              "y": 1035.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "XTAL2"
+            }
+          ]
+        },
+        {
+          "ref": "L1",
+          "id": "19915b91bad5c732",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "dfdae53596a7dd8a",
+            "name": "IND-SMD_L1.6-W0.8-1"
+          },
+          "pads": [
+            {
+              "id": "19915b91bad5c732e15",
+              "number": "1",
+              "x": 933.1,
+              "y": 787.4,
+              "shape": [
+                "RECT",
+                31.5,
+                34,
+                0
+              ],
+              "net": "TX1"
+            },
+            {
+              "id": "19915b91bad5c732e16",
+              "number": "2",
+              "x": 878,
+              "y": 787.4,
+              "shape": [
+                "RECT",
+                31.5,
+                34,
+                0
+              ],
+              "net": "EMC_P"
+            }
+          ]
+        },
+        {
+          "ref": "L2",
+          "id": "ccec1b8b995a1e44",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "dfdae53596a7dd8a",
+            "name": "IND-SMD_L1.6-W0.8-1"
+          },
+          "pads": [
+            {
+              "id": "ccec1b8b995a1e44e15",
+              "number": "1",
+              "x": 933.1,
+              "y": 629.9,
+              "shape": [
+                "RECT",
+                31.5,
+                34,
+                0
+              ],
+              "net": "TX2"
+            },
+            {
+              "id": "ccec1b8b995a1e44e16",
+              "number": "2",
+              "x": 878,
+              "y": 629.9,
+              "shape": [
+                "RECT",
+                31.5,
+                34,
+                0
+              ],
+              "net": "EMC_N"
+            }
+          ]
+        },
+        {
+          "ref": "C12",
+          "id": "920484cb6d962d52",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "920484cb6d962d52e14",
+              "number": "2",
+              "x": 1023.6,
+              "y": 933.1,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "920484cb6d962d52e15",
+              "number": "1",
+              "x": 1023.6,
+              "y": 878,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "EMC_P"
+            }
+          ]
+        },
+        {
+          "ref": "C13",
+          "id": "6e441d7f6fe64ff2",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "6e441d7f6fe64ff2e14",
+              "number": "2",
+              "x": 1023.6,
+              "y": 539.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "6e441d7f6fe64ff2e15",
+              "number": "1",
+              "x": 1023.6,
+              "y": 484.3,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "EMC_N"
+            }
+          ]
+        },
+        {
+          "ref": "C14",
+          "id": "ae7ae7d2b48075cb",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "ae7ae7d2b48075cbe14",
+              "number": "2",
+              "x": 1129.9,
+              "y": 787.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "MATCH_P"
+            },
+            {
+              "id": "ae7ae7d2b48075cbe15",
+              "number": "1",
+              "x": 1074.8,
+              "y": 787.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "EMC_P"
+            }
+          ]
+        },
+        {
+          "ref": "C15",
+          "id": "b71e7e754ceb82fe",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "b71e7e754ceb82fee14",
+              "number": "2",
+              "x": 1129.9,
+              "y": 629.9,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "MATCH_N"
+            },
+            {
+              "id": "b71e7e754ceb82fee15",
+              "number": "1",
+              "x": 1074.8,
+              "y": 629.9,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "EMC_N"
+            }
+          ]
+        },
+        {
+          "ref": "C16",
+          "id": "5763453bd511384c",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "5763453bd511384ce14",
+              "number": "2",
+              "x": 1259.8,
+              "y": 933.1,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "5763453bd511384ce15",
+              "number": "1",
+              "x": 1259.8,
+              "y": 878,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "MATCH_P"
+            }
+          ]
+        },
+        {
+          "ref": "C17",
+          "id": "1382b8e7f6622724",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "1382b8e7f6622724e14",
+              "number": "2",
+              "x": 1259.8,
+              "y": 539.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "GND"
+            },
+            {
+              "id": "1382b8e7f6622724e15",
+              "number": "1",
+              "x": 1259.8,
+              "y": 484.3,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "MATCH_N"
+            }
+          ]
+        },
+        {
+          "ref": "R6",
+          "id": "3918c7a2b4f387ff",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "479bf030839cf7a2",
+            "name": "R0603"
+          },
+          "pads": [
+            {
+              "id": "3918c7a2b4f387ffe7",
+              "number": "2",
+              "x": 1447,
+              "y": 787.4,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "ANT_P"
+            },
+            {
+              "id": "3918c7a2b4f387ffe8",
+              "number": "1",
+              "x": 1387.7,
+              "y": 787.4,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "MATCH_P"
+            }
+          ]
+        },
+        {
+          "ref": "R7",
+          "id": "8c4468a436f9ad8d",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "479bf030839cf7a2",
+            "name": "R0603"
+          },
+          "pads": [
+            {
+              "id": "8c4468a436f9ad8de7",
+              "number": "2",
+              "x": 1447,
+              "y": 629.9,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "ANT_N"
+            },
+            {
+              "id": "8c4468a436f9ad8de8",
+              "number": "1",
+              "x": 1387.7,
+              "y": 629.9,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "MATCH_N"
+            }
+          ]
+        },
+        {
+          "ref": "J2",
+          "id": "786d4cebeba9c0c0",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "e9923b45edd3a8c3",
+            "name": "HDR-TH_2P-P2.54-V-M"
+          },
+          "pads": [
+            {
+              "id": "786d4cebeba9c0c0e10",
+              "number": "1",
+              "x": 1603.5,
+              "y": 708.7,
+              "shape": [
+                "RECT",
+                78.7,
+                78.7,
+                0
+              ],
+              "net": "ANT_P"
+            },
+            {
+              "id": "786d4cebeba9c0c0e11",
+              "number": "2",
+              "x": 1703.5,
+              "y": 708.7,
+              "shape": [
+                "ELLIPSE",
+                78.7,
+                78.7
+              ],
+              "net": "ANT_N"
+            }
+          ]
+        },
+        {
+          "ref": "C18",
+          "id": "a6d785bfea44c19a",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "a6d785bfea44c19ae14",
+              "number": "2",
+              "x": 933.1,
+              "y": 1102.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "RX_P_TAP"
+            },
+            {
+              "id": "a6d785bfea44c19ae15",
+              "number": "1",
+              "x": 878,
+              "y": 1102.4,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "RXP"
+            }
+          ]
+        },
+        {
+          "ref": "C19",
+          "id": "d5471911ecb8d4fe",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "6e3cdb69556bce16",
+            "name": "C0603"
+          },
+          "pads": [
+            {
+              "id": "d5471911ecb8d4fee14",
+              "number": "2",
+              "x": 933.1,
+              "y": 354.3,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "RX_N_TAP"
+            },
+            {
+              "id": "d5471911ecb8d4fee15",
+              "number": "1",
+              "x": 878,
+              "y": 354.3,
+              "shape": [
+                "RECT",
+                31.5,
+                35.4,
+                0
+              ],
+              "net": "RXN"
+            }
+          ]
+        },
+        {
+          "ref": "R8",
+          "id": "4f902b62f388ca23",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "479bf030839cf7a2",
+            "name": "R0603"
+          },
+          "pads": [
+            {
+              "id": "4f902b62f388ca23e7",
+              "number": "2",
+              "x": 1132,
+              "y": 1102.4,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "EMC_P"
+            },
+            {
+              "id": "4f902b62f388ca23e8",
+              "number": "1",
+              "x": 1072.7,
+              "y": 1102.4,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "RX_P_TAP"
+            }
+          ]
+        },
+        {
+          "ref": "R9",
+          "id": "cd5905a8b9ecc661",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "479bf030839cf7a2",
+            "name": "R0603"
+          },
+          "pads": [
+            {
+              "id": "cd5905a8b9ecc661e7",
+              "number": "2",
+              "x": 1132,
+              "y": 354.3,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "EMC_N"
+            },
+            {
+              "id": "cd5905a8b9ecc661e8",
+              "number": "1",
+              "x": 1072.7,
+              "y": 354.3,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "RX_N_TAP"
+            }
+          ]
+        },
+        {
+          "ref": "R10",
+          "id": "1603c97673fcb9ac",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "479bf030839cf7a2",
+            "name": "R0603"
+          },
+          "pads": [
+            {
+              "id": "1603c97673fcb9ace7",
+              "number": "2",
+              "x": 1368.2,
+              "y": 1102.4,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "ANT_P"
+            },
+            {
+              "id": "1603c97673fcb9ace8",
+              "number": "1",
+              "x": 1308.9,
+              "y": 1102.4,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "RX_P_TAP"
+            }
+          ]
+        },
+        {
+          "ref": "R11",
+          "id": "b07c673e34a5057e",
+          "footprint": {
+            "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+            "uuid": "479bf030839cf7a2",
+            "name": "R0603"
+          },
+          "pads": [
+            {
+              "id": "b07c673e34a5057ee7",
+              "number": "2",
+              "x": 1368.2,
+              "y": 354.3,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "ANT_N"
+            },
+            {
+              "id": "b07c673e34a5057ee8",
+              "number": "1",
+              "x": 1308.9,
+              "y": 354.3,
+              "shape": [
+                "RECT",
+                31.8,
+                34,
+                0
+              ],
+              "net": "RX_N_TAP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "info": {
+        "documentType": 3,
+        "uuid": "34ba33d1d53720c2",
+        "tabId": "34ba33d1d53720c2@f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+        "parentProjectUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77"
+      },
+      "layers": 2,
+      "components": []
+    }
+  ],
+  "net_label_source_font_size": 7,
+  "image_review": "All three API-exported PNG pages inspected after font correction",
+  "cli_open_result": "Open wrapper timed out verifying current-project API; session appeared and all document UUIDs/parent UUIDs were independently verified via official API."
+}

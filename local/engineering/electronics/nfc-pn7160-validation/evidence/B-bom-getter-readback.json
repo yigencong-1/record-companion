@@ -1,0 +1,234 @@
+{
+  "ok": true,
+  "value": {
+    "info": {
+      "documentType": 3,
+      "uuid": "40a956c37debed6c",
+      "tabId": "40a956c37debed6c@5b88b9eed7aceee93640aa81ace2e153752690e9ae8bac8de373aae5db501217",
+      "parentProjectUuid": "5b88b9eed7aceee93640aa81ace2e153752690e9ae8bac8de373aae5db501217"
+    },
+    "components": [
+      {
+        "ref": "U1",
+        "addIntoBom": true,
+        "supplier": "C3303790",
+        "value": "PN7160A1HN/C100Y"
+      },
+      {
+        "ref": "J1",
+        "addIntoBom": true,
+        "supplier": "C9900018349"
+      },
+      {
+        "ref": "R1",
+        "addIntoBom": true,
+        "supplier": "C23162",
+        "value": "4.7kΩ"
+      },
+      {
+        "ref": "R2",
+        "addIntoBom": true,
+        "supplier": "C23162",
+        "value": "4.7kΩ"
+      },
+      {
+        "ref": "R3",
+        "addIntoBom": true,
+        "supplier": "C25804",
+        "value": "10kΩ"
+      },
+      {
+        "ref": "R4",
+        "addIntoBom": true,
+        "supplier": "C25804",
+        "value": "10kΩ"
+      },
+      {
+        "ref": "R5",
+        "addIntoBom": true,
+        "supplier": "C25804",
+        "value": "10kΩ"
+      },
+      {
+        "ref": "C1",
+        "addIntoBom": true,
+        "supplier": "C19666",
+        "value": "4.7uF"
+      },
+      {
+        "ref": "C2",
+        "addIntoBom": true,
+        "supplier": "C14663",
+        "value": "100nF"
+      },
+      {
+        "ref": "C3",
+        "addIntoBom": true,
+        "supplier": "C19666",
+        "value": "4.7uF"
+      },
+      {
+        "ref": "C4",
+        "addIntoBom": true,
+        "supplier": "C15849",
+        "value": "1uF"
+      },
+      {
+        "ref": "C5",
+        "addIntoBom": true,
+        "supplier": "C23630",
+        "value": "2.2uF"
+      },
+      {
+        "ref": "C6",
+        "addIntoBom": true,
+        "supplier": "C23630",
+        "value": "2.2uF"
+      },
+      {
+        "ref": "C7",
+        "addIntoBom": true,
+        "supplier": "C23630",
+        "value": "2.2uF"
+      },
+      {
+        "ref": "C8",
+        "addIntoBom": true,
+        "supplier": "C23630",
+        "value": "2.2uF"
+      },
+      {
+        "ref": "C9",
+        "addIntoBom": true,
+        "supplier": "C14663",
+        "value": "100nF"
+      },
+      {
+        "ref": "J2",
+        "addIntoBom": true,
+        "supplier": "C9900010030"
+      },
+      {
+        "ref": "C18",
+        "addIntoBom": true,
+        "supplier": "C77026",
+        "value": "1nF"
+      },
+      {
+        "ref": "C19",
+        "addIntoBom": true,
+        "supplier": "C77026",
+        "value": "1nF"
+      },
+      {
+        "ref": "Y1",
+        "addIntoBom": true,
+        "supplier": "C3008209",
+        "value": "27.12MHz"
+      },
+      {
+        "ref": "C10",
+        "addIntoBom": true,
+        "supplier": "C519488",
+        "value": "13pF"
+      },
+      {
+        "ref": "C11",
+        "addIntoBom": true,
+        "supplier": "C519488",
+        "value": "13pF"
+      },
+      {
+        "ref": "L1",
+        "addIntoBom": true,
+        "supplier": "C437367",
+        "value": "160nH"
+      },
+      {
+        "ref": "L2",
+        "addIntoBom": true,
+        "supplier": "C437367",
+        "value": "160nH"
+      },
+      {
+        "ref": "C12",
+        "addIntoBom": true,
+        "supplier": "C519562",
+        "value": "330pF"
+      },
+      {
+        "ref": "C13",
+        "addIntoBom": true,
+        "supplier": "C519562",
+        "value": "330pF"
+      },
+      {
+        "ref": "C14",
+        "addIntoBom": true,
+        "supplier": "C513699",
+        "value": "68pF"
+      },
+      {
+        "ref": "C15",
+        "addIntoBom": true,
+        "supplier": "C513699",
+        "value": "68pF"
+      },
+      {
+        "ref": "C16",
+        "addIntoBom": true,
+        "supplier": "C513648",
+        "value": "100pF"
+      },
+      {
+        "ref": "C17",
+        "addIntoBom": true,
+        "supplier": "C513648",
+        "value": "100pF"
+      },
+      {
+        "ref": "R6",
+        "addIntoBom": true,
+        "supplier": "C17952",
+        "value": "2.7Ω"
+      },
+      {
+        "ref": "R7",
+        "addIntoBom": true,
+        "supplier": "C17952",
+        "value": "2.7Ω"
+      },
+      {
+        "ref": "R8",
+        "addIntoBom": true,
+        "supplier": "C4190",
+        "value": "2.2kΩ"
+      },
+      {
+        "ref": "R9",
+        "addIntoBom": true,
+        "supplier": "C4190",
+        "value": "2.2kΩ"
+      },
+      {
+        "ref": "R10",
+        "addIntoBom": false,
+        "supplier": "C23212",
+        "value": "6.8kΩ"
+      },
+      {
+        "ref": "R11",
+        "addIntoBom": false,
+        "supplier": "C23212",
+        "value": "6.8kΩ"
+      }
+    ],
+    "counts": {
+      "lines": 221,
+      "vias": 41,
+      "fills": 1
+    }
+  },
+  "logs": [],
+  "durationMs": 7566
+}

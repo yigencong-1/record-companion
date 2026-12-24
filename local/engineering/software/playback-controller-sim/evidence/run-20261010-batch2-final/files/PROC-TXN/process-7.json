@@ -1,0 +1,14 @@
+{
+  "request_id": "process-A",
+  "command": "SAVE_BINDING",
+  "payload": {
+    "card_key": "ISO14443A:01020304",
+    "binding": {
+      "kind": "A",
+      "target_kind": "TRACK",
+      "target_id": "t4",
+      "revision": 1
+    }
+  },
+  "barrier": "receipt_written"
+}

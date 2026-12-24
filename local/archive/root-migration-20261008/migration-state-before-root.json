@@ -1,0 +1,384 @@
+{
+  "outerRoot": "<WORKSPACE>/",
+  "sourceRoot": "<OLD_WORKSPACE>/",
+  "innerRoot": "<WORKSPACE>/record-companion",
+  "privateRoot": "<WORKSPACE>/private",
+  "sourceHead": "9e061ea55f078361a8305b4fae6fa509239ac958",
+  "sourceStatus": [],
+  "legacyEntries": [
+    ".agents",
+    ".git",
+    "assets",
+    "docs",
+    "firmware",
+    "hardware",
+    "mechanical",
+    "references",
+    ".gitignore",
+    "AGENTS.md",
+    "CONTRIBUTING.md",
+    "README.md"
+  ],
+  "legacyFiles": [
+    {
+      "relative": ".agents\\skills\\.gitkeep",
+      "length": 0
+    },
+    {
+      "relative": ".git\\COMMIT_EDITMSG",
+      "length": 47
+    },
+    {
+      "relative": ".git\\config",
+      "length": 310
+    },
+    {
+      "relative": ".git\\description",
+      "length": 73
+    },
+    {
+      "relative": ".git\\HEAD",
+      "length": 21
+    },
+    {
+      "relative": ".git\\hooks\\applypatch-msg.sample",
+      "length": 478
+    },
+    {
+      "relative": ".git\\hooks\\commit-msg.sample",
+      "length": 896
+    },
+    {
+      "relative": ".git\\hooks\\fsmonitor-watchman.sample",
+      "length": 4726
+    },
+    {
+      "relative": ".git\\hooks\\post-update.sample",
+      "length": 189
+    },
+    {
+      "relative": ".git\\hooks\\pre-applypatch.sample",
+      "length": 424
+    },
+    {
+      "relative": ".git\\hooks\\pre-commit.sample",
+      "length": 1649
+    },
+    {
+      "relative": ".git\\hooks\\pre-merge-commit.sample",
+      "length": 416
+    },
+    {
+      "relative": ".git\\hooks\\prepare-commit-msg.sample",
+      "length": 1492
+    },
+    {
+      "relative": ".git\\hooks\\pre-push.sample",
+      "length": 1374
+    },
+    {
+      "relative": ".git\\hooks\\pre-rebase.sample",
+      "length": 4898
+    },
+    {
+      "relative": ".git\\hooks\\pre-receive.sample",
+      "length": 544
+    },
+    {
+      "relative": ".git\\hooks\\push-to-checkout.sample",
+      "length": 2783
+    },
+    {
+      "relative": ".git\\hooks\\sendemail-validate.sample",
+      "length": 2308
+    },
+    {
+      "relative": ".git\\hooks\\update.sample",
+      "length": 3650
+    },
+    {
+      "relative": ".git\\index",
+      "length": 1741
+    },
+    {
+      "relative": ".git\\info\\exclude",
+      "length": 240
+    },
+    {
+      "relative": ".git\\logs\\HEAD",
+      "length": 373
+    },
+    {
+      "relative": ".git\\logs\\refs\\heads\\main",
+      "length": 373
+    },
+    {
+      "relative": ".git\\logs\\refs\\remotes\\origin\\main",
+      "length": 292
+    },
+    {
+      "relative": ".git\\objects\\0d\\6d8abd26e22e27ad2d6f7bb145f418a651629b",
+      "length": 1775
+    },
+    {
+      "relative": ".git\\objects\\29\\1c7b4cba337816978c623f25f4f8d4815afce1",
+      "length": 1012
+    },
+    {
+      "relative": ".git\\objects\\29\\92951e322866b128498ff1cbd298a6465b7553",
+      "length": 1890
+    },
+    {
+      "relative": ".git\\objects\\35\\c9877514eee3d084169343f487dd6e13dc27f7",
+      "length": 145
+    },
+    {
+      "relative": ".git\\objects\\4d\\3cbc4129136872365e071de65ecd0131cbc17a",
+      "length": 85
+    },
+    {
+      "relative": ".git\\objects\\58\\8a3d4edeed1e45be37c13ca059c886d433640e",
+      "length": 1564
+    },
+    {
+      "relative": ".git\\objects\\59\\f77e070fce84bc4dd079fbbe6050f1493877a1",
+      "length": 201
+    },
+    {
+      "relative": ".git\\objects\\63\\41b2e2aaa0bbc589dc3c9f7be42649bacc7915",
+      "length": 1658
+    },
+    {
+      "relative": ".git\\objects\\6a\\9498667ee3bdaa23a76181867860fce5372b9a",
+      "length": 1108
+    },
+    {
+      "relative": ".git\\objects\\74\\3457cc82ebd934bd64d285ab70e57d429249cc",
+      "length": 1169
+    },
+    {
+      "relative": ".git\\objects\\82\\8d9468dc393bf901c68df8922529ba9c35a269",
+      "length": 274
+    },
+    {
+      "relative": ".git\\objects\\8c\\ab4e2aeb2ae1d92328d1ea4e22f58cf87e452c",
+      "length": 2909
+    },
+    {
+      "relative": ".git\\objects\\8e\\c74fac527b9bdad56710cc3a8bfd441fff277c",
+      "length": 3398
+    },
+    {
+      "relative": ".git\\objects\\ac\\1aaefce882375d8483fa1a8c13939ad2e68f77",
+      "length": 273
+    },
+    {
+      "relative": ".git\\objects\\b8\\3afaa92a36189918db35f8c8d8c8119029a33b",
+      "length": 183
+    },
+    {
+      "relative": ".git\\objects\\c0\\7bad9f8e2487f1dbe20790289367013a20d60d",
+      "length": 1332
+    },
+    {
+      "relative": ".git\\objects\\d3\\c1c9776a6471178c520d81481f23039cf08197",
+      "length": 2117
+    },
+    {
+      "relative": ".git\\objects\\d5\\64d0bc3dd917926892c55e3706cc116d5b165e",
+      "length": 53
+    },
+    {
+      "relative": ".git\\objects\\d8\\57d3865951ae2f43b2fb3ec2f17371df3e2312",
+      "length": 278
+    },
+    {
+      "relative": ".git\\objects\\e0\\773b0e2f3c7151c19799ca24a9fd43a8b847c3",
+      "length": 48
+    },
+    {
+      "relative": ".git\\objects\\e2\\c50bb46d6cc98a4426bac1b4925b0facb6bddd",
+      "length": 1075
+    },
+    {
+      "relative": ".git\\objects\\e6\\9de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "length": 15
+    },
+    {
+      "relative": ".git\\objects\\e8\\97bb7057b1be84c7c59147e3aa5b57f6db3560",
+      "length": 279
+    },
+    {
+      "relative": ".git\\objects\\f2\\1318ce42f2c185528e2622fd0baa42026e0299",
+      "length": 1167
+    },
+    {
+      "relative": ".git\\objects\\f4\\57e48fbae9334353e1e8c028c41e643a651a17",
+      "length": 1599
+    },
+    {
+      "relative": ".git\\objects\\f8\\2bbd70bb1e92f845c8e23adaa39997103b422e",
+      "length": 2417
+    },
+    {
+      "relative": ".git\\objects\\fc\\dc4dfaeb38953e8d7dea29b79aaf6c583c4c3c",
+      "length": 3832
+    },
+    {
+      "relative": ".git\\refs\\heads\\main",
+      "length": 41
+    },
+    {
+      "relative": ".git\\refs\\remotes\\origin\\main",
+      "length": 41
+    },
+    {
+      "relative": ".gitignore",
+      "length": 265
+    },
+    {
+      "relative": "AGENTS.md",
+      "length": 3798
+    },
+    {
+      "relative": "assets\\.gitkeep",
+      "length": 0
+    },
+    {
+      "relative": "assets\\concepts\\compact-footprint.png",
+      "length": 148468
+    },
+    {
+      "relative": "assets\\concepts\\compact-footprint.svg",
+      "length": 6491
+    },
+    {
+      "relative": "assets\\concepts\\epaper-player-3d.png",
+      "length": 2122861
+    },
+    {
+      "relative": "assets\\concepts\\epaper-product-render-prompt.md",
+      "length": 3585
+    },
+    {
+      "relative": "assets\\concepts\\first-round-concepts.png",
+      "length": 69706
+    },
+    {
+      "relative": "assets\\concepts\\first-round-concepts.svg",
+      "length": 8052
+    },
+    {
+      "relative": "assets\\concepts\\insert-slot-study.png",
+      "length": 75999
+    },
+    {
+      "relative": "assets\\concepts\\insert-slot-study.svg",
+      "length": 3794
+    },
+    {
+      "relative": "assets\\concepts\\stereo-display-layout.png",
+      "length": 132381
+    },
+    {
+      "relative": "assets\\concepts\\stereo-display-layout.svg",
+      "length": 4953
+    },
+    {
+      "relative": "CONTRIBUTING.md",
+      "length": 2199
+    },
+    {
+      "relative": "docs\\app-setup.md",
+      "length": 2224
+    },
+    {
+      "relative": "docs\\controller-prompt.md",
+      "length": 7822
+    },
+    {
+      "relative": "docs\\decisions.md",
+      "length": 5725
+    },
+    {
+      "relative": "docs\\first-round-review.md",
+      "length": 17514
+    },
+    {
+      "relative": "docs\\git-workflow.md",
+      "length": 2576
+    },
+    {
+      "relative": "docs\\next-stage-plan.md",
+      "length": 21396
+    },
+    {
+      "relative": "docs\\project-brief.md",
+      "length": 10234
+    },
+    {
+      "relative": "docs\\skill-plan.md",
+      "length": 3110
+    },
+    {
+      "relative": "docs\\verification.md",
+      "length": 9329
+    },
+    {
+      "relative": "firmware\\.gitkeep",
+      "length": 0
+    },
+    {
+      "relative": "hardware\\.gitkeep",
+      "length": 0
+    },
+    {
+      "relative": "hardware\\inventory.md",
+      "length": 5202
+    },
+    {
+      "relative": "mechanical\\.gitkeep",
+      "length": 0
+    },
+    {
+      "relative": "README.md",
+      "length": 3666
+    },
+    {
+      "relative": "references\\index.md",
+      "length": 1623
+    },
+    {
+      "relative": "references\\sources.md",
+      "length": 7795
+    }
+  ],
+  "legacyStatus": [
+    " M AGENTS.md",
+    " M README.md",
+    " M docs/app-setup.md",
+    " M docs/controller-prompt.md",
+    " M docs/decisions.md",
+    " M docs/git-workflow.md",
+    " M docs/project-brief.md",
+    " M docs/verification.md",
+    " M references/sources.md",
+    "?? CONTRIBUTING.md",
+    "?? assets/concepts/",
+    "?? docs/first-round-review.md",
+    "?? docs/next-stage-plan.md",
+    "?? hardware/inventory.md"
+  ],
+  "verifiedFileCount": 213,
+  "copyVerified": true,
+  "legacyArchive": "<WORKSPACE>/private/archive/legacy-root-20261008",
+  "localLayoutComplete": true,
+  "sourceRetainedBecauseInUse": true,
+  "junctionCreated": false,
+  "repositoryContentChanged": false,
+  "sourceCleanupAttempted": true,
+  "sourceCleanupCompleted": false,
+  "sourceContentAndRefsMatchInner": true,
+  "currentAppProjectPath": "<WORKSPACE>/",
+  "sourceCleanupBlocker": "directory_in_use"
+}

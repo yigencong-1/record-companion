@@ -1,0 +1,1643 @@
+{
+  "revision": "B_PROCUREMENT_AUDIT_2026-10-11",
+  "status": "PURCHASE_IDENTITIES_CONFIRMED_NO_PACKAGE_BLOCKER_FOUND",
+  "source_project": "../../eda/RC07-PN7160-Validation-B.eprj2",
+  "readback_copy_project_uuid": "30166f30305f4c9d6c8890ecb6a0ee9d8cb26a97b9e63f53ad93e906174783e9",
+  "observed_at": "2026-10-10T20:11:28.194Z",
+  "read_only": true,
+  "design_modified": false,
+  "erc_drc_gerber_rerun": false,
+  "procurement_order_submitted": false,
+  "hardware_tested": false,
+  "counts": {
+    "schematic_positions": 36,
+    "pcb_positions": 36,
+    "fitted_positions_in_existing_bom": 34,
+    "fitted_electronic_components_excluding_two_generic_connectors": 32,
+    "catalog_queried_codes": 19,
+    "catalog_confirmed_purchase_mpns_including_dnp": 17,
+    "active_electronic_purchase_lines": 16,
+    "bom_file_fields_checked": 180,
+    "file_mismatches": 0
+  },
+  "fabrication_blockers_found_in_scope": [],
+  "scope": "BOM procurement identity, fitted/DNP status and package/pin geometry; not a new complete circuit, layout, fabrication or hardware validation.",
+  "erc_warning": {
+    "count_retained": 1,
+    "rule": "ATTRMATCHCODE",
+    "affected_refs": [
+      "U1",
+      "J1",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "Y1",
+      "C10",
+      "C11",
+      "L1",
+      "L2",
+      "J2",
+      "C18",
+      "C19",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R10",
+      "R11",
+      "C12",
+      "C13",
+      "C16",
+      "C17",
+      "C14",
+      "C15"
+    ],
+    "affected_catalog_identity_and_common_attribute_fields_reviewed": true,
+    "normalized_property_differences": {
+      "U1.Value": {
+        "design": "PN7160A1HN/C100Y",
+        "catalog": "13.56MHz",
+        "meaning": "Part-number display versus NFC carrier-frequency metadata; not a wrong chip/interface/oscillator frequency"
+      }
+    },
+    "name_differences": "Affected parts have descriptive Name values instead of catalog Name expressions; U1 also has a different Value representation. Generic connectors have no catalog numerical electrical Value.",
+    "limits": "This is a common-field and procurement review. The exact internal standardization comparison algorithm was not reproduced and no automatic standardization or warning-clearing change was made."
+  },
+  "file_consistency_checks": [
+    {
+      "ref": "C1",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C2",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C3",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C4",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C5",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C6",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C7",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C8",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C9",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C10",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C11",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C12",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C13",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C14",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C15",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C16",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C17",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C18",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "C19",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "J2",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "L1",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "L2",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "R1",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "R2",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "R3",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "R4",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "R5",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "R6",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "R7",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "R8",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "R9",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "R10",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "R11",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    },
+    {
+      "ref": "Y1",
+      "fields": [
+        "ManufacturerPart",
+        "SupplierPart",
+        "Value",
+        "Footprint",
+        "DNP"
+      ],
+      "pass": true
+    }
+  ],
+  "catalog_comparison": [
+    {
+      "ref": "C1",
+      "supplier_code": "C19666",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "4.7uF",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "4.7uF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C2",
+      "supplier_code": "C14663",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "100nF",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "100nF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C3",
+      "supplier_code": "C19666",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "4.7uF",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "4.7uF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C4",
+      "supplier_code": "C15849",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "1uF",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "1uF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C5",
+      "supplier_code": "C23630",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "2.2uF",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "2.2uF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C6",
+      "supplier_code": "C23630",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "2.2uF",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "2.2uF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C7",
+      "supplier_code": "C23630",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "2.2uF",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "2.2uF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C8",
+      "supplier_code": "C23630",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "2.2uF",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "2.2uF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C9",
+      "supplier_code": "C14663",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "100nF",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "100nF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C10",
+      "supplier_code": "C519488",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "13pF C0G INITIAL TUNE",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "13pF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C11",
+      "supplier_code": "C519488",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "13pF C0G INITIAL TUNE",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "13pF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C12",
+      "supplier_code": "C519562",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "330pF C0G INITIAL TUNE",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "330pF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C13",
+      "supplier_code": "C519562",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "330pF C0G INITIAL TUNE",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "330pF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C14",
+      "supplier_code": "C513699",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "68pF C0G INITIAL TUNE",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "68pF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C15",
+      "supplier_code": "C513699",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "68pF C0G INITIAL TUNE",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "68pF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C16",
+      "supplier_code": "C513648",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "100pF C0G INITIAL TUNE",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "100pF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C17",
+      "supplier_code": "C513648",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "100pF C0G INITIAL TUNE",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "100pF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C18",
+      "supplier_code": "C77026",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "1nF C0G / RX AC coupling",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "1nF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "C19",
+      "supplier_code": "C77026",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "1nF C0G / RX AC coupling",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Value",
+        "Voltage Rating"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "1nF",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "J1",
+      "supplier_code": "C9900018349",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "HOST 1x8 / 2.54mm",
+      "catalog_name_expression": "={Manufacturer Part}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "HDR-TH-8P",
+      "catalog_value": null,
+      "catalog_is_generic_eda_connector": true
+    },
+    {
+      "ref": "J2",
+      "supplier_code": "C9900010030",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "SPLIT COIL / paired lead",
+      "catalog_name_expression": "={Manufacturer Part}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Supplier Footprint"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "HDR-TH_2P-P2.54",
+      "catalog_value": null,
+      "catalog_is_generic_eda_connector": true
+    },
+    {
+      "ref": "L1",
+      "supplier_code": "C437367",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "160nH LQW18CNR16J00D INITIAL",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "DC Resistance (DCR)",
+        "Datasheet",
+        "Frequency - Self Resonant",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Q @ Freq",
+        "Rated Current",
+        "Ratings",
+        "Saturation Current (Isat)",
+        "Supplier Footprint",
+        "Tolerance",
+        "Value"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "160nH",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "L2",
+      "supplier_code": "C437367",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "160nH LQW18CNR16J00D INITIAL",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "DC Resistance (DCR)",
+        "Datasheet",
+        "Frequency - Self Resonant",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Q @ Freq",
+        "Rated Current",
+        "Ratings",
+        "Saturation Current (Isat)",
+        "Supplier Footprint",
+        "Tolerance",
+        "Value"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "160nH",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "R1",
+      "supplier_code": "C23162",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "4.7k pullup - removable",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Operating Temperature",
+        "Power(Watts)",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Type",
+        "Value",
+        "Voltage-Supply(Max)"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "4.7kΩ",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "R2",
+      "supplier_code": "C23162",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "4.7k pullup - removable",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Operating Temperature",
+        "Power(Watts)",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Type",
+        "Value",
+        "Voltage-Supply(Max)"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "4.7kΩ",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "R3",
+      "supplier_code": "C25804",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "10k VEN default LOW",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Operating Temperature",
+        "Power(Watts)",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Type",
+        "Value",
+        "Voltage-Supply(Max)"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "10kΩ",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "R4",
+      "supplier_code": "C25804",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "10k DWL default LOW",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Operating Temperature",
+        "Power(Watts)",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Type",
+        "Value",
+        "Voltage-Supply(Max)"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "10kΩ",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "R5",
+      "supplier_code": "C25804",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "10k wake default LOW",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Operating Temperature",
+        "Power(Watts)",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Type",
+        "Value",
+        "Voltage-Supply(Max)"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "10kΩ",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "R6",
+      "supplier_code": "C17952",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "2.7ohm 250mW RF damping INITIAL",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Operating Temperature",
+        "Power(Watts)",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Type",
+        "Value",
+        "Voltage-Supply(Max)"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "1206",
+      "catalog_value": "2.7Ω",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "R7",
+      "supplier_code": "C17952",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "2.7ohm 250mW RF damping INITIAL",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Operating Temperature",
+        "Power(Watts)",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Type",
+        "Value",
+        "Voltage-Supply(Max)"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "1206",
+      "catalog_value": "2.7Ω",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "R8",
+      "supplier_code": "C4190",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "2.2k RX EMC INITIAL TUNE",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Operating Temperature",
+        "Power(Watts)",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Type",
+        "Value",
+        "Voltage-Supply(Max)"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "2.2kΩ",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "R9",
+      "supplier_code": "C4190",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "2.2k RX EMC INITIAL TUNE",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Operating Temperature",
+        "Power(Watts)",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Type",
+        "Value",
+        "Voltage-Supply(Max)"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "2.2kΩ",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "R10",
+      "supplier_code": "C23212",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "DNP 6.8k RX ANT alternate",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Operating Temperature",
+        "Power(Watts)",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Type",
+        "Value",
+        "Voltage-Supply(Max)"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "6.8kΩ",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "R11",
+      "supplier_code": "C23212",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "DNP 6.8k RX ANT alternate",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Operating Temperature",
+        "Power(Watts)",
+        "Supplier Footprint",
+        "Temperature Coefficient",
+        "Tolerance",
+        "Type",
+        "Value",
+        "Voltage-Supply(Max)"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "0603",
+      "catalog_value": "6.8kΩ",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "U1",
+      "supplier_code": "C3303790",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "PN7160A1HN/C100Y",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "Features",
+        "Interface",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Quiescent Current",
+        "Supplier Footprint",
+        "Value",
+        "Voltage - Supply",
+        "agreement",
+        "transmission rate"
+      ],
+      "shared_property_differences": {
+        "Value": {
+          "design": "PN7160A1HN/C100Y",
+          "catalog": "13.56MHz"
+        }
+      },
+      "catalog_supplier_footprint": "HVQFN-40(6x6)",
+      "catalog_value": "13.56MHz",
+      "catalog_is_generic_eda_connector": false
+    },
+    {
+      "ref": "Y1",
+      "supplier_code": "C3008209",
+      "mpn_match": true,
+      "footprint_name_match": true,
+      "name": "27.12MHz CL10pF NX2016SA",
+      "catalog_name_expression": "={Value}",
+      "shared_properties_compared": [
+        "Datasheet",
+        "Equivalent Series Resistance(ESR)",
+        "JLCPCB Part Class",
+        "LCSC Part Name",
+        "Load Capacitance",
+        "Operating Temperature",
+        "Supplier Footprint",
+        "Value"
+      ],
+      "shared_property_differences": {},
+      "catalog_supplier_footprint": "SMD2016-4P",
+      "catalog_value": "27.12MHz",
+      "catalog_is_generic_eda_connector": false
+    }
+  ],
+  "package_review": {
+    "U1": {
+      "mpn": "PN7160A1HN/C100Y",
+      "footprint": "HVQFN-40_L6.0-W6.0-P0.50-BL-EP4.1",
+      "pad_count": 41,
+      "ep_net": "GND",
+      "pin1_to_2_pitch_mm": 0.50038,
+      "ep_dimensions_mm": [
+        4.09956,
+        4.09956
+      ],
+      "peripheral_land_dimensions_mm": [
+        0.28956,
+        0.89916
+      ],
+      "orientation": "Pins 1-10 bottom left-to-right, 11-20 right bottom-to-top, 21-30 top right-to-left, 31-40 left top-to-bottom; NXP transparent top-view rotated as a whole, not mirrored",
+      "geometry_blocker_found": false
+    },
+    "Y1": {
+      "mpn": "NX2016SA-27.12MHZ-EXS00A-CS06346",
+      "footprint": "CRYSTAL-SMD_4P-L2.0-W1.6-BL",
+      "pad_nets": {
+        "1": "XTAL1",
+        "2": "GND",
+        "3": "XTAL2",
+        "4": "GND"
+      },
+      "land_dimensions_mm": [
+        0.89916,
+        0.8001
+      ],
+      "land_center_pitch_xy_mm": [
+        1.39954,
+        1.09982
+      ],
+      "ndk_typical_land_dimensions_mm": [
+        0.85,
+        0.75
+      ],
+      "ndk_typical_land_center_pitch_xy_mm": [
+        1.35,
+        1.05
+      ],
+      "interpretation": "Current library land is slightly larger and more widely spaced than NDK typical land; four terminals and signal/cover connections align. No missing terminal, mirrored pin assignment or incompatible package was found. Soldering quality remains untested.",
+      "geometry_blocker_found": false
+    }
+  },
+  "primary_chip": {
+    "mpn": "PN7160A1HN/C100Y",
+    "lcsc": "C3303790",
+    "interface": "I2C",
+    "package": "HVQFN40",
+    "firmware_variant": "12.50.05",
+    "authoritative_source": "NXP PN7160_PN7161 Rev4.2, page9 Table3; A=I2C, B=SPI; HN=HVQFN40, EV=VFBGA64"
+  },
+  "crystal": {
+    "mpn": "NX2016SA-27.12MHZ-EXS00A-CS06346",
+    "lcsc": "C3008209",
+    "cl_pf": 10,
+    "reference": "NXP AN14518 Rev6.0 page42 Table9",
+    "load_capacitors": "C10/C11=13pF NP0 +/-1% initial; do not confuse external capacitor value with crystal CL10pF",
+    "supplier_temperature_field": "-40C~+125C",
+    "temperature_limit": "The generic NDK series sheet gives standard -40C~+85C; the special EXS00A-CS06346 temperature/stability specification was not retrieved, so do not infer full-range compliance from the catalog temperature field."
+  },
+  "do_not_fit": {
+    "R10": "6.8kohm 0603 C23212",
+    "R11": "6.8kohm 0603 C23212"
+  },
+  "procurement_lines": [
+    {
+      "References": "C1,C3",
+      "Manufacturer": "SAMSUNG(三星)",
+      "ManufacturerPart": "CL10A475KO8NNNC",
+      "LCSCCode": "C19666",
+      "Specification": "4.7uF ±10%, 16V, X5R, 0603 (1608 metric)",
+      "PerSetFitQuantity": 2,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same capacitance and 0603 size; same dielectric, tolerance no worse, voltage not lower. C10/C11 load values and RF C12-C17 are tuning initial values. Larger capacitance is not a substitute; DC-bias effective capacitance matters for power capacitors.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "C2,C9",
+      "Manufacturer": "YAGEO(国巨)",
+      "ManufacturerPart": "CC0603KRX7R9BB104",
+      "LCSCCode": "C14663",
+      "Specification": "100nF ±10%, 50V, X7R, 0603 (1608 metric)",
+      "PerSetFitQuantity": 2,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same capacitance and 0603 size; same dielectric, tolerance no worse, voltage not lower. C10/C11 load values and RF C12-C17 are tuning initial values. Larger capacitance is not a substitute; DC-bias effective capacitance matters for power capacitors.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "C4",
+      "Manufacturer": "SAMSUNG(三星)",
+      "ManufacturerPart": "CL10A105KB8NNNC",
+      "LCSCCode": "C15849",
+      "Specification": "1uF ±10%, 50V, X5R, 0603 (1608 metric)",
+      "PerSetFitQuantity": 1,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same capacitance and 0603 size; same dielectric, tolerance no worse, voltage not lower. C10/C11 load values and RF C12-C17 are tuning initial values. Larger capacitance is not a substitute; DC-bias effective capacitance matters for power capacitors.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "C5,C6,C7,C8",
+      "Manufacturer": "SAMSUNG(三星)",
+      "ManufacturerPart": "CL10A225KO8NNNC",
+      "LCSCCode": "C23630",
+      "Specification": "2.2uF ±10%, 16V, X5R, 0603 (1608 metric)",
+      "PerSetFitQuantity": 4,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same capacitance and 0603 size; same dielectric, tolerance no worse, voltage not lower. C10/C11 load values and RF C12-C17 are tuning initial values. Larger capacitance is not a substitute; DC-bias effective capacitance matters for power capacitors.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "C10,C11",
+      "Manufacturer": "YAGEO(国巨)",
+      "ManufacturerPart": "CC0603FRNPO9BN130",
+      "LCSCCode": "C519488",
+      "Specification": "13pF ±1%, 50V, NP0, 0603 (1608 metric)",
+      "PerSetFitQuantity": 2,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same capacitance and 0603 size; same dielectric, tolerance no worse, voltage not lower. C10/C11 load values and RF C12-C17 are tuning initial values. Larger capacitance is not a substitute; DC-bias effective capacitance matters for power capacitors.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "C12,C13",
+      "Manufacturer": "YAGEO(国巨)",
+      "ManufacturerPart": "CC0603FRNPO9BN331",
+      "LCSCCode": "C519562",
+      "Specification": "330pF ±1%, 50V, NP0, 0603 (1608 metric)",
+      "PerSetFitQuantity": 2,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same capacitance and 0603 size; same dielectric, tolerance no worse, voltage not lower. C10/C11 load values and RF C12-C17 are tuning initial values. Larger capacitance is not a substitute; DC-bias effective capacitance matters for power capacitors.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "C14,C15",
+      "Manufacturer": "YAGEO(国巨)",
+      "ManufacturerPart": "CC0603FRNPO9BN680",
+      "LCSCCode": "C513699",
+      "Specification": "68pF ±1%, 50V, NP0, 0603 (1608 metric)",
+      "PerSetFitQuantity": 2,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same capacitance and 0603 size; same dielectric, tolerance no worse, voltage not lower. C10/C11 load values and RF C12-C17 are tuning initial values. Larger capacitance is not a substitute; DC-bias effective capacitance matters for power capacitors.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "C16,C17",
+      "Manufacturer": "YAGEO(国巨)",
+      "ManufacturerPart": "CC0603FRNPO9BN101",
+      "LCSCCode": "C513648",
+      "Specification": "100pF ±1%, 50V, NP0, 0603 (1608 metric)",
+      "PerSetFitQuantity": 2,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same capacitance and 0603 size; same dielectric, tolerance no worse, voltage not lower. C10/C11 load values and RF C12-C17 are tuning initial values. Larger capacitance is not a substitute; DC-bias effective capacitance matters for power capacitors.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "C18,C19",
+      "Manufacturer": "muRata(村田)",
+      "ManufacturerPart": "GRM1885C1H102JA01D",
+      "LCSCCode": "C77026",
+      "Specification": "1nF ±5%, 50V, C0G, 0603 (1608 metric)",
+      "PerSetFitQuantity": 2,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same capacitance and 0603 size; same dielectric, tolerance no worse, voltage not lower. C10/C11 load values and RF C12-C17 are tuning initial values. Larger capacitance is not a substitute; DC-bias effective capacitance matters for power capacitors.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "J1",
+      "Manufacturer": "",
+      "ManufacturerPart": "",
+      "LCSCCode": "",
+      "Specification": "Generic EDA connector; first round use soldered wire. J1 hole is 0.8mm; no matching connector purchase MPN verified.",
+      "PerSetFitQuantity": 1,
+      "SuggestedBuyQuantity": 0,
+      "Status": "DIRECT_WIRE_FIRST_ROUND_CONNECTOR_UNVERIFIED",
+      "AlternativeRequirements": "Use insulated wire with conductor that fits the hole, e.g. 24-26 AWG; verify actual dimensions. RF connection uses two short adjacent wires and its exact arrangement must be included during tuning.",
+      "CatalogEvidence": "Generic EDA record only; not a verified mall purchase code"
+    },
+    {
+      "References": "J2",
+      "Manufacturer": "",
+      "ManufacturerPart": "",
+      "LCSCCode": "",
+      "Specification": "Generic EDA connector; first round use soldered wire. J1 hole is 0.8mm; no matching connector purchase MPN verified.",
+      "PerSetFitQuantity": 1,
+      "SuggestedBuyQuantity": 0,
+      "Status": "DIRECT_WIRE_FIRST_ROUND_CONNECTOR_UNVERIFIED",
+      "AlternativeRequirements": "Use insulated wire with conductor that fits the hole, e.g. 24-26 AWG; verify actual dimensions. RF connection uses two short adjacent wires and its exact arrangement must be included during tuning.",
+      "CatalogEvidence": "Generic EDA record only; not a verified mall purchase code"
+    },
+    {
+      "References": "L1,L2",
+      "Manufacturer": "muRata(村田)",
+      "ManufacturerPart": "LQW18CNR16J00D",
+      "LCSCCode": "C437367",
+      "Specification": "160nH +/-5%, 0603 wirewound RF inductor; catalog 1A, DCR100mohm, SRF900MHz; actual Q/current/RF loss requires measurement",
+      "PerSetFitQuantity": 2,
+      "SuggestedBuyQuantity": 5,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same 160nH wirewound RF type, same 0603 terminal geometry, equivalent or better current/DCR/Q/SRF confirmed by datasheet; do not use a general power inductor solely because its value is 160nH.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "R1,R2",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "ManufacturerPart": "0603WAF4701T5E",
+      "LCSCCode": "C23162",
+      "Specification": "4.7kΩ ±1%, >= 100mW, R0603",
+      "PerSetFitQuantity": 2,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same resistance and package; tolerance no worse and power not lower. R6/R7 must be 2.7ohm, not 0.27ohm. R10/R11 are alternative branch DNP; never fit simultaneously with R8/R9.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "R3,R4,R5",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "ManufacturerPart": "0603WAF1002T5E",
+      "LCSCCode": "C25804",
+      "Specification": "10kΩ ±1%, >= 100mW, R0603",
+      "PerSetFitQuantity": 3,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same resistance and package; tolerance no worse and power not lower. R6/R7 must be 2.7ohm, not 0.27ohm. R10/R11 are alternative branch DNP; never fit simultaneously with R8/R9.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "R6,R7",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "ManufacturerPart": "1206W4F270KT5E",
+      "LCSCCode": "C17952",
+      "Specification": "2.7Ω ±1%, >= 250mW, R1206",
+      "PerSetFitQuantity": 2,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same resistance and package; tolerance no worse and power not lower. R6/R7 must be 2.7ohm, not 0.27ohm. R10/R11 are alternative branch DNP; never fit simultaneously with R8/R9.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "R8,R9",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "ManufacturerPart": "0603WAF2201T5E",
+      "LCSCCode": "C4190",
+      "Specification": "2.2kΩ ±1%, >= 100mW, R0603",
+      "PerSetFitQuantity": 2,
+      "SuggestedBuyQuantity": 10,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Same resistance and package; tolerance no worse and power not lower. R6/R7 must be 2.7ohm, not 0.27ohm. R10/R11 are alternative branch DNP; never fit simultaneously with R8/R9.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "R10,R11",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "ManufacturerPart": "0603WAF6801T5E",
+      "LCSCCode": "C23212",
+      "Specification": "6.8kΩ ±1%, >= 100mW, R0603",
+      "PerSetFitQuantity": 0,
+      "SuggestedBuyQuantity": 0,
+      "Status": "DNP_DO_NOT_BUY_INITIAL",
+      "AlternativeRequirements": "Same resistance and package; tolerance no worse and power not lower. R6/R7 must be 2.7ohm, not 0.27ohm. R10/R11 are alternative branch DNP; never fit simultaneously with R8/R9.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "U1",
+      "Manufacturer": "NXP(恩智浦)",
+      "ManufacturerPart": "PN7160A1HN/C100Y",
+      "LCSCCode": "C3303790",
+      "Specification": "I2C; PN7160A1HN/C100Y; HVQFN40 6x6mm, pitch 0.5mm, EP 4.1mm",
+      "PerSetFitQuantity": 1,
+      "SuggestedBuyQuantity": 2,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Prefer exact MPN. C100E is the same I2C/HVQFN40 C100 firmware in tray packing according to NXP, but no current supplier code was verified. B1 SPI and EV BGA are incompatible. C101 firmware variants require software review.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    },
+    {
+      "References": "Y1",
+      "Manufacturer": "NDK",
+      "ManufacturerPart": "NX2016SA-27.12MHZ-EXS00A-CS06346",
+      "LCSCCode": "C3008209",
+      "Specification": "27.12MHz, CL10pF, exact EXS00A-CS06346, 2016 4 pads; 1/3 crystal, 2/4 GND; catalog ESR60ohm",
+      "PerSetFitQuantity": 1,
+      "SuggestedBuyQuantity": 3,
+      "Status": "EXACT_MPN_CATALOG_CONFIRMED_STOCK_AND_MOQ_UNQUERIED",
+      "AlternativeRequirements": "Prefer exact CL10pF version. Generic NX2016SA CL8pF must not substitute. Other 27.12MHz crystals require CL10-12pF, ESR<=100ohm, Cs<=1pF, Cm1-1.5fF, full-range frequency target and drive verification; review terminal map and footprint. No alternative supplier code was verified.",
+      "CatalogEvidence": "B-live-catalog-readback.json"
+    }
+  ],
+  "stock_price_moq_verified": false,
+  "references": [
+    {
+      "title": "NXP PN7160/PN7161 datasheet Rev4.2",
+      "url": "https://cache.nxp.com/docs/en/data-sheet/PN7160_PN7161.pdf",
+      "pages": [
+        9,
+        15,
+        16,
+        25,
+        26,
+        50,
+        57
+      ]
+    },
+    {
+      "title": "NXP AN14518 Rev6.0",
+      "url": "https://cache.nxp.com/docs/en/application-note/AN14518.pdf",
+      "pages": [
+        6,
+        42
+      ]
+    },
+    {
+      "title": "NDK NX2016SA series sheet",
+      "url": "https://www.ndk.com/images/products/catalog/c_NX2016SA_e.pdf",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "title": "Live EasyEDA system library from official API",
+      "evidence": "B-live-catalog-readback.json",
+      "api": "lib_Device.getByLcscIds(code, undefined, true)",
+      "meaning": "Current catalog identity and parameters; not stock, price or MOQ"
+    }
+  ],
+  "remaining_real_validation": [
+    "Soldering quality including PN7160 EP",
+    "Crystal exact full-temperature stability, start-up margin and drive",
+    "Power-capacitor DC bias",
+    "RF tuning including paired split-antenna lead, current, power, AGC and reading area",
+    "Actual host power/NCI/UID/placement tests"
+  ]
+}

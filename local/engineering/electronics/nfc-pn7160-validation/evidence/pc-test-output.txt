@@ -1,0 +1,1 @@
+12 PASS; portable PC tests only; no hardware evidence

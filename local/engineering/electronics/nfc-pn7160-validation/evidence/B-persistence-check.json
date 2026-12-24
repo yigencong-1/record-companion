@@ -1,0 +1,24 @@
+{
+  "saved_and_reopened": true,
+  "project": "5b88b9eed7aceee93640aa81ace2e153752690e9ae8bac8de373aae5db501217",
+  "document": "40a956c37debed6c",
+  "plane_id": "e31bd18a499ad993",
+  "complete_polygon_equal": true,
+  "rings": 19,
+  "holes": 18,
+  "connected_regions": 1,
+  "actual_plane_area_mm2": 1325.0984737135589,
+  "before_save_line_count": 224,
+  "after_reopen_line_count": 221,
+  "route_positional_tolerance_mm": 0.005,
+  "pre_save_route_segments_uncovered": [],
+  "via_match_max_delta_mm": 1.240000000393593e-06,
+  "via_position_tolerance_mil": 0.0001,
+  "strict_drc": [],
+  "limits": [
+    "Actual copper geometry and persisted software checks; not RF or physical verification",
+    "Saving normalized pad junction fragments shorter than 0.003 mm; centerline coverage uses explicit 0.005 mm tolerance",
+    "Via coordinates serialize to four decimal places in mil",
+    "Static Fill must be regenerated after changing through copper geometry"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "reference": "U1",
+  "footprint": {
+    "libraryUuid": "f048ee809305ae9a536ca02412f5b36009e3128187b8b10df921e2c704586f77",
+    "uuid": "cf7976713cf75a78",
+    "name": "HVQFN-40_L6.0-W6.0-P0.50-BL-EP4.1"
+  },
+  "pad_count": 41,
+  "source_units": "mil; 1 mil = 0.0254 mm",
+  "ep_mm": [
+    4.09956,
+    4.09956
+  ],
+  "pin_1_to_2_pitch_mm": 0.5003800000000012,
+  "pin1_relative_to_ep_mm": [
+    -2.2504400000000007,
+    -3.0505400000000003
+  ],
+  "status": "PARTIAL_GEOMETRY_CHECK",
+  "pending": [
+    "Manufacturer Pin1/top-view orientation",
+    "Pad length/width vs recommended land pattern",
+    "Paste aperture and EP thermal vias",
+    "1:1 manufacturing review"
+  ],
+  "limits": [
+    "Library geometry only; no soldering or manufacturing result"
+  ]
+}

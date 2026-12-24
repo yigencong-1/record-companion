@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+set(PROJECT_VER "hxb-board-probe-1")
+project(hxb_board_probe)
+idf_build_get_property(sdk_version IDF_VER)
+if(NOT sdk_version STREQUAL "v5.5.2")
+    message(FATAL_ERROR "Requires ESP-IDF v5.5.2; detected ${sdk_version}")
+endif()

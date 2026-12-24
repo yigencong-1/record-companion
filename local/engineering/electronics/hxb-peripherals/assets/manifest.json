@@ -1,0 +1,24 @@
+{
+  "purpose": "reference fixtures; not a screen test result",
+  "layout": "row-major, MSB first, 1=white, 0=black, top-left",
+  "physical_panel_orientation": "unverified; driver must adapt",
+  "font": "msyh.ttc",
+  "font_file_copied": false,
+  "pillow": "11.1.0",
+  "frames": [
+    {
+      "name": "pattern",
+      "width": 296,
+      "height": 128,
+      "bytes": 4736,
+      "sha256": "c68841934086b307902b46d5212e4489a21a3456dc17cf3d7cb5a16e3a81f296"
+    },
+    {
+      "name": "chinese",
+      "width": 296,
+      "height": 128,
+      "bytes": 4736,
+      "sha256": "9796fd2aaf384c633680d84dfa8966cf0a09fb77a3bebff1d3820920ea888801"
+    }
+  ]
+}

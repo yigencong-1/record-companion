@@ -1,0 +1,199 @@
+{
+  "stage": "B_BARE_PCB_BOTH_ZERO_PAID_ORDERS_COMPLETED_AWAITING_SHIPMENT",
+  "final_readback_status": "已保存、关闭并重开后读回",
+  "engineering_file": "../eda/RC07-PN7160-Validation-B.eprj2",
+  "confirmed_by_user": [
+    "Separate reader antenna",
+    "4-layer core PCB + 2-layer antenna PCB",
+    "Two zero-CNY bare PCB orders, 5 pieces each, self-soldering; do not pay any unexpected charge"
+  ],
+  "schematic": {
+    "pages": 3,
+    "components": 36,
+    "wires": 107,
+    "netlist_assertions_passed": "85/85",
+    "strict_erc": "同一原理图1项ATTRMATCHCODE warning、27位号；致命0、错误0。采购身份和目录共有字段已复核；未标准化，警告保留。",
+    "erc_warning_count": 1,
+    "erc_count_correction": "原来的3项是将同一原理图在三页调用中重复返回的计数逐页合计；不是三项独立警告",
+    "erc_scope_evidence": "erc-interface/erc-interface-findings.md",
+    "evidence": "B-eda-readback.json",
+    "netlist_evidence": "B-netlist-check.json",
+    "erc_warning_reason_verified": true,
+    "erc_warning_rule": "ATTRMATCHCODE",
+    "erc_warning_affected_component_count": 27,
+    "erc_warning_affected_refs": [
+      "U1",
+      "J1",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "Y1",
+      "C10",
+      "C11",
+      "L1",
+      "L2",
+      "J2",
+      "C18",
+      "C19",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R10",
+      "R11",
+      "C12",
+      "C13",
+      "C16",
+      "C17",
+      "C14",
+      "C15"
+    ],
+    "erc_gui_evidence": "erc-interface/B-erc-ui-observation.json",
+    "erc_explanation_evidence": "erc-interface/B-erc-explanation.json",
+    "supplier_attribute_differences_reviewed": true,
+    "procurement_evidence": "procurement/B-procurement-audit.json"
+  },
+  "core_pcb": {
+    "layers": 4,
+    "outline_candidate_mm": [
+      45,
+      32
+    ],
+    "components": 36,
+    "line_segments": 221,
+    "vias": 41,
+    "fills": 1,
+    "pad_net_checks_passed": "119/119",
+    "drc": {
+      "result": [],
+      "evidence": "B-core-drc.json"
+    },
+    "routing_implemented": true,
+    "routing_complete": true,
+    "ground_pours": "1个实体L2 GND Fill，18个反焊孔；原生源码读回核对",
+    "ep_ground_connection": "DRC/网表层面已核；焊接与实测未验证",
+    "physical_test_points_complete": "未单独加入专用测试焊盘；接口焊盘可测",
+    "pad_net_evidence": "B-pcb-net-map-check.json",
+    "j1_drilling_mm": 0.8
+  },
+  "antenna_pcb": {
+    "layers": 2,
+    "outline_candidate_mm": [
+      44,
+      44
+    ],
+    "outer_copper_candidate_mm": [
+      40,
+      40
+    ],
+    "turns": 4,
+    "track_mm": 0.4,
+    "gap_mm": 0.3,
+    "strict_drc_return": [],
+    "evidence": "B-antenna-drc.json",
+    "meaning": "Geometry/connectivity only; not impedance/RF verification",
+    "same_net_short_turn_fixed": true,
+    "pad2_outer_turn_clearance_mm": 0.29943156
+  },
+  "diagnostic": {
+    "portable_pc_tests_passed": 12,
+    "mcu_hal_compiled": false,
+    "rf_profile_approved": false,
+    "physical_insert_remove_events_implemented": false
+  },
+  "bom": {
+    "file": "../eda/B-bom-initial.csv",
+    "not_for_order": true,
+    "metadata_snapshot_components": 36,
+    "metadata_snapshot_fit_initial_positions": 34,
+    "dnp_refs": [
+      "R10",
+      "R11"
+    ],
+    "critical_refs_checked": 17,
+    "critical_field_checks_passed": 105,
+    "expected_vs_pcb_property_mismatches": 0,
+    "final_engineering_consistency": "B-bom-final-audit.json PASS；720项检查证明原理图/PCB/CSV工程内部一致性，含36位号、612字段及108个PCB getter字段；未完成供应商目录逐项核对; 后续180项采购字段一致，17电子料号含DNP已核当前目录",
+    "connectors_J1_J2": "26_AWG_DIRECT_SOLDERED_WIRE_INITIAL_ASSEMBLY_NO_GENERIC_CONNECTOR_PURCHASE",
+    "rf_values": "REFERENCE_INITIAL_VALUES_REQUIRE_MEASUREMENT_AND_TUNING",
+    "supplier_catalog_consistency": "PURCHASE_IDENTITIES_AND_COMMON_FIELDS_REVIEWED_WARNING_RETAINED",
+    "procurement_list": "procurement/parts-to-buy.csv",
+    "user_purchase_guide": "../fabrication/buy-and-solder.md"
+  },
+  "reference_projects": [
+    {
+      "author": "19e2k67",
+      "url": "https://oshwhub.com/19e2k67/nfc-pn7160-du-ka-qi-rfid-3-3v",
+      "platform_license": "GPL 3.0",
+      "adoption": "Public schematic/BOM/PCB-preview topology and relative placement; original native project not imported"
+    },
+    {
+      "author": "forlfs",
+      "url": "https://oshwhub.com/forlfs/rp2040-pn7160",
+      "platform_license": "CC BY-NC-SA 4.0",
+      "adoption": "Interface and author-reported test experience; PCB not adopted"
+    }
+  ],
+  "persistence": "B原生工程保存后另从磁盘副本新会话载入；119焊盘赋网、J1八孔0.8mm、天线3项修正及两板严格DRC读回核实",
+  "hardware": "NOT_TESTED",
+  "pcb_preview": {
+    "file": "B-pcb-routed-preview.png",
+    "type": "B-readback-derived drawing, not an EDA screenshot or RF validation",
+    "export_and_visual_check": "已生成并目视检查3页原理图PNG和B版PCB辅助预览；辅助图不是EDA截图"
+  },
+  "pending": [
+    "Actual crystal frequency/start-up/drive and PCB parasitics",
+    "Reader-only RF detector configuration review",
+    "RF impedance/tuning/current/AGC/read-area measurements and RF RMS power",
+    "Host HAL and actual power/NCI/UID/placement tests",
+    "Power-capacitor DC bias and real solder-joint quality",
+    "Core manual factory CAM review and actual production/shipment status; antenna overall factory review passed",
+    "Antenna ordinary 0.3mm drill note has no separate explicit factory reply",
+    "Electronic component stock/price/MOQ; exact crystal-suffix full-temperature data"
+  ],
+  "historical_evidence_note": "Existing A snapshots and their 107 connection errors, 1 netlist error, 85 assertions and 119 pad checks are historical; do not substitute them for final B results.",
+  "fabrication": {
+    "files_prepared": true,
+    "manifest": "../fabrication/free-sample-manifest.json",
+    "quote_verified": true,
+    "orders_submitted": true,
+    "coupon_claimed": 2,
+    "steel_stencil_included": false,
+    "quote_observed_at": "2026-10-10T19:45:51.396Z",
+    "quoted_total_cny": 0,
+    "shipping_cny": 0,
+    "order_checks_completed": true,
+    "factory_engineering_review_completed": false,
+    "quotes": {
+      "core": "fabrication/jlc-core-quote.json",
+      "antenna": "fabrication/jlc-antenna-quote.json"
+    },
+    "order_evidence": "fabrication/jlc-orders.json",
+    "core_payment_completed": true,
+    "antenna_payment_completed": true,
+    "actual_paid_total_cny": 0,
+    "previous_status_observed_at": "2026-10-10T20:36:12.576Z",
+    "latest_order_list_observed_date": "2026-10-11",
+    "latest_order_status_observed_at": "2026-10-10T21:34:32.7870172Z",
+    "orders_status_zh": "Y12与Y13均下单完成、￥0.00包邮",
+    "awaiting_shipment_count": 2,
+    "unpaid_order_count": 0,
+    "antenna_factory_review_passed": true,
+    "antenna_market_review_time_local": "2026-10-11 04:37:29",
+    "antenna_payment_reference": "JPay20261011005897",
+    "antenna_checkout_cny": {
+      "pcb": 0,
+      "shipping": 0,
+      "tax": 0,
+      "fee": 0,
+      "receipt": 0,
+      "coupon_discount": 20
+    },
+    "core_manual_cam_review_verified": false,
+    "antenna_drill_process_explicit_reply_verified": false,
+    "production_started_verified": false,
+    "shipment_verified": false
+  }
+}

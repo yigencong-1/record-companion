@@ -1,0 +1,1705 @@
+{
+  "status": "pass",
+  "native_geometry": "imported STEP B-rep; edit source then regenerate",
+  "initial_documents": [],
+  "parts": [
+    {
+      "name": "01_decorative_shell",
+      "body_count": 1,
+      "volume_mm3": 455167.913355,
+      "expected_volume_mm3": 455167.9133547009,
+      "bounds_mm": [
+        -200.0,
+        -130.0,
+        3.0,
+        200.0,
+        130.0,
+        134.0
+      ],
+      "source_bounds_mm": [
+        -200.0,
+        -130.0,
+        3.0,
+        200.0,
+        130.0,
+        134.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "02_walnut_visual_top",
+      "body_count": 1,
+      "volume_mm3": 378045.816049,
+      "expected_volume_mm3": 378045.81604931626,
+      "bounds_mm": [
+        -197.0,
+        -127.0,
+        130.0,
+        197.0,
+        127.0,
+        134.0
+      ],
+      "source_bounds_mm": [
+        -197.0,
+        -127.0,
+        130.0,
+        197.0,
+        127.0,
+        134.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "03_base_perimeter",
+      "body_count": 1,
+      "volume_mm3": 220428.0,
+      "expected_volume_mm3": 220428.0,
+      "bounds_mm": [
+        -197.0,
+        -127.0,
+        0.0,
+        197.0,
+        127.0,
+        3.0
+      ],
+      "source_bounds_mm": [
+        -197.0,
+        -127.0,
+        0.0,
+        197.0,
+        127.0,
+        3.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "04_central_bottom_hatch",
+      "body_count": 1,
+      "volume_mm3": 78813.0,
+      "expected_volume_mm3": 78813.0,
+      "bounds_mm": [
+        -69.5,
+        -94.5,
+        0.0,
+        69.5,
+        94.5,
+        3.0
+      ],
+      "source_bounds_mm": [
+        -69.5,
+        -94.5,
+        0.0,
+        69.5,
+        94.5,
+        3.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "05_rear_service_cover",
+      "body_count": 1,
+      "volume_mm3": 27126.0,
+      "expected_volume_mm3": 27126.0,
+      "bounds_mm": [
+        -68.5,
+        127.0,
+        13.999999999999998,
+        68.5,
+        130.0,
+        80.0
+      ],
+      "source_bounds_mm": [
+        -68.5,
+        127.0,
+        14.0,
+        68.5,
+        130.0,
+        80.0
+      ],
+      "max_bbox_error_mm": 1.7763568394002505e-15,
+      "save_reopen": true
+    },
+    {
+      "name": "rail_left",
+      "body_count": 1,
+      "volume_mm3": 42240.0,
+      "expected_volume_mm3": 42240.0,
+      "bounds_mm": [
+        -87.0,
+        -110.0,
+        2.999999999999999,
+        -71.0,
+        110.0,
+        15.0
+      ],
+      "source_bounds_mm": [
+        -87.0,
+        -110.0,
+        3.0,
+        -71.0,
+        110.0,
+        15.0
+      ],
+      "max_bbox_error_mm": 8.881784197001252e-16,
+      "save_reopen": true
+    },
+    {
+      "name": "rail_right",
+      "body_count": 1,
+      "volume_mm3": 42240.0,
+      "expected_volume_mm3": 42240.0,
+      "bounds_mm": [
+        70.99999999999999,
+        -110.0,
+        2.999999999999999,
+        87.0,
+        110.0,
+        15.0
+      ],
+      "source_bounds_mm": [
+        71.0,
+        -110.0,
+        3.0,
+        87.0,
+        110.0,
+        15.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "frame_front",
+      "body_count": 1,
+      "volume_mm3": 27264.0,
+      "expected_volume_mm3": 27264.0,
+      "bounds_mm": [
+        -71.0,
+        -110.00000000000001,
+        2.999999999999999,
+        71.0,
+        -94.0,
+        15.0
+      ],
+      "source_bounds_mm": [
+        -71.0,
+        -110.0,
+        3.0,
+        71.0,
+        -94.0,
+        15.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "frame_rear",
+      "body_count": 1,
+      "volume_mm3": 27264.0,
+      "expected_volume_mm3": 27264.0,
+      "bounds_mm": [
+        -71.0,
+        94.0,
+        2.999999999999999,
+        71.0,
+        110.0,
+        15.0
+      ],
+      "source_bounds_mm": [
+        -71.0,
+        94.0,
+        3.0,
+        71.0,
+        110.0,
+        15.0
+      ],
+      "max_bbox_error_mm": 8.881784197001252e-16,
+      "save_reopen": true
+    },
+    {
+      "name": "post_1",
+      "body_count": 1,
+      "volume_mm3": 18519.059792,
+      "expected_volume_mm3": 18519.05979233441,
+      "bounds_mm": [
+        -87.0,
+        -56.0,
+        15.0,
+        -71.0,
+        -40.0,
+        90.0
+      ],
+      "source_bounds_mm": [
+        -87.0,
+        -56.0,
+        15.0,
+        -71.0,
+        -40.0,
+        90.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "post_2",
+      "body_count": 1,
+      "volume_mm3": 18519.059792,
+      "expected_volume_mm3": 18519.05979233441,
+      "bounds_mm": [
+        -87.0,
+        9.999999999999998,
+        15.0,
+        -71.0,
+        26.0,
+        90.0
+      ],
+      "source_bounds_mm": [
+        -87.0,
+        10.0,
+        15.0,
+        -71.0,
+        26.0,
+        90.0
+      ],
+      "max_bbox_error_mm": 1.7763568394002505e-15,
+      "save_reopen": true
+    },
+    {
+      "name": "post_3",
+      "body_count": 1,
+      "volume_mm3": 18519.059792,
+      "expected_volume_mm3": 18519.05979233441,
+      "bounds_mm": [
+        70.99999999999999,
+        -56.0,
+        15.0,
+        87.0,
+        -40.0,
+        90.0
+      ],
+      "source_bounds_mm": [
+        71.0,
+        -56.0,
+        15.0,
+        87.0,
+        -40.0,
+        90.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "post_4",
+      "body_count": 1,
+      "volume_mm3": 18519.059792,
+      "expected_volume_mm3": 18519.05979233441,
+      "bounds_mm": [
+        70.99999999999999,
+        9.999999999999998,
+        15.0,
+        87.0,
+        26.0,
+        90.0
+      ],
+      "source_bounds_mm": [
+        71.0,
+        10.0,
+        15.0,
+        87.0,
+        26.0,
+        90.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "06_bearing_support_plate",
+      "body_count": 1,
+      "volume_mm3": 133874.152339,
+      "expected_volume_mm3": 133874.15233855823,
+      "bounds_mm": [
+        -90.0,
+        -62.0,
+        90.0,
+        90.0,
+        32.0,
+        98.0
+      ],
+      "source_bounds_mm": [
+        -90.0,
+        -62.0,
+        90.0,
+        90.0,
+        32.0,
+        98.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "plate_fastener_1",
+      "body_count": 1,
+      "volume_mm3": 197.920337,
+      "expected_volume_mm3": 197.92033717615695,
+      "bounds_mm": [
+        -82.0,
+        -51.00000000000001,
+        81.99999999999999,
+        -76.0,
+        -45.0,
+        101.0
+      ],
+      "source_bounds_mm": [
+        -82.0,
+        -51.0,
+        82.0,
+        -76.0,
+        -45.0,
+        101.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "plate_fastener_2",
+      "body_count": 1,
+      "volume_mm3": 197.920337,
+      "expected_volume_mm3": 197.92033717615695,
+      "bounds_mm": [
+        -82.0,
+        15.0,
+        81.99999999999999,
+        -76.0,
+        20.999999999999996,
+        101.0
+      ],
+      "source_bounds_mm": [
+        -82.0,
+        15.0,
+        82.0,
+        -76.0,
+        21.0,
+        101.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "plate_fastener_3",
+      "body_count": 1,
+      "volume_mm3": 197.920337,
+      "expected_volume_mm3": 197.92033717615695,
+      "bounds_mm": [
+        76.0,
+        -51.00000000000001,
+        81.99999999999999,
+        82.0,
+        -45.0,
+        101.0
+      ],
+      "source_bounds_mm": [
+        76.0,
+        -51.0,
+        82.0,
+        82.0,
+        -45.0,
+        101.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "plate_fastener_4",
+      "body_count": 1,
+      "volume_mm3": 197.920337,
+      "expected_volume_mm3": 197.92033717615695,
+      "bounds_mm": [
+        76.0,
+        15.0,
+        81.99999999999999,
+        82.0,
+        20.999999999999996,
+        101.0
+      ],
+      "source_bounds_mm": [
+        76.0,
+        15.0,
+        82.0,
+        82.0,
+        21.0,
+        101.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "07_bearing_placeholder",
+      "body_count": 1,
+      "volume_mm3": 24085.30989,
+      "expected_volume_mm3": 24085.309890303568,
+      "bounds_mm": [
+        -18.0,
+        -33.0,
+        98.0,
+        18.0,
+        3.000000000000001,
+        118.0
+      ],
+      "source_bounds_mm": [
+        -18.0,
+        -33.0,
+        98.0,
+        18.0,
+        3.0,
+        118.0
+      ],
+      "max_bbox_error_mm": 8.881784197001252e-16,
+      "save_reopen": true
+    },
+    {
+      "name": "08_main_shaft",
+      "body_count": 1,
+      "volume_mm3": 4021.238597,
+      "expected_volume_mm3": 4021.238596594934,
+      "bounds_mm": [
+        -4.0,
+        -19.0,
+        64.0,
+        4.0,
+        -11.0,
+        144.0
+      ],
+      "source_bounds_mm": [
+        -4.0,
+        -19.0,
+        64.0,
+        4.0,
+        -11.0,
+        144.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "motor_hanger_L",
+      "body_count": 1,
+      "volume_mm3": 4523.683189,
+      "expected_volume_mm3": 4523.683188924501,
+      "bounds_mm": [
+        -87.00000000000001,
+        -25.0,
+        15.0,
+        -50.0,
+        -4.999999999999999,
+        24.0
+      ],
+      "source_bounds_mm": [
+        -87.0,
+        -25.0,
+        15.0,
+        -50.0,
+        -5.0,
+        24.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "motor_tray_bolt_L",
+      "body_count": 1,
+      "volume_mm3": 141.371669,
+      "expected_volume_mm3": 141.37166941154067,
+      "bounds_mm": [
+        -57.0,
+        -18.0,
+        12.999999999999998,
+        -51.0,
+        -12.0,
+        24.0
+      ],
+      "source_bounds_mm": [
+        -57.0,
+        -18.0,
+        13.0,
+        -51.0,
+        -12.0,
+        24.0
+      ],
+      "max_bbox_error_mm": 1.7763568394002505e-15,
+      "save_reopen": true
+    },
+    {
+      "name": "motor_hanger_R",
+      "body_count": 1,
+      "volume_mm3": 4523.683189,
+      "expected_volume_mm3": 4523.683188924501,
+      "bounds_mm": [
+        50.0,
+        -25.0,
+        15.0,
+        87.0,
+        -4.999999999999999,
+        24.0
+      ],
+      "source_bounds_mm": [
+        50.0,
+        -25.0,
+        15.0,
+        87.0,
+        -5.0,
+        24.0
+      ],
+      "max_bbox_error_mm": 8.881784197001252e-16,
+      "save_reopen": true
+    },
+    {
+      "name": "motor_tray_bolt_R",
+      "body_count": 1,
+      "volume_mm3": 141.371669,
+      "expected_volume_mm3": 141.37166941154067,
+      "bounds_mm": [
+        51.0,
+        -18.0,
+        12.999999999999998,
+        57.0,
+        -12.0,
+        24.0
+      ],
+      "source_bounds_mm": [
+        51.0,
+        -18.0,
+        13.0,
+        57.0,
+        -12.0,
+        24.0
+      ],
+      "max_bbox_error_mm": 1.7763568394002505e-15,
+      "save_reopen": true
+    },
+    {
+      "name": "09_motor_tray",
+      "body_count": 1,
+      "volume_mm3": 34062.304448,
+      "expected_volume_mm3": 34062.30444801924,
+      "bounds_mm": [
+        -58.0,
+        -52.0,
+        16.0,
+        58.0,
+        22.0,
+        20.0
+      ],
+      "source_bounds_mm": [
+        -58.0,
+        -52.0,
+        16.0,
+        58.0,
+        22.0,
+        20.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "10_motor_envelope",
+      "body_count": 1,
+      "volume_mm3": 70560.0,
+      "expected_volume_mm3": 70560.0,
+      "bounds_mm": [
+        -21.0,
+        -36.0,
+        20.0,
+        21.0,
+        6.0,
+        60.0
+      ],
+      "source_bounds_mm": [
+        -21.0,
+        -36.0,
+        20.0,
+        21.0,
+        6.0,
+        60.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "11_motor_output_shaft",
+      "body_count": 1,
+      "volume_mm3": 78.539816,
+      "expected_volume_mm3": 78.53981633974482,
+      "bounds_mm": [
+        -2.5,
+        -17.5,
+        60.0,
+        2.5,
+        -12.499999999999998,
+        64.0
+      ],
+      "source_bounds_mm": [
+        -2.5,
+        -17.5,
+        60.0,
+        2.5,
+        -12.5,
+        64.0
+      ],
+      "max_bbox_error_mm": 1.7763568394002505e-15,
+      "save_reopen": true
+    },
+    {
+      "name": "12_coupling_placeholder",
+      "body_count": 1,
+      "volume_mm3": 3513.934215,
+      "expected_volume_mm3": 3513.934214893256,
+      "bounds_mm": [
+        -9.0,
+        -24.0,
+        60.0,
+        9.0,
+        -6.0,
+        77.0
+      ],
+      "source_bounds_mm": [
+        -9.0,
+        -24.0,
+        60.0,
+        9.0,
+        -6.0,
+        77.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "13_platter",
+      "body_count": 1,
+      "volume_mm3": 228079.626651,
+      "expected_volume_mm3": 228079.62665061897,
+      "bounds_mm": [
+        -110.0,
+        -125.0,
+        144.0,
+        110.0,
+        95.0,
+        150.0
+      ],
+      "source_bounds_mm": [
+        -110.0,
+        -125.0,
+        144.0,
+        110.0,
+        95.0,
+        150.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "14_decorative_disc",
+      "body_count": 1,
+      "volume_mm3": 76026.542217,
+      "expected_volume_mm3": 76026.542216873,
+      "bounds_mm": [
+        -110.0,
+        -125.0,
+        150.0,
+        110.0,
+        95.0,
+        152.0
+      ],
+      "source_bounds_mm": [
+        -110.0,
+        -125.0,
+        150.0,
+        110.0,
+        95.0,
+        152.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "15_fixed_light_diffuser",
+      "body_count": 1,
+      "volume_mm3": 7992.211711,
+      "expected_volume_mm3": 7992.211710732445,
+      "bounds_mm": [
+        -108.0,
+        -123.0,
+        134.0,
+        108.0,
+        93.0,
+        137.0
+      ],
+      "source_bounds_mm": [
+        -108.0,
+        -123.0,
+        134.0,
+        108.0,
+        93.0,
+        137.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "speaker_box_L",
+      "body_count": 1,
+      "volume_mm3": 195853.699835,
+      "expected_volume_mm3": 195853.69983530752,
+      "bounds_mm": [
+        -193.00000000000003,
+        -112.0,
+        11.999999999999996,
+        -93.0,
+        18.000000000000004,
+        112.0
+      ],
+      "source_bounds_mm": [
+        -193.0,
+        -112.0,
+        12.0,
+        -93.0,
+        18.0,
+        112.0
+      ],
+      "max_bbox_error_mm": 2.842170943040401e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "speaker_driver_L",
+      "body_count": 1,
+      "volume_mm3": 87515.346551,
+      "expected_volume_mm3": 87515.34655105087,
+      "bounds_mm": [
+        -177.0,
+        -115.0,
+        32.0,
+        -108.99999999999999,
+        -83.0,
+        100.0
+      ],
+      "source_bounds_mm": [
+        -177.0,
+        -115.0,
+        32.0,
+        -109.0,
+        -83.0,
+        100.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "speaker_box_R",
+      "body_count": 1,
+      "volume_mm3": 195853.699835,
+      "expected_volume_mm3": 195853.69983530752,
+      "bounds_mm": [
+        93.0,
+        -112.0,
+        11.999999999999996,
+        193.0,
+        18.000000000000004,
+        112.0
+      ],
+      "source_bounds_mm": [
+        93.0,
+        -112.0,
+        12.0,
+        193.0,
+        18.0,
+        112.0
+      ],
+      "max_bbox_error_mm": 3.552713678800501e-15,
+      "save_reopen": true
+    },
+    {
+      "name": "speaker_driver_R",
+      "body_count": 1,
+      "volume_mm3": 87515.346551,
+      "expected_volume_mm3": 87515.34655105087,
+      "bounds_mm": [
+        108.99999999999999,
+        -115.0,
+        32.0,
+        177.0,
+        -83.0,
+        100.0
+      ],
+      "source_bounds_mm": [
+        109.0,
+        -115.0,
+        32.0,
+        177.0,
+        -83.0,
+        100.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "rear_bridge_lower_crossmember",
+      "body_count": 1,
+      "volume_mm3": 23856.0,
+      "expected_volume_mm3": 23856.0,
+      "bounds_mm": [
+        -71.0,
+        79.99999999999999,
+        2.999999999999999,
+        71.0,
+        94.0,
+        15.0
+      ],
+      "source_bounds_mm": [
+        -71.0,
+        80.0,
+        3.0,
+        71.0,
+        94.0,
+        15.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "rear_bridge_post_0",
+      "body_count": 1,
+      "volume_mm3": 17304.0,
+      "expected_volume_mm3": 17304.0,
+      "bounds_mm": [
+        43.0,
+        79.99999999999999,
+        15.0,
+        55.0,
+        94.0,
+        118.0
+      ],
+      "source_bounds_mm": [
+        43.0,
+        80.0,
+        15.0,
+        55.0,
+        94.0,
+        118.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "rear_bridge_post_1",
+      "body_count": 1,
+      "volume_mm3": 17304.0,
+      "expected_volume_mm3": 17304.0,
+      "bounds_mm": [
+        73.0,
+        79.99999999999999,
+        15.0,
+        85.0,
+        94.0,
+        118.0
+      ],
+      "source_bounds_mm": [
+        73.0,
+        80.0,
+        15.0,
+        85.0,
+        94.0,
+        118.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "16_rear_seat_bridge",
+      "body_count": 1,
+      "volume_mm3": 15382.442884,
+      "expected_volume_mm3": 15382.442884425325,
+      "bounds_mm": [
+        42.999999999999986,
+        50.0,
+        118.0,
+        177.0,
+        118.00000000000001,
+        124.0
+      ],
+      "source_bounds_mm": [
+        43.0,
+        50.0,
+        118.0,
+        177.0,
+        118.0,
+        124.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "17_ring_carrier",
+      "body_count": 1,
+      "volume_mm3": 9467.000966,
+      "expected_volume_mm3": 9467.000966033627,
+      "bounds_mm": [
+        106.99999999999999,
+        48.00000000000001,
+        124.0,
+        179.0,
+        120.0,
+        130.0
+      ],
+      "source_bounds_mm": [
+        107.0,
+        48.0,
+        124.0,
+        179.0,
+        120.0,
+        130.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "18_flush_low_ring",
+      "body_count": 1,
+      "volume_mm3": 7577.52148,
+      "expected_volume_mm3": 7577.521480458583,
+      "bounds_mm": [
+        104.99999999999999,
+        46.00000000000001,
+        130.0,
+        181.0,
+        122.0,
+        134.0
+      ],
+      "source_bounds_mm": [
+        105.0,
+        46.0,
+        130.0,
+        181.0,
+        122.0,
+        134.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "19_shallow_seat_S1_study",
+      "body_count": 1,
+      "volume_mm3": 9367.443895,
+      "expected_volume_mm3": 9367.443894841368,
+      "bounds_mm": [
+        114.49999999999999,
+        55.50000000000001,
+        126.0,
+        171.5,
+        112.5,
+        133.0
+      ],
+      "source_bounds_mm": [
+        114.5,
+        55.5,
+        126.0,
+        171.5,
+        112.5,
+        133.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "20_tag_dummy",
+      "body_count": 1,
+      "volume_mm3": 5890.486225,
+      "expected_volume_mm3": 5890.486225480862,
+      "bounds_mm": [
+        118.0,
+        59.0,
+        129.0,
+        168.0,
+        109.00000000000001,
+        132.0
+      ],
+      "source_bounds_mm": [
+        118.0,
+        59.0,
+        129.0,
+        168.0,
+        109.0,
+        132.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "25_nfc_antenna_removable_tray",
+      "body_count": 1,
+      "volume_mm3": 2369.68,
+      "expected_volume_mm3": 2369.6799999999994,
+      "bounds_mm": [
+        120.0,
+        60.999999999999986,
+        120.0,
+        166.0,
+        107.0,
+        123.0
+      ],
+      "source_bounds_mm": [
+        120.0,
+        61.0,
+        120.0,
+        166.0,
+        107.0,
+        123.0
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "21_nfc_antenna_envelope",
+      "body_count": 1,
+      "volume_mm3": 3097.6,
+      "expected_volume_mm3": 3097.5999999999885,
+      "bounds_mm": [
+        121.0,
+        61.999999999999986,
+        120.99999999999999,
+        165.0,
+        106.0,
+        122.6
+      ],
+      "source_bounds_mm": [
+        121.0,
+        62.0,
+        121.0,
+        165.0,
+        106.0,
+        122.6
+      ],
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "save_reopen": true
+    },
+    {
+      "name": "22_display_envelope",
+      "body_count": 1,
+      "volume_mm3": 43344.0,
+      "expected_volume_mm3": 43344.0,
+      "bounds_mm": [
+        -43.0,
+        -120.0,
+        43.0,
+        43.0,
+        -108.0,
+        85.0
+      ],
+      "source_bounds_mm": [
+        -43.0,
+        -120.0,
+        43.0,
+        43.0,
+        -108.0,
+        85.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "23_battery_envelope",
+      "body_count": 1,
+      "volume_mm3": 49140.0,
+      "expected_volume_mm3": 49140.0,
+      "bounds_mm": [
+        -32.5,
+        34.0,
+        17.999999999999996,
+        32.5,
+        76.0,
+        36.0
+      ],
+      "source_bounds_mm": [
+        -32.5,
+        34.0,
+        18.0,
+        32.5,
+        76.0,
+        36.0
+      ],
+      "max_bbox_error_mm": 3.552713678800501e-15,
+      "save_reopen": true
+    },
+    {
+      "name": "24_control_board_envelope",
+      "body_count": 1,
+      "volume_mm3": 4550.0,
+      "expected_volume_mm3": 4550.0,
+      "bounds_mm": [
+        -32.5,
+        44.5,
+        41.99999999999999,
+        32.5,
+        79.5,
+        44.0
+      ],
+      "source_bounds_mm": [
+        -32.5,
+        44.5,
+        42.0,
+        32.5,
+        79.5,
+        44.0
+      ],
+      "max_bbox_error_mm": 7.105427357601002e-15,
+      "save_reopen": true
+    },
+    {
+      "name": "26_battery_bottom_service_tray",
+      "body_count": 1,
+      "volume_mm3": 10068.0,
+      "expected_volume_mm3": 10068.0,
+      "bounds_mm": [
+        -35.5,
+        31.0,
+        2.999999999999999,
+        35.5,
+        79.0,
+        21.0
+      ],
+      "source_bounds_mm": [
+        -35.5,
+        31.0,
+        3.0,
+        35.5,
+        79.0,
+        21.0
+      ],
+      "max_bbox_error_mm": 8.881784197001252e-16,
+      "save_reopen": true
+    },
+    {
+      "name": "27_reader_rear_service_tray",
+      "body_count": 1,
+      "volume_mm3": 5664.0,
+      "expected_volume_mm3": 5664.0,
+      "bounds_mm": [
+        -26.5,
+        83.0,
+        39.99999999999999,
+        26.5,
+        123.0,
+        46.0
+      ],
+      "source_bounds_mm": [
+        -26.5,
+        83.0,
+        40.0,
+        26.5,
+        123.0,
+        46.0
+      ],
+      "max_bbox_error_mm": 7.105427357601002e-15,
+      "save_reopen": true
+    },
+    {
+      "name": "28_pn7160_core_board",
+      "body_count": 1,
+      "volume_mm3": 2304.0,
+      "expected_volume_mm3": 2304.000000000002,
+      "bounds_mm": [
+        -22.5,
+        87.0,
+        42.0,
+        22.5,
+        119.0,
+        43.6
+      ],
+      "source_bounds_mm": [
+        -22.5,
+        87.0,
+        42.0,
+        22.5,
+        119.0,
+        43.6
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    },
+    {
+      "name": "29_reader_support_L",
+      "body_count": 1,
+      "volume_mm3": 4625.0,
+      "expected_volume_mm3": 4625.0,
+      "bounds_mm": [
+        -27.000000000000004,
+        84.0,
+        15.0,
+        -22.0,
+        121.0,
+        40.0
+      ],
+      "source_bounds_mm": [
+        -27.0,
+        84.0,
+        15.0,
+        -22.0,
+        121.0,
+        40.0
+      ],
+      "max_bbox_error_mm": 3.552713678800501e-15,
+      "save_reopen": true
+    },
+    {
+      "name": "29_reader_support_R",
+      "body_count": 1,
+      "volume_mm3": 4625.0,
+      "expected_volume_mm3": 4625.0,
+      "bounds_mm": [
+        22.0,
+        84.0,
+        15.0,
+        27.0,
+        121.0,
+        40.0
+      ],
+      "source_bounds_mm": [
+        22.0,
+        84.0,
+        15.0,
+        27.0,
+        121.0,
+        40.0
+      ],
+      "max_bbox_error_mm": 0.0,
+      "save_reopen": true
+    }
+  ],
+  "assemblies": [
+    {
+      "variant": "complete",
+      "component_count": 53,
+      "references": [
+        "01_decorative_shell.SLDPRT",
+        "04_central_bottom_hatch.SLDPRT",
+        "rail_right.SLDPRT",
+        "03_base_perimeter.SLDPRT",
+        "05_rear_service_cover.SLDPRT",
+        "02_walnut_visual_top.SLDPRT",
+        "rail_left.SLDPRT",
+        "post_2.SLDPRT",
+        "plate_fastener_1.SLDPRT",
+        "post_3.SLDPRT",
+        "07_bearing_placeholder.SLDPRT",
+        "motor_hanger_L.SLDPRT",
+        "post_4.SLDPRT",
+        "motor_tray_bolt_R.SLDPRT",
+        "plate_fastener_3.SLDPRT",
+        "post_1.SLDPRT",
+        "frame_front.SLDPRT",
+        "frame_rear.SLDPRT",
+        "06_bearing_support_plate.SLDPRT",
+        "plate_fastener_2.SLDPRT",
+        "plate_fastener_4.SLDPRT",
+        "08_main_shaft.SLDPRT",
+        "motor_tray_bolt_L.SLDPRT",
+        "motor_hanger_R.SLDPRT",
+        "speaker_driver_L.SLDPRT",
+        "14_decorative_disc.SLDPRT",
+        "09_motor_tray.SLDPRT",
+        "rear_bridge_post_0.SLDPRT",
+        "speaker_box_L.SLDPRT",
+        "15_fixed_light_diffuser.SLDPRT",
+        "13_platter.SLDPRT",
+        "19_shallow_seat_S1_study.SLDPRT",
+        "11_motor_output_shaft.SLDPRT",
+        "10_motor_envelope.SLDPRT",
+        "12_coupling_placeholder.SLDPRT",
+        "speaker_box_R.SLDPRT",
+        "rear_bridge_lower_crossmember.SLDPRT",
+        "speaker_driver_R.SLDPRT",
+        "rear_bridge_post_1.SLDPRT",
+        "17_ring_carrier.SLDPRT",
+        "16_rear_seat_bridge.SLDPRT",
+        "18_flush_low_ring.SLDPRT",
+        "27_reader_rear_service_tray.SLDPRT",
+        "25_nfc_antenna_removable_tray.SLDPRT",
+        "29_reader_support_R.SLDPRT",
+        "26_battery_bottom_service_tray.SLDPRT",
+        "21_nfc_antenna_envelope.SLDPRT",
+        "24_control_board_envelope.SLDPRT",
+        "22_display_envelope.SLDPRT",
+        "20_tag_dummy.SLDPRT",
+        "23_battery_envelope.SLDPRT",
+        "28_pn7160_core_board.SLDPRT",
+        "29_reader_support_L.SLDPRT"
+      ],
+      "saved_transform_identity": true,
+      "all_fixed": true,
+      "save_reopen": true,
+      "checks": {
+        "rebuild_succeeded": true,
+        "model_available": true,
+        "previews_created": true,
+        "previews_not_blank": true,
+        "expected_outputs_exist": true,
+        "feature_summary_available": true,
+        "geometry_measurements_available": false,
+        "geometry_measurements_error_free": true,
+        "feature_errors_absent": true
+      },
+      "interference": {
+        "status": "pass",
+        "interference_count": 0,
+        "items": [],
+        "severity": "none",
+        "manual_review_required": true,
+        "options": {
+          "treat_subassemblies_as_components": false,
+          "treat_coincidence_as_interference": false,
+          "ignore_hidden_bodies": false,
+          "show_ignored_interferences": true,
+          "include_multibody_part_interferences": false
+        },
+        "errors": [],
+        "max_volume_mm3": null
+      },
+      "evaluation": {
+        "status": "pass",
+        "score": 100,
+        "issues": [],
+        "recommendations": [],
+        "manual_review_required": true,
+        "manual_review_reason": "\u89c4\u5219\u8bc4\u5206\u53ea\u80fd\u53d1\u73b0\u660e\u663e\u5931\u8d25\uff0c\u6700\u7ec8\u51e0\u4f55\u662f\u5426\u7b26\u5408\u7528\u6237\u610f\u56fe\u4ecd\u9700\u67e5\u770b\u9884\u89c8\u56fe\u6216\u622a\u56fe\u3002"
+      }
+    },
+    {
+      "variant": "internal",
+      "component_count": 46,
+      "references": [
+        "frame_rear.SLDPRT",
+        "post_2.SLDPRT",
+        "frame_front.SLDPRT",
+        "03_base_perimeter.SLDPRT",
+        "rail_left.SLDPRT",
+        "rail_right.SLDPRT",
+        "post_1.SLDPRT",
+        "plate_fastener_4.SLDPRT",
+        "motor_hanger_L.SLDPRT",
+        "post_3.SLDPRT",
+        "post_4.SLDPRT",
+        "plate_fastener_1.SLDPRT",
+        "plate_fastener_2.SLDPRT",
+        "07_bearing_placeholder.SLDPRT",
+        "plate_fastener_3.SLDPRT",
+        "06_bearing_support_plate.SLDPRT",
+        "08_main_shaft.SLDPRT",
+        "motor_tray_bolt_L.SLDPRT",
+        "motor_tray_bolt_R.SLDPRT",
+        "motor_hanger_R.SLDPRT",
+        "10_motor_envelope.SLDPRT",
+        "09_motor_tray.SLDPRT",
+        "11_motor_output_shaft.SLDPRT",
+        "12_coupling_placeholder.SLDPRT",
+        "speaker_box_R.SLDPRT",
+        "speaker_driver_R.SLDPRT",
+        "speaker_driver_L.SLDPRT",
+        "17_ring_carrier.SLDPRT",
+        "20_tag_dummy.SLDPRT",
+        "18_flush_low_ring.SLDPRT",
+        "25_nfc_antenna_removable_tray.SLDPRT",
+        "rear_bridge_lower_crossmember.SLDPRT",
+        "speaker_box_L.SLDPRT",
+        "rear_bridge_post_1.SLDPRT",
+        "16_rear_seat_bridge.SLDPRT",
+        "rear_bridge_post_0.SLDPRT",
+        "19_shallow_seat_S1_study.SLDPRT",
+        "29_reader_support_L.SLDPRT",
+        "22_display_envelope.SLDPRT",
+        "23_battery_envelope.SLDPRT",
+        "24_control_board_envelope.SLDPRT",
+        "26_battery_bottom_service_tray.SLDPRT",
+        "27_reader_rear_service_tray.SLDPRT",
+        "21_nfc_antenna_envelope.SLDPRT",
+        "28_pn7160_core_board.SLDPRT",
+        "29_reader_support_R.SLDPRT"
+      ],
+      "saved_transform_identity": true,
+      "all_fixed": true,
+      "save_reopen": true,
+      "checks": {
+        "rebuild_succeeded": true,
+        "model_available": true,
+        "previews_created": true,
+        "previews_not_blank": true,
+        "expected_outputs_exist": true,
+        "feature_summary_available": true,
+        "geometry_measurements_available": false,
+        "geometry_measurements_error_free": true,
+        "feature_errors_absent": true
+      },
+      "interference": {
+        "status": "pass",
+        "interference_count": 0,
+        "items": [],
+        "severity": "none",
+        "manual_review_required": true,
+        "options": {
+          "treat_subassemblies_as_components": false,
+          "treat_coincidence_as_interference": false,
+          "ignore_hidden_bodies": false,
+          "show_ignored_interferences": true,
+          "include_multibody_part_interferences": false
+        },
+        "errors": [],
+        "max_volume_mm3": null
+      },
+      "evaluation": {
+        "status": "pass",
+        "score": 100,
+        "issues": [],
+        "recommendations": [],
+        "manual_review_required": true,
+        "manual_review_reason": "\u89c4\u5219\u8bc4\u5206\u53ea\u80fd\u53d1\u73b0\u660e\u663e\u5931\u8d25\uff0c\u6700\u7ec8\u51e0\u4f55\u662f\u5426\u7b26\u5408\u7528\u6237\u610f\u56fe\u4ecd\u9700\u67e5\u770b\u9884\u89c8\u56fe\u6216\u622a\u56fe\u3002"
+      }
+    }
+  ],
+  "step_export": {
+    "name": "record_companion_l3_sw_export.step",
+    "bytes": 1375144
+  },
+  "remaining_documents": [],
+  "owned_documents_saved_closed": true,
+  "quit_owned_instance": true,
+  "stl_export": {
+    "layout": "one STL per component",
+    "file_count": 53,
+    "files": [
+      {
+        "name": "record_companion_l3_sw_export - 01_decorative_shell-1.STL",
+        "bytes": 18884
+      },
+      {
+        "name": "record_companion_l3_sw_export - 02_walnut_visual_top-1.STL",
+        "bytes": 15884
+      },
+      {
+        "name": "record_companion_l3_sw_export - 03_base_perimeter-1.STL",
+        "bytes": 1684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 04_central_bottom_hatch-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 05_rear_service_cover-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 06_bearing_support_plate-1.STL",
+        "bytes": 78084
+      },
+      {
+        "name": "record_companion_l3_sw_export - 07_bearing_placeholder-1.STL",
+        "bytes": 39684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 08_main_shaft-1.STL",
+        "bytes": 7484
+      },
+      {
+        "name": "record_companion_l3_sw_export - 09_motor_tray-1.STL",
+        "bytes": 51484
+      },
+      {
+        "name": "record_companion_l3_sw_export - 10_motor_envelope-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 11_motor_output_shaft-1.STL",
+        "bytes": 11484
+      },
+      {
+        "name": "record_companion_l3_sw_export - 12_coupling_placeholder-1.STL",
+        "bytes": 26084
+      },
+      {
+        "name": "record_companion_l3_sw_export - 13_platter-1.STL",
+        "bytes": 12284
+      },
+      {
+        "name": "record_companion_l3_sw_export - 14_decorative_disc-1.STL",
+        "bytes": 12284
+      },
+      {
+        "name": "record_companion_l3_sw_export - 15_fixed_light_diffuser-1.STL",
+        "bytes": 24284
+      },
+      {
+        "name": "record_companion_l3_sw_export - 16_rear_seat_bridge-1.STL",
+        "bytes": 21684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 17_ring_carrier-1.STL",
+        "bytes": 39784
+      },
+      {
+        "name": "record_companion_l3_sw_export - 18_flush_low_ring-1.STL",
+        "bytes": 22884
+      },
+      {
+        "name": "record_companion_l3_sw_export - 19_shallow_seat_S1_study-1.STL",
+        "bytes": 29984
+      },
+      {
+        "name": "record_companion_l3_sw_export - 20_tag_dummy-1.STL",
+        "bytes": 12284
+      },
+      {
+        "name": "record_companion_l3_sw_export - 21_nfc_antenna_envelope-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 22_display_envelope-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 23_battery_envelope-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 24_control_board_envelope-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 25_nfc_antenna_removable_tray-1.STL",
+        "bytes": 1484
+      },
+      {
+        "name": "record_companion_l3_sw_export - 26_battery_bottom_service_tray-1.STL",
+        "bytes": 4684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 27_reader_rear_service_tray-1.STL",
+        "bytes": 1484
+      },
+      {
+        "name": "record_companion_l3_sw_export - 28_pn7160_core_board-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 29_reader_support_L-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - 29_reader_support_R-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - frame_front-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - frame_rear-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - motor_hanger_L-1.STL",
+        "bytes": 8884
+      },
+      {
+        "name": "record_companion_l3_sw_export - motor_hanger_R-1.STL",
+        "bytes": 8884
+      },
+      {
+        "name": "record_companion_l3_sw_export - motor_tray_bolt_L-1.STL",
+        "bytes": 17084
+      },
+      {
+        "name": "record_companion_l3_sw_export - motor_tray_bolt_R-1.STL",
+        "bytes": 17084
+      },
+      {
+        "name": "record_companion_l3_sw_export - plate_fastener_1-1.STL",
+        "bytes": 15284
+      },
+      {
+        "name": "record_companion_l3_sw_export - plate_fastener_2-1.STL",
+        "bytes": 15284
+      },
+      {
+        "name": "record_companion_l3_sw_export - plate_fastener_3-1.STL",
+        "bytes": 15284
+      },
+      {
+        "name": "record_companion_l3_sw_export - plate_fastener_4-1.STL",
+        "bytes": 15284
+      },
+      {
+        "name": "record_companion_l3_sw_export - post_1-1.STL",
+        "bytes": 8284
+      },
+      {
+        "name": "record_companion_l3_sw_export - post_2-1.STL",
+        "bytes": 8284
+      },
+      {
+        "name": "record_companion_l3_sw_export - post_3-1.STL",
+        "bytes": 8284
+      },
+      {
+        "name": "record_companion_l3_sw_export - post_4-1.STL",
+        "bytes": 8284
+      },
+      {
+        "name": "record_companion_l3_sw_export - rail_left-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - rail_right-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - rear_bridge_lower_crossmember-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - rear_bridge_post_0-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - rear_bridge_post_1-1.STL",
+        "bytes": 684
+      },
+      {
+        "name": "record_companion_l3_sw_export - speaker_box_L-1.STL",
+        "bytes": 9684
+      },
+      {
+        "name": "record_companion_l3_sw_export - speaker_box_R-1.STL",
+        "bytes": 9684
+      },
+      {
+        "name": "record_companion_l3_sw_export - speaker_driver_L-1.STL",
+        "bytes": 22884
+      },
+      {
+        "name": "record_companion_l3_sw_export - speaker_driver_R-1.STL",
+        "bytes": 22884
+      }
+    ]
+  },
+  "recovered_export_issue": "STL API produced 53 component files, now enumerated instead of assuming one assembly STL",
+  "dependency_audit": {
+    "count": 53,
+    "all_exist": true,
+    "all_within_delivery": true
+  },
+  "limits": [
+    "fixed research assembly, no kinematic mates",
+    "STEP-imported solids, not editable SW sketches",
+    "unselected placeholders remain",
+    "no physical RF/acoustic/thermal/strength validation"
+  ]
+}

@@ -1,0 +1,943 @@
+{
+  "scope": "Exported manufacturing inputs only; no hardware or RF functional validation",
+  "input_zip": "<TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/RC07-B-Core-Persisted-Gerber.zip",
+  "generator_stamp": "EasyEDA Pro v4.1.60, 2026-10-11 01:41:37",
+  "parser_subset": "metric46 C/R/RoundRect linear and circular draws/flashes/regions; unsupported features rejected",
+  "four_copper_layers": {
+    "top": {
+      "file": "Gerber_TopLayer.GTL",
+      "bytes": 13339,
+      "flashes": 160,
+      "strokes": 181,
+      "regions": 0
+    },
+    "l2": {
+      "file": "Gerber_InnerLayer1.G1",
+      "bytes": 33045,
+      "flashes": 51,
+      "strokes": 0,
+      "regions": 1
+    },
+    "l3": {
+      "file": "Gerber_InnerLayer2.G2",
+      "bytes": 2485,
+      "flashes": 51,
+      "strokes": 4,
+      "regions": 0
+    },
+    "bottom": {
+      "file": "Gerber_BottomLayer.GBL",
+      "bytes": 3360,
+      "flashes": 51,
+      "strokes": 36,
+      "regions": 0
+    }
+  },
+  "outline": {
+    "closed": true,
+    "valid": true,
+    "bounds_mm": [
+      0.0,
+      0.0,
+      44.999998999999995,
+      32.0
+    ],
+    "area_mm2": 1439.9999679999999,
+    "segment_count": 4
+  },
+  "drills": {
+    "via_only": {
+      "pass": true,
+      "expected_count": 41,
+      "actual_count": 41,
+      "max_delta_mm": 5.00000002290335e-07,
+      "tolerance_mm": 3e-06,
+      "missing_or_changed": [],
+      "unmatched": []
+    },
+    "combined": {
+      "pass": true,
+      "expected_count": 51,
+      "actual_count": 51,
+      "max_delta_mm": 0.0011810000000025411,
+      "tolerance_mm": 0.002,
+      "missing_or_changed": [],
+      "unmatched": []
+    },
+    "via_subset_of_combined": {
+      "pass": true,
+      "expected_count": 41,
+      "actual_count": 41,
+      "max_delta_mm": 0.0,
+      "tolerance_mm": 3e-06,
+      "missing_or_changed": [],
+      "unmatched": []
+    },
+    "file_relationship": "Combined through file includes all vias and connector holes; via-only file repeats the via subset",
+    "combined_size_counts": {
+      "0.29972": 2,
+      "0.299999": 38,
+      "0.3048": 1,
+      "0.799998": 8,
+      "1.199998": 2
+    },
+    "source_precision_note": "Via dimensions use native source, because API state readback rounds 11.811mil to11.8mil. Connector centres use readback with 0.002mm comparison tolerance."
+  },
+  "l2_ground": {
+    "valid": true,
+    "regions": 1,
+    "holes": 18,
+    "native_fill_rings": 19,
+    "area_mm2": 1325.098503582114,
+    "expected_area_mm2": 1325.0984737135589,
+    "symmetric_difference_mm2": 6.531801800215771e-05,
+    "hausdorff_distance_mm": 5.65685429047745e-07,
+    "min_non_ground_clearance_mm": 0.2019069283376793,
+    "non_ground_antipads": [
+      {
+        "id": "0eaffd2e2dafbdc8",
+        "kind": "via",
+        "net": "RX_P_TAP",
+        "clearance_mm": 0.20271208245547265,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          24.19999986,
+          17.79999996
+        ]
+      },
+      {
+        "id": "016ae220676bca5f",
+        "kind": "via",
+        "net": "RX_P_TAP",
+        "clearance_mm": 0.20270864491866608,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          35.400000320000004,
+          19.2999995
+        ]
+      },
+      {
+        "id": "3b538c3d8d1701ff",
+        "kind": "via",
+        "net": "RX_P_TAP",
+        "clearance_mm": 0.20271088487338462,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          24.19999986,
+          19.2999995
+        ]
+      },
+      {
+        "id": "5da6662087e96968",
+        "kind": "via",
+        "net": "+3V3_IO",
+        "clearance_mm": 0.20299057051474537,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          13.878559999999998,
+          10.76452
+        ]
+      },
+      {
+        "id": "3e9b8f69baa18caf",
+        "kind": "via",
+        "net": "SDA",
+        "clearance_mm": 0.2027108669556423,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          14.699780099999998,
+          11.84891966
+        ]
+      },
+      {
+        "id": "db256a799329b2a9",
+        "kind": "via",
+        "net": "SCL",
+        "clearance_mm": 0.2027101156843184,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          15.800539899999999,
+          12.09891916
+        ]
+      },
+      {
+        "id": "3ebe00ef1ff7e9d7",
+        "kind": "via",
+        "net": "IRQ",
+        "clearance_mm": 0.20271029510076843,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          16.6009193,
+          11.998919359999999
+        ]
+      },
+      {
+        "id": "8be57f3fe0e0bb91",
+        "kind": "via",
+        "net": "TXLDO_OUT",
+        "clearance_mm": 0.2019069283376793,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          19.14924034,
+          17.25016108
+        ]
+      },
+      {
+        "id": "f9dfe50d9b457490",
+        "kind": "via",
+        "net": "TXLDO_OUT",
+        "clearance_mm": 0.20191145559685766,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          16.09875876,
+          20.200619999999997
+        ]
+      },
+      {
+        "id": "308666b5d05a33cf",
+        "kind": "via",
+        "net": "+5V_READER",
+        "clearance_mm": 0.20191145559686213,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          13.749019999999998,
+          20.15005876
+        ]
+      },
+      {
+        "id": "f9b8f03bd72ffcb2e16",
+        "ref": "J1",
+        "kind": "th_pad",
+        "net": "DWL_REQ",
+        "clearance_mm": 0.20299272156832282,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          21.889719999999997,
+          4.0005
+        ]
+      },
+      {
+        "id": "f9b8f03bd72ffcb2e17",
+        "ref": "J1",
+        "kind": "th_pad",
+        "net": "VEN",
+        "clearance_mm": 0.20299272156832437,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          19.349719999999998,
+          4.0005
+        ]
+      },
+      {
+        "id": "f9b8f03bd72ffcb2e18",
+        "ref": "J1",
+        "kind": "th_pad",
+        "net": "IRQ",
+        "clearance_mm": 0.20299272156832518,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          16.80972,
+          4.0005
+        ]
+      },
+      {
+        "id": "f9b8f03bd72ffcb2e19",
+        "ref": "J1",
+        "kind": "th_pad",
+        "net": "SCL",
+        "clearance_mm": 0.202992721568325,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          14.269719999999998,
+          4.0005
+        ]
+      },
+      {
+        "id": "f9b8f03bd72ffcb2e20",
+        "ref": "J1",
+        "kind": "th_pad",
+        "net": "SDA",
+        "clearance_mm": 0.20299272156832565,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          11.72972,
+          4.0005
+        ]
+      },
+      {
+        "id": "f9b8f03bd72ffcb2e22",
+        "ref": "J1",
+        "kind": "th_pad",
+        "net": "+3V3_IO",
+        "clearance_mm": 0.20299272156832546,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          6.64972,
+          4.0005
+        ]
+      },
+      {
+        "id": "f9b8f03bd72ffcb2e23",
+        "ref": "J1",
+        "kind": "th_pad",
+        "net": "+5V_READER",
+        "clearance_mm": 0.20201352699599437,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          4.10972,
+          4.0005
+        ]
+      },
+      {
+        "id": "786d4cebeba9c0c0e10",
+        "ref": "J2",
+        "kind": "th_pad",
+        "net": "ANT_P",
+        "clearance_mm": 0.2020135269959862,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          38.99916,
+          21.038819999999998
+        ]
+      },
+      {
+        "id": "786d4cebeba9c0c0e11",
+        "ref": "J2",
+        "kind": "th_pad",
+        "net": "ANT_N",
+        "clearance_mm": 0.20299548941831513,
+        "overlap_mm2": 0.0,
+        "xy_mm": [
+          38.99916,
+          18.49882
+        ]
+      }
+    ],
+    "ground_contacts": 32,
+    "missing_ground_contact": [],
+    "actual_total_copper_components": 20,
+    "min_signal_pad_to_actual_ground_mm": 0.2019069283376793
+  },
+  "ep_assembly": {
+    "ep_xy_mm": [
+      15.000000000000002,
+      16.000000999999997
+    ],
+    "ep_size_mm": [
+      4.099992,
+      4.099992
+    ],
+    "ep_copper_area_mm2": 16.809934400064,
+    "paste_coverage_fraction": 1.0,
+    "paste_connected_windows": 1,
+    "topmask_coverage_fraction": 1.0,
+    "through_vias": [
+      {
+        "id": "172709df871558f8",
+        "xy_mm": [
+          13.90000014,
+          14.90000068
+        ],
+        "hole_diameter_mm": 0.29999939999999997,
+        "top_mask_open_hole_fraction": 1.0000000000000009,
+        "bottom_mask_open_hole_fraction": 0.0,
+        "paste_over_hole_fraction": 1.0000000000000009
+      },
+      {
+        "id": "3993ae6e0517dae6",
+        "xy_mm": [
+          13.90000014,
+          16.00000102
+        ],
+        "hole_diameter_mm": 0.29999939999999997,
+        "top_mask_open_hole_fraction": 0.9999999999999996,
+        "bottom_mask_open_hole_fraction": 0.0,
+        "paste_over_hole_fraction": 0.9999999999999996
+      },
+      {
+        "id": "c58a8ce59c53538f",
+        "xy_mm": [
+          13.90000014,
+          17.09999882
+        ],
+        "hole_diameter_mm": 0.29999939999999997,
+        "top_mask_open_hole_fraction": 0.9999999999999998,
+        "bottom_mask_open_hole_fraction": 0.0,
+        "paste_over_hole_fraction": 0.9999999999999998
+      },
+      {
+        "id": "c404fefdeb0e8b5a",
+        "xy_mm": [
+          15.000000479999999,
+          14.90000068
+        ],
+        "hole_diameter_mm": 0.29999939999999997,
+        "top_mask_open_hole_fraction": 1.0000000000000009,
+        "bottom_mask_open_hole_fraction": 0.0,
+        "paste_over_hole_fraction": 1.0000000000000009
+      },
+      {
+        "id": "933b3f459c971e26",
+        "xy_mm": [
+          15.000000479999999,
+          16.00000102
+        ],
+        "hole_diameter_mm": 0.29999939999999997,
+        "top_mask_open_hole_fraction": 0.9999999999999996,
+        "bottom_mask_open_hole_fraction": 0.0,
+        "paste_over_hole_fraction": 0.9999999999999996
+      },
+      {
+        "id": "00a9bcf9d5735e4e",
+        "xy_mm": [
+          15.000000479999999,
+          17.09999882
+        ],
+        "hole_diameter_mm": 0.29999939999999997,
+        "top_mask_open_hole_fraction": 0.9999999999999994,
+        "bottom_mask_open_hole_fraction": 0.0,
+        "paste_over_hole_fraction": 0.9999999999999994
+      },
+      {
+        "id": "ee0d702fcc102727",
+        "xy_mm": [
+          16.100000819999998,
+          14.90000068
+        ],
+        "hole_diameter_mm": 0.29999939999999997,
+        "top_mask_open_hole_fraction": 0.999999999999999,
+        "bottom_mask_open_hole_fraction": 0.0,
+        "paste_over_hole_fraction": 0.999999999999999
+      },
+      {
+        "id": "1066d20f57ecedce",
+        "xy_mm": [
+          16.100000819999998,
+          16.00000102
+        ],
+        "hole_diameter_mm": 0.29999939999999997,
+        "top_mask_open_hole_fraction": 0.9999999999999992,
+        "bottom_mask_open_hole_fraction": 0.0,
+        "paste_over_hole_fraction": 0.9999999999999992
+      },
+      {
+        "id": "e9810893dc2023b3",
+        "xy_mm": [
+          16.100000819999998,
+          17.09999882
+        ],
+        "hole_diameter_mm": 0.29999939999999997,
+        "top_mask_open_hole_fraction": 0.9999999999999992,
+        "bottom_mask_open_hole_fraction": 0.0,
+        "paste_over_hole_fraction": 0.9999999999999992
+      }
+    ],
+    "note": "Mask files describe openings. An absence of bottom opening means soldermask tenting only, not filled/capped vias."
+  },
+  "copper_edge": {
+    "top": {
+      "to_edge_mm": 2.4231599999999998,
+      "outside_area_mm2": 0.0,
+      "bounds_mm": [
+        3.359899499999999,
+        2.42316,
+        39.999998999999995,
+        25.200000499999998
+      ]
+    },
+    "l2": {
+      "to_edge_mm": 0.5000119999999981,
+      "outside_area_mm2": 0.0,
+      "bounds_mm": [
+        0.500024,
+        0.500024,
+        44.499987,
+        31.499988
+      ]
+    },
+    "l3": {
+      "to_edge_mm": 3.1499244999999996,
+      "outside_area_mm2": 0.0,
+      "bounds_mm": [
+        3.359899499999999,
+        3.1499245,
+        39.999998999999995,
+        25.200000499999998
+      ]
+    },
+    "bottom": {
+      "to_edge_mm": 3.1499244999999996,
+      "outside_area_mm2": 0.0,
+      "bounds_mm": [
+        3.359899499999999,
+        3.1499245,
+        39.999998999999995,
+        25.200000499999998
+      ]
+    }
+  },
+  "silkscreen": {
+    "topsilk": {
+      "to_edge_mm": 2.502967,
+      "outside_area_mm2": 0.0,
+      "mask_overlap_mm2": 10.102757163821067,
+      "affected_pads": [
+        {
+          "ref": "U1",
+          "pad": "11",
+          "overlap_mm2": 0.06404215219157725
+        },
+        {
+          "ref": "U1",
+          "pad": "12",
+          "overlap_mm2": 0.05817696528843069
+        },
+        {
+          "ref": "U1",
+          "pad": "13",
+          "overlap_mm2": 0.06404215219157723
+        },
+        {
+          "ref": "U1",
+          "pad": "14",
+          "overlap_mm2": 0.06315760281463363
+        },
+        {
+          "ref": "U1",
+          "pad": "15",
+          "overlap_mm2": 0.004032017825954358
+        },
+        {
+          "ref": "U1",
+          "pad": "16",
+          "overlap_mm2": 0.037116151107396134
+        },
+        {
+          "ref": "U1",
+          "pad": "17",
+          "overlap_mm2": 0.031443951545425904
+        },
+        {
+          "ref": "U1",
+          "pad": "21",
+          "overlap_mm2": 0.05337700545799255
+        },
+        {
+          "ref": "U1",
+          "pad": "22",
+          "overlap_mm2": 0.064043322242577
+        },
+        {
+          "ref": "U1",
+          "pad": "23",
+          "overlap_mm2": 0.053422953301880176
+        },
+        {
+          "ref": "U1",
+          "pad": "24",
+          "overlap_mm2": 0.008568731868784391
+        },
+        {
+          "ref": "U1",
+          "pad": "25",
+          "overlap_mm2": 0.0637011327942115
+        },
+        {
+          "ref": "U1",
+          "pad": "26",
+          "overlap_mm2": 0.06404332224257704
+        },
+        {
+          "ref": "U1",
+          "pad": "27",
+          "overlap_mm2": 0.022362392760905535
+        },
+        {
+          "ref": "U1",
+          "pad": "28",
+          "overlap_mm2": 0.01399871998267212
+        },
+        {
+          "ref": "U1",
+          "pad": "29",
+          "overlap_mm2": 0.05243625355637347
+        },
+        {
+          "ref": "U1",
+          "pad": "31",
+          "overlap_mm2": 0.06404254220857754
+        },
+        {
+          "ref": "U1",
+          "pad": "32",
+          "overlap_mm2": 0.053436849391515974
+        },
+        {
+          "ref": "U1",
+          "pad": "34",
+          "overlap_mm2": 0.05525780111866073
+        },
+        {
+          "ref": "U1",
+          "pad": "35",
+          "overlap_mm2": 0.009386244834050471
+        },
+        {
+          "ref": "R2",
+          "pad": "1",
+          "overlap_mm2": 0.15855130991212488
+        },
+        {
+          "ref": "R3",
+          "pad": "1",
+          "overlap_mm2": 0.25294525589740297
+        },
+        {
+          "ref": "R4",
+          "pad": "1",
+          "overlap_mm2": 1.1775720175025387e-05
+        },
+        {
+          "ref": "C1",
+          "pad": "2",
+          "overlap_mm2": 0.0613473059144164
+        },
+        {
+          "ref": "C1",
+          "pad": "1",
+          "overlap_mm2": 0.1925470239382669
+        },
+        {
+          "ref": "C2",
+          "pad": "2",
+          "overlap_mm2": 0.12297717409150712
+        },
+        {
+          "ref": "C2",
+          "pad": "1",
+          "overlap_mm2": 0.22050654280341853
+        },
+        {
+          "ref": "C3",
+          "pad": "2",
+          "overlap_mm2": 0.24558920031509418
+        },
+        {
+          "ref": "C3",
+          "pad": "1",
+          "overlap_mm2": 0.41537580170012767
+        },
+        {
+          "ref": "C5",
+          "pad": "2",
+          "overlap_mm2": 0.07390406065200648
+        },
+        {
+          "ref": "C5",
+          "pad": "1",
+          "overlap_mm2": 0.37754695247138476
+        },
+        {
+          "ref": "C7",
+          "pad": "2",
+          "overlap_mm2": 0.19919604077353614
+        },
+        {
+          "ref": "C7",
+          "pad": "1",
+          "overlap_mm2": 0.3033291400694838
+        },
+        {
+          "ref": "C9",
+          "pad": "2",
+          "overlap_mm2": 0.30488586475449264
+        },
+        {
+          "ref": "C9",
+          "pad": "1",
+          "overlap_mm2": 0.014305742676682632
+        },
+        {
+          "ref": "C18",
+          "pad": "2",
+          "overlap_mm2": 0.22906496743845117
+        },
+        {
+          "ref": "C18",
+          "pad": "1",
+          "overlap_mm2": 0.4519548361578615
+        },
+        {
+          "ref": "C19",
+          "pad": "2",
+          "overlap_mm2": 0.06624467342329445
+        },
+        {
+          "ref": "C19",
+          "pad": "1",
+          "overlap_mm2": 0.07666640860180923
+        },
+        {
+          "ref": "Y1",
+          "pad": "2",
+          "overlap_mm2": 0.42031536554219273
+        },
+        {
+          "ref": "Y1",
+          "pad": "3",
+          "overlap_mm2": 0.25556136403712887
+        },
+        {
+          "ref": "Y1",
+          "pad": "4",
+          "overlap_mm2": 0.1267484190925061
+        },
+        {
+          "ref": "C10",
+          "pad": "1",
+          "overlap_mm2": 0.009965916188756993
+        },
+        {
+          "ref": "C11",
+          "pad": "1",
+          "overlap_mm2": 0.15212080343214196
+        },
+        {
+          "ref": "L2",
+          "pad": "1",
+          "overlap_mm2": 0.13321741027068618
+        },
+        {
+          "ref": "L2",
+          "pad": "2",
+          "overlap_mm2": 0.41414727212717756
+        },
+        {
+          "ref": "C12",
+          "pad": "2",
+          "overlap_mm2": 0.05267214253226965
+        },
+        {
+          "ref": "C12",
+          "pad": "1",
+          "overlap_mm2": 0.2274483847740706
+        },
+        {
+          "ref": "C13",
+          "pad": "2",
+          "overlap_mm2": 0.02526410365899675
+        },
+        {
+          "ref": "C13",
+          "pad": "1",
+          "overlap_mm2": 0.20783767300517647
+        },
+        {
+          "ref": "C14",
+          "pad": "2",
+          "overlap_mm2": 0.3153044268701468
+        },
+        {
+          "ref": "C14",
+          "pad": "1",
+          "overlap_mm2": 0.13274983039937452
+        },
+        {
+          "ref": "C15",
+          "pad": "2",
+          "overlap_mm2": 0.25396788414190635
+        },
+        {
+          "ref": "C15",
+          "pad": "1",
+          "overlap_mm2": 0.22464753635322043
+        },
+        {
+          "ref": "C16",
+          "pad": "1",
+          "overlap_mm2": 0.22915193787887755
+        },
+        {
+          "ref": "C17",
+          "pad": "1",
+          "overlap_mm2": 0.22915194073915468
+        },
+        {
+          "ref": "R6",
+          "pad": "2",
+          "overlap_mm2": 0.07491171651806817
+        },
+        {
+          "ref": "R6",
+          "pad": "1",
+          "overlap_mm2": 0.37268525813653175
+        },
+        {
+          "ref": "R7",
+          "pad": "2",
+          "overlap_mm2": 0.23202768142177296
+        },
+        {
+          "ref": "R7",
+          "pad": "1",
+          "overlap_mm2": 0.6371941636699854
+        },
+        {
+          "ref": "R8",
+          "pad": "2",
+          "overlap_mm2": 0.32354344914893407
+        },
+        {
+          "ref": "R8",
+          "pad": "1",
+          "overlap_mm2": 0.0665808674193625
+        },
+        {
+          "ref": "R9",
+          "pad": "2",
+          "overlap_mm2": 0.2129363446482469
+        },
+        {
+          "ref": "R9",
+          "pad": "1",
+          "overlap_mm2": 0.10556692977707285
+        }
+      ]
+    },
+    "bottomsilk": {
+      "to_edge_mm": null,
+      "outside_area_mm2": 0.0,
+      "mask_overlap_mm2": 0.0
+    }
+  },
+  "j1_through_holes": [
+    {
+      "pin": "1",
+      "net_from_native_readback": "+5V_READER",
+      "hole_xy_mm": [
+        4.109999,
+        4.0
+      ],
+      "actual_hole_mm": 0.799998,
+      "expected_hole_mm": 0.8,
+      "expected_centre_delta_mm": 0.0005725740126827948,
+      "top_pad_size_mm": [
+        1.4999970000000005,
+        1.6999969999999998
+      ],
+      "minimum_annular_ring_mm": 0.3498984999999993
+    },
+    {
+      "pin": "2",
+      "net_from_native_readback": "+3V3_IO",
+      "hole_xy_mm": [
+        6.649999,
+        4.0
+      ],
+      "actual_hole_mm": 0.799998,
+      "expected_hole_mm": 0.8,
+      "expected_centre_delta_mm": 0.0005725740126827948,
+      "top_pad_size_mm": [
+        1.4999970000000005,
+        1.4999970000000005
+      ],
+      "minimum_annular_ring_mm": 0.34986078457528846
+    },
+    {
+      "pin": "3",
+      "net_from_native_readback": "GND",
+      "hole_xy_mm": [
+        9.189999,
+        4.0
+      ],
+      "actual_hole_mm": 0.799998,
+      "expected_hole_mm": 0.8,
+      "expected_centre_delta_mm": 0.0005725740126832276,
+      "top_pad_size_mm": [
+        1.4999970000000005,
+        1.4999970000000005
+      ],
+      "minimum_annular_ring_mm": 0.34986078457528846
+    },
+    {
+      "pin": "4",
+      "net_from_native_readback": "SDA",
+      "hole_xy_mm": [
+        11.729999,
+        4.0
+      ],
+      "actual_hole_mm": 0.799998,
+      "expected_hole_mm": 0.8,
+      "expected_centre_delta_mm": 0.000572574012682362,
+      "top_pad_size_mm": [
+        1.4999970000000005,
+        1.4999970000000005
+      ],
+      "minimum_annular_ring_mm": 0.34986078457528846
+    },
+    {
+      "pin": "5",
+      "net_from_native_readback": "SCL",
+      "hole_xy_mm": [
+        14.269999,
+        4.0
+      ],
+      "actual_hole_mm": 0.799998,
+      "expected_hole_mm": 0.8,
+      "expected_centre_delta_mm": 0.0005725740126840931,
+      "top_pad_size_mm": [
+        1.4999970000000005,
+        1.4999970000000005
+      ],
+      "minimum_annular_ring_mm": 0.34986078457528846
+    },
+    {
+      "pin": "6",
+      "net_from_native_readback": "IRQ",
+      "hole_xy_mm": [
+        16.809999,
+        4.0
+      ],
+      "actual_hole_mm": 0.799998,
+      "expected_hole_mm": 0.8,
+      "expected_centre_delta_mm": 0.0005725740126840931,
+      "top_pad_size_mm": [
+        1.4999970000000005,
+        1.4999970000000005
+      ],
+      "minimum_annular_ring_mm": 0.3498607845752882
+    },
+    {
+      "pin": "7",
+      "net_from_native_readback": "VEN",
+      "hole_xy_mm": [
+        19.349999,
+        4.0
+      ],
+      "actual_hole_mm": 0.799998,
+      "expected_hole_mm": 0.8,
+      "expected_centre_delta_mm": 0.0005725740126840931,
+      "top_pad_size_mm": [
+        1.4999970000000005,
+        1.4999970000000005
+      ],
+      "minimum_annular_ring_mm": 0.3498607845752882
+    },
+    {
+      "pin": "8",
+      "net_from_native_readback": "DWL_REQ",
+      "hole_xy_mm": [
+        21.889999,
+        4.0
+      ],
+      "actual_hole_mm": 0.799998,
+      "expected_hole_mm": 0.8,
+      "expected_centre_delta_mm": 0.0005725740126840931,
+      "top_pad_size_mm": [
+        1.4999970000000005,
+        1.4999970000000005
+      ],
+      "minimum_annular_ring_mm": 0.3498607845752882
+    }
+  ]
+}

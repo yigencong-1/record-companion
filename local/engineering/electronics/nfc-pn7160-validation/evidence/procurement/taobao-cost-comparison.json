@@ -1,0 +1,71 @@
+{
+  "checkedDate": "2026-10-12",
+  "userRequest": "Compare lower-cost Taobao sourcing; no supplier change or Taobao purchase approved yet",
+  "currentLCSCOrder": {
+    "state": "UNPAID_PRICE_UNDER_REVIEW",
+    "payableRMB": "190.04",
+    "chipFivePieceLineRMB": "132.95",
+    "allOtherLineRMB": "57.09"
+  },
+  "taobaoCandidates": [
+    {
+      "productURL": "https://item.taobao.com/item.htm?id=1076898620075",
+      "sellerName": "嘉德沣电子主营集成电路 芯片IC",
+      "mpnShown": "PN7160A1HN/C100Y",
+      "brandShown": "NXP",
+      "unitListedRMB": "16.00",
+      "listingShowsShipping": "Free shipping",
+      "listingShowsSold": 0,
+      "provenanceVerified": false,
+      "quantityCheckoutVerified": false
+    },
+    {
+      "productURL": "https://item.taobao.com/item.htm?id=1088557226379",
+      "sellerName": "深圳立创商城",
+      "mpnShown": "PN7160A1HN/C100Y",
+      "unitListedRMB": "23.93",
+      "listingShowsSold": 0,
+      "officialStoreIdentityVerified": false,
+      "quantityCheckoutVerified": false,
+      "checkoutLimitation": "Selecting 3 units and buy-now led to Taobao login; no order submitted"
+    }
+  ],
+  "estimatedScenarios": [
+    {
+      "chipSource": "16.00 RMB candidate",
+      "chipQty": 3,
+      "chipCostRMB": "48.00",
+      "otherLCSCGoodsRMB": "57.09",
+      "estimatedGoodsRMB": "105.09"
+    },
+    {
+      "chipSource": "16.00 RMB candidate",
+      "chipQty": 4,
+      "chipCostRMB": "64.00",
+      "otherLCSCGoodsRMB": "57.09",
+      "estimatedGoodsRMB": "121.09"
+    },
+    {
+      "chipSource": "23.93 RMB candidate",
+      "chipQty": 3,
+      "chipCostRMB": "71.79",
+      "otherLCSCGoodsRMB": "57.09",
+      "estimatedGoodsRMB": "128.88"
+    }
+  ],
+  "commodityPartsSuitableForTaobaoWithSpecifications": [
+    "C19666",
+    "C23630",
+    "C23162",
+    "C17952",
+    "C4190"
+  ],
+  "commodityPartsCurrentLCSCTotalRMB": "14.15",
+  "recommendation": "Focus savings on purchasing 3 or 4 exact PN7160 chips, rather than buying 5 due LCSC MOQ. Keep exact crystal and RF items; general resistors and power capacitors may be bought elsewhere if specifications match, but entire current commodity group is only 14.15 RMB. Do not infer listing price, seller naming, or rating as proof of chip authenticity. Existing order remains unpaid, no cancellation or replacement order issued.",
+  "limitations": [
+    "Taobao candidate provenance unverified",
+    "No Taobao checkout total or split-order freight verified",
+    "Scenarios are goods estimates, not confirmed payable totals",
+    "Existing historical three-SKU reuse remains unchanged"
+  ]
+}

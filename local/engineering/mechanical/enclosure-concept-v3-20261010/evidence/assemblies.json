@@ -1,0 +1,266 @@
+{
+  "baseline_flat_complete": {
+    "assembly": "record-companion_v3_baseline_flat_complete.SLDASM",
+    "component_count": 105,
+    "checks": {
+      "rebuild_succeeded": true,
+      "model_available": true,
+      "previews_created": true,
+      "previews_not_blank": true,
+      "expected_outputs_exist": true,
+      "feature_summary_available": true,
+      "geometry_measurements_available": false,
+      "geometry_measurements_error_free": true,
+      "feature_errors_absent": true
+    },
+    "interference": {
+      "status": "pass",
+      "interference_count": 0,
+      "items": [],
+      "severity": "none",
+      "manual_review_required": true,
+      "options": {
+        "treat_subassemblies_as_components": false,
+        "treat_coincidence_as_interference": false,
+        "ignore_hidden_bodies": false,
+        "show_ignored_interferences": true,
+        "include_multibody_part_interferences": false
+      },
+      "errors": [],
+      "max_volume_mm3": null
+    },
+    "review_status": "pass",
+    "report": "evidence\\baseline_flat_complete_review_report.json"
+  },
+  "compact_flat_complete": {
+    "assembly": "record-companion_v3_compact_flat_complete.SLDASM",
+    "component_count": 105,
+    "checks": {
+      "rebuild_succeeded": true,
+      "model_available": true,
+      "previews_created": true,
+      "previews_not_blank": true,
+      "expected_outputs_exist": true,
+      "feature_summary_available": true,
+      "geometry_measurements_available": false,
+      "geometry_measurements_error_free": true,
+      "feature_errors_absent": true
+    },
+    "interference": {
+      "status": "pass",
+      "interference_count": 0,
+      "items": [],
+      "severity": "none",
+      "manual_review_required": true,
+      "options": {
+        "treat_subassemblies_as_components": false,
+        "treat_coincidence_as_interference": false,
+        "ignore_hidden_bodies": false,
+        "show_ignored_interferences": true,
+        "include_multibody_part_interferences": false
+      },
+      "errors": [],
+      "max_volume_mm3": null
+    },
+    "review_status": "pass",
+    "report": "evidence\\compact_flat_complete_review_report.json"
+  },
+  "compact_slot_complete": {
+    "assembly": "record-companion_v3_compact_slot_complete.SLDASM",
+    "component_count": 107,
+    "checks": {
+      "rebuild_succeeded": true,
+      "model_available": true,
+      "previews_created": true,
+      "previews_not_blank": true,
+      "expected_outputs_exist": true,
+      "feature_summary_available": true,
+      "geometry_measurements_available": false,
+      "geometry_measurements_error_free": true,
+      "feature_errors_absent": true
+    },
+    "interference": {
+      "status": "pass",
+      "interference_count": 0,
+      "items": [],
+      "severity": "none",
+      "manual_review_required": true,
+      "options": {
+        "treat_subassemblies_as_components": false,
+        "treat_coincidence_as_interference": false,
+        "ignore_hidden_bodies": false,
+        "show_ignored_interferences": true,
+        "include_multibody_part_interferences": false
+      },
+      "errors": [],
+      "max_volume_mm3": null
+    },
+    "review_status": "pass",
+    "report": "evidence\\compact_slot_complete_review_report.json"
+  },
+  "compact_flat_cutaway": {
+    "assembly": "record-companion_v3_compact_flat_cutaway.SLDASM",
+    "component_count": 97,
+    "checks": {
+      "rebuild_succeeded": true,
+      "model_available": true,
+      "previews_created": true,
+      "previews_not_blank": true,
+      "expected_outputs_exist": true,
+      "feature_summary_available": true,
+      "geometry_measurements_available": false,
+      "geometry_measurements_error_free": true,
+      "feature_errors_absent": true
+    },
+    "interference": {
+      "status": "pass",
+      "interference_count": 0,
+      "items": [],
+      "severity": "none",
+      "manual_review_required": true,
+      "options": {
+        "treat_subassemblies_as_components": false,
+        "treat_coincidence_as_interference": false,
+        "ignore_hidden_bodies": false,
+        "show_ignored_interferences": true,
+        "include_multibody_part_interferences": false
+      },
+      "errors": [],
+      "max_volume_mm3": null
+    },
+    "review_status": "pass",
+    "report": "evidence\\compact_flat_cutaway_review_report.json"
+  },
+  "compact_slot_cutaway": {
+    "assembly": "record-companion_v3_compact_slot_cutaway.SLDASM",
+    "component_count": 99,
+    "checks": {
+      "rebuild_succeeded": true,
+      "model_available": true,
+      "previews_created": true,
+      "previews_not_blank": true,
+      "expected_outputs_exist": true,
+      "feature_summary_available": true,
+      "geometry_measurements_available": false,
+      "geometry_measurements_error_free": true,
+      "feature_errors_absent": true
+    },
+    "interference": {
+      "status": "pass",
+      "interference_count": 0,
+      "items": [],
+      "severity": "none",
+      "manual_review_required": true,
+      "options": {
+        "treat_subassemblies_as_components": false,
+        "treat_coincidence_as_interference": false,
+        "ignore_hidden_bodies": false,
+        "show_ignored_interferences": true,
+        "include_multibody_part_interferences": false
+      },
+      "errors": [],
+      "max_volume_mm3": null
+    },
+    "review_status": "pass",
+    "report": "evidence\\compact_slot_cutaway_review_report.json"
+  },
+  "shaft_section": {
+    "assembly": "record-companion_v3_shaft_section.SLDASM",
+    "component_count": 19,
+    "checks": {
+      "rebuild_succeeded": true,
+      "model_available": true,
+      "previews_created": true,
+      "previews_not_blank": true,
+      "expected_outputs_exist": true,
+      "feature_summary_available": true,
+      "geometry_measurements_available": false,
+      "geometry_measurements_error_free": true,
+      "feature_errors_absent": true
+    },
+    "interference": {
+      "status": "pass",
+      "interference_count": 0,
+      "items": [],
+      "severity": "none",
+      "manual_review_required": true,
+      "options": {
+        "treat_subassemblies_as_components": false,
+        "treat_coincidence_as_interference": false,
+        "ignore_hidden_bodies": false,
+        "show_ignored_interferences": true,
+        "include_multibody_part_interferences": false
+      },
+      "errors": [],
+      "max_volume_mm3": null
+    },
+    "review_status": "pass",
+    "report": "evidence\\shaft_section_review_report.json"
+  },
+  "flat_dock_section": {
+    "assembly": "record-companion_v3_flat_dock_section.SLDASM",
+    "component_count": 5,
+    "checks": {
+      "rebuild_succeeded": true,
+      "model_available": true,
+      "previews_created": true,
+      "previews_not_blank": true,
+      "expected_outputs_exist": true,
+      "feature_summary_available": true,
+      "geometry_measurements_available": false,
+      "geometry_measurements_error_free": true,
+      "feature_errors_absent": true
+    },
+    "interference": {
+      "status": "pass",
+      "interference_count": 0,
+      "items": [],
+      "severity": "none",
+      "manual_review_required": true,
+      "options": {
+        "treat_subassemblies_as_components": false,
+        "treat_coincidence_as_interference": false,
+        "ignore_hidden_bodies": false,
+        "show_ignored_interferences": true,
+        "include_multibody_part_interferences": false
+      },
+      "errors": [],
+      "max_volume_mm3": null
+    },
+    "review_status": "pass",
+    "report": "evidence\\flat_dock_section_review_report.json"
+  },
+  "slot_dock_section": {
+    "assembly": "record-companion_v3_slot_dock_section.SLDASM",
+    "component_count": 7,
+    "checks": {
+      "rebuild_succeeded": true,
+      "model_available": true,
+      "previews_created": true,
+      "previews_not_blank": true,
+      "expected_outputs_exist": true,
+      "feature_summary_available": true,
+      "geometry_measurements_available": false,
+      "geometry_measurements_error_free": true,
+      "feature_errors_absent": true
+    },
+    "interference": {
+      "status": "pass",
+      "interference_count": 0,
+      "items": [],
+      "severity": "none",
+      "manual_review_required": true,
+      "options": {
+        "treat_subassemblies_as_components": false,
+        "treat_coincidence_as_interference": false,
+        "ignore_hidden_bodies": false,
+        "show_ignored_interferences": true,
+        "include_multibody_part_interferences": false
+      },
+      "errors": [],
+      "max_volume_mm3": null
+    },
+    "review_status": "pass",
+    "report": "evidence\\slot_dock_section_review_report.json"
+  }
+}

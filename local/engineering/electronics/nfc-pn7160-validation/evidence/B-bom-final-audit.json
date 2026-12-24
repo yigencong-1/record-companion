@@ -1,0 +1,6124 @@
+{
+  "schema_version": "1.0",
+  "status": "PASS",
+  "not_for_order": true,
+  "sources": {
+    "final_readback": "B-eda-readback.json",
+    "bom": "../eda/B-bom-initial.csv",
+    "pcb_bom_getters": "B-bom-getter-readback.json"
+  },
+  "readback_context": "Final B engineering saved, closed and reopened by main agent; this audit independently reads saved artifact only.",
+  "counts": {
+    "schematic_components": 36,
+    "pcb_components": 36,
+    "bom_positions": 36,
+    "fit_initial_positions": 34,
+    "field_checks": 612,
+    "mismatches": 0,
+    "direct_getter_field_checks": 108,
+    "total_checks": 720
+  },
+  "dnp_refs": [
+    "R10",
+    "R11"
+  ],
+  "mismatches": [],
+  "components": [
+    {
+      "ref": "C1",
+      "schematic": {
+        "Value": "4.7uF",
+        "ValueForBOM": "4.7uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A475KO8NNNC",
+        "SupplierPart": "C19666",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "4.7uF",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "4.7uF",
+        "ValueForBOM": "4.7uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A475KO8NNNC",
+        "SupplierPart": "C19666",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "={Value}",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "4.7uF",
+          "schematic": "4.7uF",
+          "pcb": "4.7uF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CL10A475KO8NNNC",
+          "schematic": "CL10A475KO8NNNC",
+          "pcb": "CL10A475KO8NNNC",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C19666",
+          "schematic": "C19666",
+          "pcb": "C19666",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±10%",
+          "schematic": "±10%",
+          "pcb": "±10%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "16V",
+          "schematic": "16V",
+          "pcb": "16V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "X5R",
+          "schematic": "X5R",
+          "pcb": "X5R",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C2",
+      "schematic": {
+        "Value": "100nF",
+        "ValueForBOM": "100nF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603KRX7R9BB104",
+        "SupplierPart": "C14663",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "100nF",
+        "Tolerance": "±10%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X7R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "100nF",
+        "ValueForBOM": "100nF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603KRX7R9BB104",
+        "SupplierPart": "C14663",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "={Value}",
+        "Tolerance": "±10%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X7R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "100nF",
+          "schematic": "100nF",
+          "pcb": "100nF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CC0603KRX7R9BB104",
+          "schematic": "CC0603KRX7R9BB104",
+          "pcb": "CC0603KRX7R9BB104",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C14663",
+          "schematic": "C14663",
+          "pcb": "C14663",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±10%",
+          "schematic": "±10%",
+          "pcb": "±10%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "X7R",
+          "schematic": "X7R",
+          "pcb": "X7R",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C3",
+      "schematic": {
+        "Value": "4.7uF",
+        "ValueForBOM": "4.7uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A475KO8NNNC",
+        "SupplierPart": "C19666",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "4.7uF",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "4.7uF",
+        "ValueForBOM": "4.7uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A475KO8NNNC",
+        "SupplierPart": "C19666",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "={Value}",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "4.7uF",
+          "schematic": "4.7uF",
+          "pcb": "4.7uF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CL10A475KO8NNNC",
+          "schematic": "CL10A475KO8NNNC",
+          "pcb": "CL10A475KO8NNNC",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C19666",
+          "schematic": "C19666",
+          "pcb": "C19666",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±10%",
+          "schematic": "±10%",
+          "pcb": "±10%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "16V",
+          "schematic": "16V",
+          "pcb": "16V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "X5R",
+          "schematic": "X5R",
+          "pcb": "X5R",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C4",
+      "schematic": {
+        "Value": "1uF",
+        "ValueForBOM": "1uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A105KB8NNNC",
+        "SupplierPart": "C15849",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "1uF",
+        "Tolerance": "±10%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "1uF",
+        "ValueForBOM": "1uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A105KB8NNNC",
+        "SupplierPart": "C15849",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "={Value}",
+        "Tolerance": "±10%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "1uF",
+          "schematic": "1uF",
+          "pcb": "1uF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CL10A105KB8NNNC",
+          "schematic": "CL10A105KB8NNNC",
+          "pcb": "CL10A105KB8NNNC",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C15849",
+          "schematic": "C15849",
+          "pcb": "C15849",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±10%",
+          "schematic": "±10%",
+          "pcb": "±10%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "X5R",
+          "schematic": "X5R",
+          "pcb": "X5R",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C5",
+      "schematic": {
+        "Value": "2.2uF",
+        "ValueForBOM": "2.2uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A225KO8NNNC",
+        "SupplierPart": "C23630",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.2uF",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "2.2uF",
+        "ValueForBOM": "2.2uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A225KO8NNNC",
+        "SupplierPart": "C23630",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "={Value}",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "2.2uF",
+          "schematic": "2.2uF",
+          "pcb": "2.2uF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CL10A225KO8NNNC",
+          "schematic": "CL10A225KO8NNNC",
+          "pcb": "CL10A225KO8NNNC",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C23630",
+          "schematic": "C23630",
+          "pcb": "C23630",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±10%",
+          "schematic": "±10%",
+          "pcb": "±10%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "16V",
+          "schematic": "16V",
+          "pcb": "16V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "X5R",
+          "schematic": "X5R",
+          "pcb": "X5R",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C6",
+      "schematic": {
+        "Value": "2.2uF",
+        "ValueForBOM": "2.2uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A225KO8NNNC",
+        "SupplierPart": "C23630",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.2uF",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "2.2uF",
+        "ValueForBOM": "2.2uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A225KO8NNNC",
+        "SupplierPart": "C23630",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "={Value}",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "2.2uF",
+          "schematic": "2.2uF",
+          "pcb": "2.2uF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CL10A225KO8NNNC",
+          "schematic": "CL10A225KO8NNNC",
+          "pcb": "CL10A225KO8NNNC",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C23630",
+          "schematic": "C23630",
+          "pcb": "C23630",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±10%",
+          "schematic": "±10%",
+          "pcb": "±10%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "16V",
+          "schematic": "16V",
+          "pcb": "16V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "X5R",
+          "schematic": "X5R",
+          "pcb": "X5R",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C7",
+      "schematic": {
+        "Value": "2.2uF",
+        "ValueForBOM": "2.2uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A225KO8NNNC",
+        "SupplierPart": "C23630",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.2uF",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "2.2uF",
+        "ValueForBOM": "2.2uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A225KO8NNNC",
+        "SupplierPart": "C23630",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "={Value}",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "2.2uF",
+          "schematic": "2.2uF",
+          "pcb": "2.2uF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CL10A225KO8NNNC",
+          "schematic": "CL10A225KO8NNNC",
+          "pcb": "CL10A225KO8NNNC",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C23630",
+          "schematic": "C23630",
+          "pcb": "C23630",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±10%",
+          "schematic": "±10%",
+          "pcb": "±10%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "16V",
+          "schematic": "16V",
+          "pcb": "16V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "X5R",
+          "schematic": "X5R",
+          "pcb": "X5R",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C8",
+      "schematic": {
+        "Value": "2.2uF",
+        "ValueForBOM": "2.2uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A225KO8NNNC",
+        "SupplierPart": "C23630",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.2uF",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "2.2uF",
+        "ValueForBOM": "2.2uF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CL10A225KO8NNNC",
+        "SupplierPart": "C23630",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "={Value}",
+        "Tolerance": "±10%",
+        "VoltageRating": "16V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X5R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "2.2uF",
+          "schematic": "2.2uF",
+          "pcb": "2.2uF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CL10A225KO8NNNC",
+          "schematic": "CL10A225KO8NNNC",
+          "pcb": "CL10A225KO8NNNC",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C23630",
+          "schematic": "C23630",
+          "pcb": "C23630",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±10%",
+          "schematic": "±10%",
+          "pcb": "±10%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "16V",
+          "schematic": "16V",
+          "pcb": "16V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "X5R",
+          "schematic": "X5R",
+          "pcb": "X5R",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C9",
+      "schematic": {
+        "Value": "100nF",
+        "ValueForBOM": "100nF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603KRX7R9BB104",
+        "SupplierPart": "C14663",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "100nF",
+        "Tolerance": "±10%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X7R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "100nF",
+        "ValueForBOM": "100nF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603KRX7R9BB104",
+        "SupplierPart": "C14663",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "={Value}",
+        "Tolerance": "±10%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "X7R",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "100nF",
+          "schematic": "100nF",
+          "pcb": "100nF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CC0603KRX7R9BB104",
+          "schematic": "CC0603KRX7R9BB104",
+          "pcb": "CC0603KRX7R9BB104",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C14663",
+          "schematic": "C14663",
+          "pcb": "C14663",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±10%",
+          "schematic": "±10%",
+          "pcb": "±10%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "X7R",
+          "schematic": "X7R",
+          "pcb": "X7R",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C10",
+      "schematic": {
+        "Value": "13pF",
+        "ValueForBOM": "13pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN130",
+        "SupplierPart": "C519488",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "13pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "13pF",
+        "ValueForBOM": "13pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN130",
+        "SupplierPart": "C519488",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "13pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "13pF",
+          "schematic": "13pF",
+          "pcb": "13pF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CC0603FRNPO9BN130",
+          "schematic": "CC0603FRNPO9BN130",
+          "pcb": "CC0603FRNPO9BN130",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C519488",
+          "schematic": "C519488",
+          "pcb": "C519488",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "NP0",
+          "schematic": "NP0",
+          "pcb": "NP0",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C11",
+      "schematic": {
+        "Value": "13pF",
+        "ValueForBOM": "13pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN130",
+        "SupplierPart": "C519488",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "13pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "13pF",
+        "ValueForBOM": "13pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN130",
+        "SupplierPart": "C519488",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "13pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "13pF",
+          "schematic": "13pF",
+          "pcb": "13pF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CC0603FRNPO9BN130",
+          "schematic": "CC0603FRNPO9BN130",
+          "pcb": "CC0603FRNPO9BN130",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C519488",
+          "schematic": "C519488",
+          "pcb": "C519488",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "NP0",
+          "schematic": "NP0",
+          "pcb": "NP0",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C12",
+      "schematic": {
+        "Value": "330pF",
+        "ValueForBOM": "330pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN331",
+        "SupplierPart": "C519562",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "330pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "330pF",
+        "ValueForBOM": "330pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN331",
+        "SupplierPart": "C519562",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "330pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "330pF",
+          "schematic": "330pF",
+          "pcb": "330pF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CC0603FRNPO9BN331",
+          "schematic": "CC0603FRNPO9BN331",
+          "pcb": "CC0603FRNPO9BN331",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C519562",
+          "schematic": "C519562",
+          "pcb": "C519562",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "NP0",
+          "schematic": "NP0",
+          "pcb": "NP0",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C13",
+      "schematic": {
+        "Value": "330pF",
+        "ValueForBOM": "330pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN331",
+        "SupplierPart": "C519562",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "330pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "330pF",
+        "ValueForBOM": "330pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN331",
+        "SupplierPart": "C519562",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "330pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "330pF",
+          "schematic": "330pF",
+          "pcb": "330pF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CC0603FRNPO9BN331",
+          "schematic": "CC0603FRNPO9BN331",
+          "pcb": "CC0603FRNPO9BN331",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C519562",
+          "schematic": "C519562",
+          "pcb": "C519562",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "NP0",
+          "schematic": "NP0",
+          "pcb": "NP0",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C14",
+      "schematic": {
+        "Value": "68pF",
+        "ValueForBOM": "68pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN680",
+        "SupplierPart": "C513699",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "68pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "68pF",
+        "ValueForBOM": "68pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN680",
+        "SupplierPart": "C513699",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "68pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "68pF",
+          "schematic": "68pF",
+          "pcb": "68pF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CC0603FRNPO9BN680",
+          "schematic": "CC0603FRNPO9BN680",
+          "pcb": "CC0603FRNPO9BN680",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C513699",
+          "schematic": "C513699",
+          "pcb": "C513699",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "NP0",
+          "schematic": "NP0",
+          "pcb": "NP0",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C15",
+      "schematic": {
+        "Value": "68pF",
+        "ValueForBOM": "68pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN680",
+        "SupplierPart": "C513699",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "68pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "68pF",
+        "ValueForBOM": "68pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN680",
+        "SupplierPart": "C513699",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "68pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "68pF",
+          "schematic": "68pF",
+          "pcb": "68pF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CC0603FRNPO9BN680",
+          "schematic": "CC0603FRNPO9BN680",
+          "pcb": "CC0603FRNPO9BN680",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C513699",
+          "schematic": "C513699",
+          "pcb": "C513699",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "NP0",
+          "schematic": "NP0",
+          "pcb": "NP0",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C16",
+      "schematic": {
+        "Value": "100pF",
+        "ValueForBOM": "100pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN101",
+        "SupplierPart": "C513648",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "100pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "100pF",
+        "ValueForBOM": "100pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN101",
+        "SupplierPart": "C513648",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "100pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "100pF",
+          "schematic": "100pF",
+          "pcb": "100pF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CC0603FRNPO9BN101",
+          "schematic": "CC0603FRNPO9BN101",
+          "pcb": "CC0603FRNPO9BN101",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C513648",
+          "schematic": "C513648",
+          "pcb": "C513648",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "NP0",
+          "schematic": "NP0",
+          "pcb": "NP0",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C17",
+      "schematic": {
+        "Value": "100pF",
+        "ValueForBOM": "100pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN101",
+        "SupplierPart": "C513648",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "100pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "100pF",
+        "ValueForBOM": "100pF",
+        "ValueBasis": "electrical Value",
+        "MPN": "CC0603FRNPO9BN101",
+        "SupplierPart": "C513648",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "100pF C0G INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "NP0",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "100pF",
+          "schematic": "100pF",
+          "pcb": "100pF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "CC0603FRNPO9BN101",
+          "schematic": "CC0603FRNPO9BN101",
+          "pcb": "CC0603FRNPO9BN101",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C513648",
+          "schematic": "C513648",
+          "pcb": "C513648",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "NP0",
+          "schematic": "NP0",
+          "pcb": "NP0",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C18",
+      "schematic": {
+        "Value": "1nF",
+        "ValueForBOM": "1nF",
+        "ValueBasis": "electrical Value",
+        "MPN": "GRM1885C1H102JA01D",
+        "SupplierPart": "C77026",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "1nF C0G / RX AC coupling",
+        "Tolerance": "±5%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "C0G",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "1nF",
+        "ValueForBOM": "1nF",
+        "ValueBasis": "electrical Value",
+        "MPN": "GRM1885C1H102JA01D",
+        "SupplierPart": "C77026",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "1nF C0G / RX AC coupling",
+        "Tolerance": "±5%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "C0G",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "1nF",
+          "schematic": "1nF",
+          "pcb": "1nF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "GRM1885C1H102JA01D",
+          "schematic": "GRM1885C1H102JA01D",
+          "pcb": "GRM1885C1H102JA01D",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C77026",
+          "schematic": "C77026",
+          "pcb": "C77026",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±5%",
+          "schematic": "±5%",
+          "pcb": "±5%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "C0G",
+          "schematic": "C0G",
+          "pcb": "C0G",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "C19",
+      "schematic": {
+        "Value": "1nF",
+        "ValueForBOM": "1nF",
+        "ValueBasis": "electrical Value",
+        "MPN": "GRM1885C1H102JA01D",
+        "SupplierPart": "C77026",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "1nF C0G / RX AC coupling",
+        "Tolerance": "±5%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "C0G",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "1nF",
+        "ValueForBOM": "1nF",
+        "ValueBasis": "electrical Value",
+        "MPN": "GRM1885C1H102JA01D",
+        "SupplierPart": "C77026",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "1nF C0G / RX AC coupling",
+        "Tolerance": "±5%",
+        "VoltageRating": "50V",
+        "PowerRating": "",
+        "DielectricOrTempco": "C0G",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "1nF",
+          "schematic": "1nF",
+          "pcb": "1nF",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "GRM1885C1H102JA01D",
+          "schematic": "GRM1885C1H102JA01D",
+          "pcb": "GRM1885C1H102JA01D",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C77026",
+          "schematic": "C77026",
+          "pcb": "C77026",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±5%",
+          "schematic": "±5%",
+          "pcb": "±5%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "50V",
+          "schematic": "50V",
+          "pcb": "50V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "C0G",
+          "schematic": "C0G",
+          "pcb": "C0G",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "J1",
+      "schematic": {
+        "Value": null,
+        "ValueForBOM": "HOST 1x8 / 2.54mm",
+        "ValueBasis": "connector description from Name; no numeric electrical Value field",
+        "MPN": "TH2.54_8P_0.6",
+        "SupplierPart": "C9900018349",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "HOST 1x8 / 2.54mm",
+        "Tolerance": "",
+        "VoltageRating": "",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": null,
+        "ValueForBOM": "HOST 1x8 / 2.54mm",
+        "ValueBasis": "connector description from Name; no numeric electrical Value field",
+        "MPN": "TH2.54_8P_0.6",
+        "SupplierPart": "C9900018349",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "HOST 1x8 / 2.54mm",
+        "Tolerance": "",
+        "VoltageRating": "",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "HOST 1x8 / 2.54mm",
+          "schematic": "HOST 1x8 / 2.54mm",
+          "pcb": "HOST 1x8 / 2.54mm",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "TH2.54_8P_0.6",
+          "schematic": "TH2.54_8P_0.6",
+          "pcb": "TH2.54_8P_0.6",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C9900018349",
+          "schematic": "C9900018349",
+          "pcb": "C9900018349",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "J2",
+      "schematic": {
+        "Value": null,
+        "ValueForBOM": "SPLIT COIL / paired lead",
+        "ValueBasis": "connector description from Name; no numeric electrical Value field",
+        "MPN": "HEAD2",
+        "SupplierPart": "C9900010030",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "SPLIT COIL / paired lead",
+        "Tolerance": "",
+        "VoltageRating": "",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": null,
+        "ValueForBOM": "SPLIT COIL / paired lead",
+        "ValueBasis": "connector description from Name; no numeric electrical Value field",
+        "MPN": "HEAD2",
+        "SupplierPart": "C9900010030",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "SPLIT COIL / paired lead",
+        "Tolerance": "",
+        "VoltageRating": "",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "SPLIT COIL / paired lead",
+          "schematic": "SPLIT COIL / paired lead",
+          "pcb": "SPLIT COIL / paired lead",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "HEAD2",
+          "schematic": "HEAD2",
+          "pcb": "HEAD2",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C9900010030",
+          "schematic": "C9900010030",
+          "pcb": "C9900010030",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "L1",
+      "schematic": {
+        "Value": "160nH",
+        "ValueForBOM": "160nH",
+        "ValueBasis": "electrical Value",
+        "MPN": "LQW18CNR16J00D",
+        "SupplierPart": "C437367",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "160nH LQW18CNR16J00D INITIAL",
+        "Tolerance": "±5%",
+        "VoltageRating": "",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "1A",
+        "DCR": "100mΩ",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "160nH",
+        "ValueForBOM": "160nH",
+        "ValueBasis": "electrical Value",
+        "MPN": "LQW18CNR16J00D",
+        "SupplierPart": "C437367",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "160nH LQW18CNR16J00D INITIAL",
+        "Tolerance": "±5%",
+        "VoltageRating": "",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "1A",
+        "DCR": "100mΩ",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "160nH",
+          "schematic": "160nH",
+          "pcb": "160nH",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "LQW18CNR16J00D",
+          "schematic": "LQW18CNR16J00D",
+          "pcb": "LQW18CNR16J00D",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C437367",
+          "schematic": "C437367",
+          "pcb": "C437367",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±5%",
+          "schematic": "±5%",
+          "pcb": "±5%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "1A",
+          "schematic": "1A",
+          "pcb": "1A",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "100mΩ",
+          "schematic": "100mΩ",
+          "pcb": "100mΩ",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "L2",
+      "schematic": {
+        "Value": "160nH",
+        "ValueForBOM": "160nH",
+        "ValueBasis": "electrical Value",
+        "MPN": "LQW18CNR16J00D",
+        "SupplierPart": "C437367",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "160nH LQW18CNR16J00D INITIAL",
+        "Tolerance": "±5%",
+        "VoltageRating": "",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "1A",
+        "DCR": "100mΩ",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "160nH",
+        "ValueForBOM": "160nH",
+        "ValueBasis": "electrical Value",
+        "MPN": "LQW18CNR16J00D",
+        "SupplierPart": "C437367",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "160nH LQW18CNR16J00D INITIAL",
+        "Tolerance": "±5%",
+        "VoltageRating": "",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "1A",
+        "DCR": "100mΩ",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "160nH",
+          "schematic": "160nH",
+          "pcb": "160nH",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "LQW18CNR16J00D",
+          "schematic": "LQW18CNR16J00D",
+          "pcb": "LQW18CNR16J00D",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C437367",
+          "schematic": "C437367",
+          "pcb": "C437367",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±5%",
+          "schematic": "±5%",
+          "pcb": "±5%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "1A",
+          "schematic": "1A",
+          "pcb": "1A",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "100mΩ",
+          "schematic": "100mΩ",
+          "pcb": "100mΩ",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "R1",
+      "schematic": {
+        "Value": "4.7kΩ",
+        "ValueForBOM": "4.7kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF4701T5E",
+        "SupplierPart": "C23162",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "4.7k pullup - removable",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "4.7kΩ",
+        "ValueForBOM": "4.7kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF4701T5E",
+        "SupplierPart": "C23162",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "4.7k pullup - removable",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "4.7kΩ",
+          "schematic": "4.7kΩ",
+          "pcb": "4.7kΩ",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "0603WAF4701T5E",
+          "schematic": "0603WAF4701T5E",
+          "pcb": "0603WAF4701T5E",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C23162",
+          "schematic": "C23162",
+          "pcb": "C23162",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "75V",
+          "schematic": "75V",
+          "pcb": "75V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "100mW",
+          "schematic": "100mW",
+          "pcb": "100mW",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "±100ppm/℃",
+          "schematic": "±100ppm/℃",
+          "pcb": "±100ppm/℃",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "R2",
+      "schematic": {
+        "Value": "4.7kΩ",
+        "ValueForBOM": "4.7kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF4701T5E",
+        "SupplierPart": "C23162",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "4.7k pullup - removable",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "4.7kΩ",
+        "ValueForBOM": "4.7kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF4701T5E",
+        "SupplierPart": "C23162",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "4.7k pullup - removable",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "4.7kΩ",
+          "schematic": "4.7kΩ",
+          "pcb": "4.7kΩ",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "0603WAF4701T5E",
+          "schematic": "0603WAF4701T5E",
+          "pcb": "0603WAF4701T5E",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C23162",
+          "schematic": "C23162",
+          "pcb": "C23162",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "75V",
+          "schematic": "75V",
+          "pcb": "75V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "100mW",
+          "schematic": "100mW",
+          "pcb": "100mW",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "±100ppm/℃",
+          "schematic": "±100ppm/℃",
+          "pcb": "±100ppm/℃",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "R3",
+      "schematic": {
+        "Value": "10kΩ",
+        "ValueForBOM": "10kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF1002T5E",
+        "SupplierPart": "C25804",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "10k VEN default LOW",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "10kΩ",
+        "ValueForBOM": "10kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF1002T5E",
+        "SupplierPart": "C25804",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "10k VEN default LOW",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "10kΩ",
+          "schematic": "10kΩ",
+          "pcb": "10kΩ",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "0603WAF1002T5E",
+          "schematic": "0603WAF1002T5E",
+          "pcb": "0603WAF1002T5E",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C25804",
+          "schematic": "C25804",
+          "pcb": "C25804",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "75V",
+          "schematic": "75V",
+          "pcb": "75V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "100mW",
+          "schematic": "100mW",
+          "pcb": "100mW",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "±100ppm/℃",
+          "schematic": "±100ppm/℃",
+          "pcb": "±100ppm/℃",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "R4",
+      "schematic": {
+        "Value": "10kΩ",
+        "ValueForBOM": "10kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF1002T5E",
+        "SupplierPart": "C25804",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "10k DWL default LOW",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "10kΩ",
+        "ValueForBOM": "10kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF1002T5E",
+        "SupplierPart": "C25804",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "10k DWL default LOW",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "10kΩ",
+          "schematic": "10kΩ",
+          "pcb": "10kΩ",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "0603WAF1002T5E",
+          "schematic": "0603WAF1002T5E",
+          "pcb": "0603WAF1002T5E",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C25804",
+          "schematic": "C25804",
+          "pcb": "C25804",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "75V",
+          "schematic": "75V",
+          "pcb": "75V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "100mW",
+          "schematic": "100mW",
+          "pcb": "100mW",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "±100ppm/℃",
+          "schematic": "±100ppm/℃",
+          "pcb": "±100ppm/℃",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "R5",
+      "schematic": {
+        "Value": "10kΩ",
+        "ValueForBOM": "10kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF1002T5E",
+        "SupplierPart": "C25804",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "10k wake default LOW",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "10kΩ",
+        "ValueForBOM": "10kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF1002T5E",
+        "SupplierPart": "C25804",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "10k wake default LOW",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "10kΩ",
+          "schematic": "10kΩ",
+          "pcb": "10kΩ",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "0603WAF1002T5E",
+          "schematic": "0603WAF1002T5E",
+          "pcb": "0603WAF1002T5E",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C25804",
+          "schematic": "C25804",
+          "pcb": "C25804",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "75V",
+          "schematic": "75V",
+          "pcb": "75V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "100mW",
+          "schematic": "100mW",
+          "pcb": "100mW",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "±100ppm/℃",
+          "schematic": "±100ppm/℃",
+          "pcb": "±100ppm/℃",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "R6",
+      "schematic": {
+        "Value": "2.7Ω",
+        "ValueForBOM": "2.7Ω",
+        "ValueBasis": "electrical Value",
+        "MPN": "1206W4F270KT5E",
+        "SupplierPart": "C17952",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.7ohm 250mW RF damping INITIAL",
+        "Tolerance": "±1%",
+        "VoltageRating": "200V",
+        "PowerRating": "250mW",
+        "DielectricOrTempco": "±200ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "2.7Ω",
+        "ValueForBOM": "2.7Ω",
+        "ValueBasis": "electrical Value",
+        "MPN": "1206W4F270KT5E",
+        "SupplierPart": "C17952",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.7ohm 250mW RF damping INITIAL",
+        "Tolerance": "±1%",
+        "VoltageRating": "200V",
+        "PowerRating": "250mW",
+        "DielectricOrTempco": "±200ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "2.7Ω",
+          "schematic": "2.7Ω",
+          "pcb": "2.7Ω",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "1206W4F270KT5E",
+          "schematic": "1206W4F270KT5E",
+          "pcb": "1206W4F270KT5E",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C17952",
+          "schematic": "C17952",
+          "pcb": "C17952",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "200V",
+          "schematic": "200V",
+          "pcb": "200V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "250mW",
+          "schematic": "250mW",
+          "pcb": "250mW",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "±200ppm/℃",
+          "schematic": "±200ppm/℃",
+          "pcb": "±200ppm/℃",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "R7",
+      "schematic": {
+        "Value": "2.7Ω",
+        "ValueForBOM": "2.7Ω",
+        "ValueBasis": "electrical Value",
+        "MPN": "1206W4F270KT5E",
+        "SupplierPart": "C17952",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.7ohm 250mW RF damping INITIAL",
+        "Tolerance": "±1%",
+        "VoltageRating": "200V",
+        "PowerRating": "250mW",
+        "DielectricOrTempco": "±200ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "2.7Ω",
+        "ValueForBOM": "2.7Ω",
+        "ValueBasis": "electrical Value",
+        "MPN": "1206W4F270KT5E",
+        "SupplierPart": "C17952",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.7ohm 250mW RF damping INITIAL",
+        "Tolerance": "±1%",
+        "VoltageRating": "200V",
+        "PowerRating": "250mW",
+        "DielectricOrTempco": "±200ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "2.7Ω",
+          "schematic": "2.7Ω",
+          "pcb": "2.7Ω",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "1206W4F270KT5E",
+          "schematic": "1206W4F270KT5E",
+          "pcb": "1206W4F270KT5E",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C17952",
+          "schematic": "C17952",
+          "pcb": "C17952",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "200V",
+          "schematic": "200V",
+          "pcb": "200V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "250mW",
+          "schematic": "250mW",
+          "pcb": "250mW",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "±200ppm/℃",
+          "schematic": "±200ppm/℃",
+          "pcb": "±200ppm/℃",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "R8",
+      "schematic": {
+        "Value": "2.2kΩ",
+        "ValueForBOM": "2.2kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF2201T5E",
+        "SupplierPart": "C4190",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.2k RX EMC INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "2.2kΩ",
+        "ValueForBOM": "2.2kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF2201T5E",
+        "SupplierPart": "C4190",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.2k RX EMC INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "2.2kΩ",
+          "schematic": "2.2kΩ",
+          "pcb": "2.2kΩ",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "0603WAF2201T5E",
+          "schematic": "0603WAF2201T5E",
+          "pcb": "0603WAF2201T5E",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C4190",
+          "schematic": "C4190",
+          "pcb": "C4190",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "75V",
+          "schematic": "75V",
+          "pcb": "75V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "100mW",
+          "schematic": "100mW",
+          "pcb": "100mW",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "±100ppm/℃",
+          "schematic": "±100ppm/℃",
+          "pcb": "±100ppm/℃",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "R9",
+      "schematic": {
+        "Value": "2.2kΩ",
+        "ValueForBOM": "2.2kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF2201T5E",
+        "SupplierPart": "C4190",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.2k RX EMC INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "2.2kΩ",
+        "ValueForBOM": "2.2kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF2201T5E",
+        "SupplierPart": "C4190",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "2.2k RX EMC INITIAL TUNE",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "2.2kΩ",
+          "schematic": "2.2kΩ",
+          "pcb": "2.2kΩ",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "0603WAF2201T5E",
+          "schematic": "0603WAF2201T5E",
+          "pcb": "0603WAF2201T5E",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C4190",
+          "schematic": "C4190",
+          "pcb": "C4190",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "75V",
+          "schematic": "75V",
+          "pcb": "75V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "100mW",
+          "schematic": "100mW",
+          "pcb": "100mW",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "±100ppm/℃",
+          "schematic": "±100ppm/℃",
+          "pcb": "±100ppm/℃",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "R10",
+      "schematic": {
+        "Value": "6.8kΩ",
+        "ValueForBOM": "6.8kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF6801T5E",
+        "SupplierPart": "C23212",
+        "DNP": true,
+        "DNP_raw": "true",
+        "AddIntoBOM": {
+          "raw": "no",
+          "normalized": "no",
+          "origin": "explicit"
+        },
+        "Assembly": "DNP",
+        "Name": "DNP 6.8k RX ANT alternate",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "6.8kΩ",
+        "ValueForBOM": "6.8kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF6801T5E",
+        "SupplierPart": "C23212",
+        "DNP": true,
+        "DNP_raw": "true",
+        "AddIntoBOM": {
+          "raw": "no",
+          "normalized": "no",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": false
+        },
+        "Assembly": "DNP",
+        "Name": "DNP 6.8k RX ANT alternate",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "6.8kΩ",
+          "schematic": "6.8kΩ",
+          "pcb": "6.8kΩ",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "0603WAF6801T5E",
+          "schematic": "0603WAF6801T5E",
+          "pcb": "0603WAF6801T5E",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C23212",
+          "schematic": "C23212",
+          "pcb": "C23212",
+          "pass": true
+        },
+        "DNP": {
+          "bom": true,
+          "schematic": true,
+          "pcb": true,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "no",
+          "schematic": "no",
+          "pcb": "no",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "DNP",
+          "schematic": "DNP",
+          "pcb": "DNP",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "75V",
+          "schematic": "75V",
+          "pcb": "75V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "100mW",
+          "schematic": "100mW",
+          "pcb": "100mW",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "±100ppm/℃",
+          "schematic": "±100ppm/℃",
+          "pcb": "±100ppm/℃",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "0",
+          "expected": "0",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "R11",
+      "schematic": {
+        "Value": "6.8kΩ",
+        "ValueForBOM": "6.8kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF6801T5E",
+        "SupplierPart": "C23212",
+        "DNP": true,
+        "DNP_raw": "true",
+        "AddIntoBOM": {
+          "raw": "no",
+          "normalized": "no",
+          "origin": "explicit"
+        },
+        "Assembly": "DNP",
+        "Name": "DNP 6.8k RX ANT alternate",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "6.8kΩ",
+        "ValueForBOM": "6.8kΩ",
+        "ValueBasis": "electrical Value",
+        "MPN": "0603WAF6801T5E",
+        "SupplierPart": "C23212",
+        "DNP": true,
+        "DNP_raw": "true",
+        "AddIntoBOM": {
+          "raw": "no",
+          "normalized": "no",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": false
+        },
+        "Assembly": "DNP",
+        "Name": "DNP 6.8k RX ANT alternate",
+        "Tolerance": "±1%",
+        "VoltageRating": "75V",
+        "PowerRating": "100mW",
+        "DielectricOrTempco": "±100ppm/℃",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "6.8kΩ",
+          "schematic": "6.8kΩ",
+          "pcb": "6.8kΩ",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "0603WAF6801T5E",
+          "schematic": "0603WAF6801T5E",
+          "pcb": "0603WAF6801T5E",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C23212",
+          "schematic": "C23212",
+          "pcb": "C23212",
+          "pass": true
+        },
+        "DNP": {
+          "bom": true,
+          "schematic": true,
+          "pcb": true,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "no",
+          "schematic": "no",
+          "pcb": "no",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "DNP",
+          "schematic": "DNP",
+          "pcb": "DNP",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "±1%",
+          "schematic": "±1%",
+          "pcb": "±1%",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "75V",
+          "schematic": "75V",
+          "pcb": "75V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "100mW",
+          "schematic": "100mW",
+          "pcb": "100mW",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "±100ppm/℃",
+          "schematic": "±100ppm/℃",
+          "pcb": "±100ppm/℃",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "0",
+          "expected": "0",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "U1",
+      "schematic": {
+        "Value": "PN7160A1HN/C100Y",
+        "ValueForBOM": "PN7160A1HN/C100Y",
+        "ValueBasis": "electrical Value",
+        "MPN": "PN7160A1HN/C100Y",
+        "SupplierPart": "C3303790",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "PN7160A1HN/C100Y",
+        "Tolerance": "",
+        "VoltageRating": "3V~3.6V；1.65V~1.95V",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "pcb": {
+        "Value": "PN7160A1HN/C100Y",
+        "ValueForBOM": "PN7160A1HN/C100Y",
+        "ValueBasis": "electrical Value",
+        "MPN": "PN7160A1HN/C100Y",
+        "SupplierPart": "C3303790",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "PN7160A1HN/C100Y",
+        "Tolerance": "",
+        "VoltageRating": "3V~3.6V；1.65V~1.95V",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "",
+        "ESR": ""
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "PN7160A1HN/C100Y",
+          "schematic": "PN7160A1HN/C100Y",
+          "pcb": "PN7160A1HN/C100Y",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "PN7160A1HN/C100Y",
+          "schematic": "PN7160A1HN/C100Y",
+          "pcb": "PN7160A1HN/C100Y",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C3303790",
+          "schematic": "C3303790",
+          "pcb": "C3303790",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "3V~3.6V；1.65V~1.95V",
+          "schematic": "3V~3.6V；1.65V~1.95V",
+          "pcb": "3V~3.6V；1.65V~1.95V",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    },
+    {
+      "ref": "Y1",
+      "schematic": {
+        "Value": "27.12MHz",
+        "ValueForBOM": "27.12MHz",
+        "ValueBasis": "electrical Value",
+        "MPN": "NX2016SA-27.12MHZ-EXS00A-CS06346",
+        "SupplierPart": "C3008209",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": "yes",
+          "normalized": "yes",
+          "origin": "explicit"
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "27.12MHz CL10pF NX2016SA",
+        "Tolerance": "",
+        "VoltageRating": "",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "10pF",
+        "ESR": "60Ω"
+      },
+      "pcb": {
+        "Value": "27.12MHz",
+        "ValueForBOM": "27.12MHz",
+        "ValueBasis": "electrical Value",
+        "MPN": "NX2016SA-27.12MHZ-EXS00A-CS06346",
+        "SupplierPart": "C3008209",
+        "DNP": false,
+        "DNP_raw": "",
+        "AddIntoBOM": {
+          "raw": null,
+          "normalized": "yes",
+          "origin": "Direct getState_AddIntoBom() readback confirms inclusion/exclusion; raw serialized state retained.",
+          "getter": true
+        },
+        "Assembly": "FIT_INITIAL",
+        "Name": "27.12MHz CL10pF NX2016SA",
+        "Tolerance": "",
+        "VoltageRating": "",
+        "PowerRating": "",
+        "DielectricOrTempco": "",
+        "RatedCurrent": "",
+        "DCR": "",
+        "LoadCapacitance": "10pF",
+        "ESR": "60Ω"
+      },
+      "bom_fields": {
+        "Value": {
+          "bom": "27.12MHz",
+          "schematic": "27.12MHz",
+          "pcb": "27.12MHz",
+          "pass": true
+        },
+        "MPN": {
+          "bom": "NX2016SA-27.12MHZ-EXS00A-CS06346",
+          "schematic": "NX2016SA-27.12MHZ-EXS00A-CS06346",
+          "pcb": "NX2016SA-27.12MHZ-EXS00A-CS06346",
+          "pass": true
+        },
+        "SupplierPart": {
+          "bom": "C3008209",
+          "schematic": "C3008209",
+          "pcb": "C3008209",
+          "pass": true
+        },
+        "DNP": {
+          "bom": false,
+          "schematic": false,
+          "pcb": false,
+          "pass": true
+        },
+        "AddIntoBOM": {
+          "bom": "yes",
+          "schematic": "yes",
+          "pcb": "yes",
+          "pass": true
+        },
+        "Assembly": {
+          "bom": "FIT_INITIAL",
+          "schematic": "FIT_INITIAL",
+          "pcb": "FIT_INITIAL",
+          "pass": true
+        },
+        "Tolerance": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "VoltageRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "PowerRating": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DielectricOrTempco": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "RatedCurrent": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "DCR": {
+          "bom": "",
+          "schematic": "",
+          "pcb": "",
+          "pass": true
+        },
+        "LoadCapacitance": {
+          "bom": "10pF",
+          "schematic": "10pF",
+          "pcb": "10pF",
+          "pass": true
+        },
+        "ESR": {
+          "bom": "60Ω",
+          "schematic": "60Ω",
+          "pcb": "60Ω",
+          "pass": true
+        },
+        "Quantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "AssemblyQuantity": {
+          "bom": "1",
+          "expected": "1",
+          "pass": true
+        },
+        "NotForOrder": {
+          "bom": "true",
+          "expected": "true",
+          "pass": true
+        }
+      },
+      "pass": true,
+      "direct_getter_checks": {
+        "AddIntoBOM": true,
+        "SupplierPart": true,
+        "Value": true
+      }
+    }
+  ],
+  "normalization": {
+    "DNP": "Empty/native false and CSV false normalize to false; R10/R11 must true.",
+    "PCB_AddIntoBOM": {
+      "implicit_default_include_count": 34,
+      "refs": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "J1",
+        "J2",
+        "L1",
+        "L2",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "U1",
+        "Y1"
+      ],
+      "meaning": "All36 inclusion states directly verified by getState_AddIntoBom(): 34 true, R10/R11 false. Raw native state remains omitted for34 default includes, explicit no for two DNPs."
+    },
+    "connector_Value": "J1/J2 electrical Value absent in schematic and PCB; BOM Value contains matching descriptive Name, not a validated numeric part value.",
+    "Name_expression": {
+      "refs": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9"
+      ],
+      "meaning": "PCB ={Value} displays same electrical Value as schematic; expression is not a part mismatch."
+    },
+    "VoltageRating": "Voltage Rating and Voltage Rated are equivalent library field names."
+  },
+  "excluded_scope_metadata": {
+    "different_property_counts": {
+      "PCB Layer": 36,
+      "3D Model Title": 36,
+      "Reuse Block": 36,
+      "3D Model": 36,
+      "Channel ID": 36,
+      "Footprint": 36,
+      "3D Model Transform": 36,
+      "Group ID": 36
+    },
+    "meaning": "PCB layer, 3D model, placement/group/channel and library footprint representation are document-scoped metadata, not procurement mismatch fields."
+  },
+  "software_snapshot": {
+    "pages": 3,
+    "schematic_wires": 107,
+    "core_lines": 221,
+    "core_vias": 41,
+    "core_GND_fills": 1,
+    "core_drc": [],
+    "antenna_drc": [],
+    "strict_erc": [
+      [
+        {
+          "type": "warn",
+          "count": 1
+        }
+      ],
+      [
+        {
+          "type": "warn",
+          "count": 1
+        }
+      ],
+      [
+        {
+          "type": "warn",
+          "count": 1
+        }
+      ]
+    ]
+  },
+  "unresolved": [
+    "J1/J2 procurement, mating and current specifications unverified.",
+    "RF values and 13pF crystal loads are initial values; no physical RF, power, oscillator or insert/remove validation.",
+    "Each schematic page still reports one unresolved ERC warning; software DRC empty does not resolve those warnings.",
+    "L2 GND includes static Fill; moving plated through holes or vias requires regenerating antipads/Fill and rerunning DRC."
+  ],
+  "hardware": "NOT_TESTED",
+  "direct_getter_verification": {
+    "component_count": 36,
+    "field_checks": 108,
+    "mismatches": 0,
+    "included": 34,
+    "excluded_refs": [
+      "R10",
+      "R11"
+    ],
+    "components": [
+      {
+        "ref": "C1",
+        "addIntoBom": true,
+        "supplier": "C19666",
+        "value": "4.7uF",
+        "pass": true
+      },
+      {
+        "ref": "C2",
+        "addIntoBom": true,
+        "supplier": "C14663",
+        "value": "100nF",
+        "pass": true
+      },
+      {
+        "ref": "C3",
+        "addIntoBom": true,
+        "supplier": "C19666",
+        "value": "4.7uF",
+        "pass": true
+      },
+      {
+        "ref": "C4",
+        "addIntoBom": true,
+        "supplier": "C15849",
+        "value": "1uF",
+        "pass": true
+      },
+      {
+        "ref": "C5",
+        "addIntoBom": true,
+        "supplier": "C23630",
+        "value": "2.2uF",
+        "pass": true
+      },
+      {
+        "ref": "C6",
+        "addIntoBom": true,
+        "supplier": "C23630",
+        "value": "2.2uF",
+        "pass": true
+      },
+      {
+        "ref": "C7",
+        "addIntoBom": true,
+        "supplier": "C23630",
+        "value": "2.2uF",
+        "pass": true
+      },
+      {
+        "ref": "C8",
+        "addIntoBom": true,
+        "supplier": "C23630",
+        "value": "2.2uF",
+        "pass": true
+      },
+      {
+        "ref": "C9",
+        "addIntoBom": true,
+        "supplier": "C14663",
+        "value": "100nF",
+        "pass": true
+      },
+      {
+        "ref": "C10",
+        "addIntoBom": true,
+        "supplier": "C519488",
+        "value": "13pF",
+        "pass": true
+      },
+      {
+        "ref": "C11",
+        "addIntoBom": true,
+        "supplier": "C519488",
+        "value": "13pF",
+        "pass": true
+      },
+      {
+        "ref": "C12",
+        "addIntoBom": true,
+        "supplier": "C519562",
+        "value": "330pF",
+        "pass": true
+      },
+      {
+        "ref": "C13",
+        "addIntoBom": true,
+        "supplier": "C519562",
+        "value": "330pF",
+        "pass": true
+      },
+      {
+        "ref": "C14",
+        "addIntoBom": true,
+        "supplier": "C513699",
+        "value": "68pF",
+        "pass": true
+      },
+      {
+        "ref": "C15",
+        "addIntoBom": true,
+        "supplier": "C513699",
+        "value": "68pF",
+        "pass": true
+      },
+      {
+        "ref": "C16",
+        "addIntoBom": true,
+        "supplier": "C513648",
+        "value": "100pF",
+        "pass": true
+      },
+      {
+        "ref": "C17",
+        "addIntoBom": true,
+        "supplier": "C513648",
+        "value": "100pF",
+        "pass": true
+      },
+      {
+        "ref": "C18",
+        "addIntoBom": true,
+        "supplier": "C77026",
+        "value": "1nF",
+        "pass": true
+      },
+      {
+        "ref": "C19",
+        "addIntoBom": true,
+        "supplier": "C77026",
+        "value": "1nF",
+        "pass": true
+      },
+      {
+        "ref": "J1",
+        "addIntoBom": true,
+        "supplier": "C9900018349",
+        "value": null,
+        "pass": true
+      },
+      {
+        "ref": "J2",
+        "addIntoBom": true,
+        "supplier": "C9900010030",
+        "value": null,
+        "pass": true
+      },
+      {
+        "ref": "L1",
+        "addIntoBom": true,
+        "supplier": "C437367",
+        "value": "160nH",
+        "pass": true
+      },
+      {
+        "ref": "L2",
+        "addIntoBom": true,
+        "supplier": "C437367",
+        "value": "160nH",
+        "pass": true
+      },
+      {
+        "ref": "R1",
+        "addIntoBom": true,
+        "supplier": "C23162",
+        "value": "4.7kΩ",
+        "pass": true
+      },
+      {
+        "ref": "R2",
+        "addIntoBom": true,
+        "supplier": "C23162",
+        "value": "4.7kΩ",
+        "pass": true
+      },
+      {
+        "ref": "R3",
+        "addIntoBom": true,
+        "supplier": "C25804",
+        "value": "10kΩ",
+        "pass": true
+      },
+      {
+        "ref": "R4",
+        "addIntoBom": true,
+        "supplier": "C25804",
+        "value": "10kΩ",
+        "pass": true
+      },
+      {
+        "ref": "R5",
+        "addIntoBom": true,
+        "supplier": "C25804",
+        "value": "10kΩ",
+        "pass": true
+      },
+      {
+        "ref": "R6",
+        "addIntoBom": true,
+        "supplier": "C17952",
+        "value": "2.7Ω",
+        "pass": true
+      },
+      {
+        "ref": "R7",
+        "addIntoBom": true,
+        "supplier": "C17952",
+        "value": "2.7Ω",
+        "pass": true
+      },
+      {
+        "ref": "R8",
+        "addIntoBom": true,
+        "supplier": "C4190",
+        "value": "2.2kΩ",
+        "pass": true
+      },
+      {
+        "ref": "R9",
+        "addIntoBom": true,
+        "supplier": "C4190",
+        "value": "2.2kΩ",
+        "pass": true
+      },
+      {
+        "ref": "R10",
+        "addIntoBom": false,
+        "supplier": "C23212",
+        "value": "6.8kΩ",
+        "pass": true
+      },
+      {
+        "ref": "R11",
+        "addIntoBom": false,
+        "supplier": "C23212",
+        "value": "6.8kΩ",
+        "pass": true
+      },
+      {
+        "ref": "U1",
+        "addIntoBom": true,
+        "supplier": "C3303790",
+        "value": "PN7160A1HN/C100Y",
+        "pass": true
+      },
+      {
+        "ref": "Y1",
+        "addIntoBom": true,
+        "supplier": "C3008209",
+        "value": "27.12MHz",
+        "pass": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "request_id": "new-media",
+  "command": "PUBLISH_MEDIA",
+  "payload": {
+    "track_id": "t1",
+    "upload_id": "b042d1b658c14cc3952502edc8d401e6"
+  },
+  "barrier": "media_file_ready"
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "part": "thick_round",
+    "capsule_mm": [
+      8,
+      3
+    ],
+    "center_mm": [
+      0,
+      18
+    ],
+    "thickness_from_native_bbox_mm": 3.5,
+    "note": "两个半圆BRep归为槽弧，非圆孔。部分圆柱area/整圆周长的轴向估计不用于判断槽深；槽深由已核拉伸方向及原生bbox交叉确认。"
+  },
+  {
+    "part": "thick_birthday",
+    "capsule_mm": [
+      8,
+      3
+    ],
+    "center_mm": [
+      0,
+      18
+    ],
+    "thickness_from_native_bbox_mm": 3.5,
+    "note": "两个半圆BRep归为槽弧，非圆孔。部分圆柱area/整圆周长的轴向估计不用于判断槽深；槽深由已核拉伸方向及原生bbox交叉确认。"
+  },
+  {
+    "part": "thin_window_round",
+    "capsule_mm": [
+      8,
+      3
+    ],
+    "center_mm": [
+      0,
+      18
+    ],
+    "thickness_from_native_bbox_mm": 2.3,
+    "note": "两个半圆BRep归为槽弧，非圆孔。部分圆柱area/整圆周长的轴向估计不用于判断槽深；槽深由已核拉伸方向及原生bbox交叉确认。"
+  }
+]

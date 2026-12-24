@@ -1,0 +1,20 @@
+{
+  "preserved_failed_documents": [
+    {
+      "title": "零件63",
+      "snapshot": "<TASK_TEMP_DIRECTORY>/sw-v3-20261010/failed-零件63.SLDPRT"
+    }
+  ],
+  "repairs": [
+    {
+      "part": "roof_spacer",
+      "cause": "unused 1mm contour failed fully-defined check",
+      "resolution": "remove unused part from corrected lid layout"
+    },
+    {
+      "part": "baffle",
+      "cause": "radius32 center opening overlapped radius2.1 mount holes at 47.64mm square spacing",
+      "resolution": "candidate opening radius31.5; backbody radius31 retained; hole drawing still awaits manufacturer verification"
+    }
+  ]
+}

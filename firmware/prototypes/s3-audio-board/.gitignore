@@ -1,0 +1,5 @@
+# Full-workspace handoff: original ignore rules are retained below as comments.
+# /build/
+# /managed_components/
+# /sdkconfig
+# /sdkconfig.old

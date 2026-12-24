@@ -1,0 +1,101 @@
+{
+  "record_date": "2026-10-10",
+  "scope": "HXB native USB ROM probe and display fixture preparation",
+  "overall": "ROM_PROBE_PASS_APPLICATION_NOT_TESTED",
+  "toolchain": {
+    "idf_version": "v5.5.2",
+    "source_verification": "version.txt and CMake check; source commit reused from audio baseline, not reverified"
+  },
+  "preparation": {
+    "schematic_review": {
+      "status": "COMPLETE",
+      "limit": "Existing HXB reference images only; physical module and PCB revision unverified",
+      "evidence": "../wiring.review.json"
+    },
+    "uart_build": {
+      "status": "PASS",
+      "console": "UART0, 115200",
+      "evidence": "build-uart.log"
+    },
+    "usb_build": {
+      "status": "PASS",
+      "console": "USB Serial/JTAG",
+      "evidence": "build-usb.log"
+    },
+    "profile_review": {
+      "status": "PASS",
+      "target": "esp32s3",
+      "flash_build_config": "4MiB, DIO, 40MHz",
+      "psram_enabled": false,
+      "limit": "Build settings do not establish physical Flash or PSRAM capacity"
+    },
+    "source_boundary_review": {
+      "status": "PASS",
+      "external_peripheral_initialization": false,
+      "evidence": "../main/board_probe.c",
+      "limit": "Static source review; no physical GPIO observation"
+    },
+    "display_fixtures": {
+      "status": "PASS",
+      "pixel_roundtrip": "PASS",
+      "png_visual_review": "PASS",
+      "width": 296,
+      "height": 128,
+      "bytes_per_frame": 4736,
+      "evidence": "../assets/manifest.json",
+      "limit": "Reference bitmap geometry; no physical screen result"
+    },
+    "usb_serial_observation": {
+      "status": "PASS",
+      "usb_serial_count": 1,
+      "port": "COM7",
+      "vid_pid": "VID_303A&PID_1001",
+      "device_status": "OK",
+      "interface": "USB Serial/JTAG",
+      "observed_on": "2026-10-10, after user connected the board",
+      "limit": "Native USB interface only; UART-labelled Type-C not yet tested"
+    }
+  },
+  "rom_readout": {
+    "status": "PASS",
+    "command": "esptool --chip esp32s3 --port COM7 --baud 115200 --before usb_reset --after hard_reset flash_id",
+    "exit_code": 0,
+    "chip": "ESP32-S3 (QFN56)",
+    "revision": "v0.2",
+    "crystal_mhz": 40,
+    "flash_bytes": 16777216,
+    "flash_manufacturer_id": "46",
+    "flash_device_id": "4018",
+    "flash_efuse_type": "quad, 3.3V",
+    "psram_chip_report_bytes": 8388608,
+    "psram_chip_report_type": "AP_3v3",
+    "psram_read_write_test": "NOT_RUN",
+    "flash_written": false,
+    "reset_performed": true,
+    "evidence": "h0-native-usb-rom.log",
+    "limit": "ROM communication and Flash ID only; does not establish application boot, manual recovery or PSRAM read/write stability"
+  },
+  "hardware": {
+    "physical_module_and_revision": "NOT_READY",
+    "rom_probe": "PASS",
+    "physical_flash_readback": "PASS",
+    "physical_psram_verification": "NOT_RUN",
+    "uart_flash_boot_heartbeat": "NOT_RUN",
+    "native_usb_flash_boot_heartbeat": "NOT_RUN",
+    "boot_reset_recovery": "NOT_RUN",
+    "display_driver_and_wiring": "NOT_READY",
+    "display_static_pattern": "NOT_RUN",
+    "display_chinese": "NOT_RUN",
+    "display_refresh_and_responsiveness": "NOT_RUN",
+    "rotary": "NOT_RUN",
+    "nfc": "NOT_RUN",
+    "single_controller_integration": "NOT_RUN"
+  },
+  "missing_inputs": [
+    "Physical HXB module marking and PCB revision; reference N8 marking differs from observed 16MiB Flash",
+    "Display panel and driver board model/revision, colors, power and logic levels, BUSY polarity"
+  ],
+  "next_step": "Native USB connection and ROM communication are verified. Application flashing/heartbeat and UART-labelled Type-C remain untested; keep display disconnected until its electrical inputs are verified",
+  "nfc_input": "Retain existing PN7160_MINI_I2C, matching 6P cable and NTAG213 planning; no new selection or procurement in this preparation",
+  "cross_bc_replacement": "UNRESOLVED"
+}

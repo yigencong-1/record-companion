@@ -1,0 +1,103 @@
+{
+  "revision": "B_BOTH_BARE_PCB_ZERO_PAYMENTS_COMPLETED_2026-10-11",
+  "observed_at": "2026-10-10T21:34:32.7870172Z",
+  "source": "JLC desktop assistant v5.1.20 visible UI; manually transcribed non-sensitive fields",
+  "user_authorization_zh": "用户已批准两款各5片零元裸板，自己焊接；没有授权收费付款或代买电子元件。",
+  "orders": [
+    {
+      "board": "Core",
+      "file": "RC07-B-Free-Core-4L-Gerber.zip",
+      "order_number": "Y12",
+      "submitted": true,
+      "submitted_at_local": "2026-10-11 04:17:16",
+      "timezone": "Asia/Shanghai",
+      "layers": 4,
+      "size_mm": [
+        45,
+        32
+      ],
+      "quantity": 5,
+      "order_list_status_zh": "下单完成",
+      "detail_review_zh": "【系统自动】审核通过",
+      "system_review_at_local": "2026-10-11 04:17:36",
+      "manual_order_confirmation_completed": true,
+      "payment_completed": true,
+      "payment_result_zh": "支付成功，支付金额0.00元",
+      "payment_cny": 0,
+      "payment_reference": "JPay20261011004988",
+      "observed_pcb_cny": 0,
+      "observed_shipping_cny": 0,
+      "observed_total_cny": 0,
+      "checkout_total_including_shipping_verified": true,
+      "factory_engineering_cam_review_completed": false,
+      "production_started_verified": false,
+      "evidence_text_zh": [
+        "订单明细：PCB费用总计0.00元，优惠金额30.00，运费0",
+        "层压顺序GTL/G1/G2/GBL，外铜1oz、内铜0.5oz",
+        "收银台：订单总额0.00，含运费0.00、税金0.00、手续费0.00",
+        "支付成功：Y12，0.00元",
+        "订单列表：下单完成，0.00元，包邮"
+      ]
+    },
+    {
+      "board": "Antenna",
+      "file": "RC07-B-Free-Antenna-2L-Gerber.zip",
+      "order_number": "Y13",
+      "submitted": true,
+      "submitted_at_local": "2026-10-11 04:31:06",
+      "timezone": "Asia/Shanghai",
+      "layers": 2,
+      "size_mm": [
+        44,
+        44
+      ],
+      "quantity": 5,
+      "order_list_status_zh": "下单完成",
+      "detail_review_zh": "审核通过",
+      "manual_order_confirmation_completed": true,
+      "payment_completed": true,
+      "payment_cny": 0,
+      "observed_pcb_cny": 0,
+      "observed_shipping_cny": 0,
+      "observed_total_cny": 0,
+      "checkout_total_including_shipping_verified": true,
+      "factory_engineering_cam_review_completed": false,
+      "production_started_verified": false,
+      "fabrication_note_zh": "最小过孔11.8 mil，请按普通0.3 mm钻孔工艺审核，不做特殊小孔。",
+      "evidence_text_zh": [
+        "明细审核通过，审核时间2026-10-11 04:37:29；回复单片出货5片及排产截止提示",
+        "PCB费用总计0.00元，优惠金额20.00，运费0；原工艺和普通0.3mm孔备注保留",
+        "收银台：应付0.00元，含运费0.00、税金0.00、手续费0.00",
+        "Y13支付成功：0.00元，JPay20261011005897",
+        "最终列表：Y13下单完成、0.00元包邮；Y12同为下单完成；待发货共2单"
+      ],
+      "next_action_zh": "等待排产与发货；实际生产开始和运输单号尚未核实。",
+      "previous_evidence_text_zh": [
+        "订单提交成功",
+        "订单列表：Y13，等待审核，0.00元，包邮，未支付；尚无确认入口",
+        "详情：嘉立创审核中，PCB费用总计0.00元，优惠金额20.00，运费0",
+        "工程备注已保留普通0.3mm钻孔审核请求"
+      ],
+      "order_review_at_local": "2026-10-11 04:37:29",
+      "order_review_completed": true,
+      "payment_result_zh": "支付成功，支付金额0.00元",
+      "payment_reference": "JPay20261011005897",
+      "drill_process_explicit_response_verified": false
+    }
+  ],
+  "quoted_total_cny": 0,
+  "actual_paid_total_cny": 0,
+  "both_orders_submitted": true,
+  "both_orders_payment_completed": true,
+  "submission_page_predeposit_prompt_cny_each": 5,
+  "predeposit_paid": false,
+  "pricing_discrepancy_zh": "提交成功页曾提示预存5元运费；两单实际详情及收银台含运费均0，均已支付成功0.00元，没有预存5元。",
+  "sunday_notice_zh": "网站提示周日不安排审单和生产；页面交期标签不作为实际交付承诺。",
+  "sensitive_fields_saved": false,
+  "hardware_tested": false,
+  "limits_zh": [
+    "核心系统自动审核不能证明人工CAM已完成",
+    "线圈厂审通过并保留工艺/备注，但未单独书面回复孔径；真实生产与出货尚未核实",
+    "两板实物供电、焊接、晶振、射频、UID和可靠放取未测"
+  ]
+}

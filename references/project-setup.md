@@ -1,6 +1,6 @@
 # 项目级工具接入
 
-本页记录可公开的工具来源和使用范围。本机解释器、安装目录、模板与测试材料位置留在忽略的本机记录中，不写入公开工程或提交历史。
+本页记录可公开的工具来源和使用范围。机器专用解释器、安装目录、模板与测试材料位置留在本机记录中，不写入公开工程或提交历史。
 
 ## SolidWorks 自动化技能
 
@@ -9,11 +9,11 @@
 | 公开来源 | [solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) |
 | 许可 | MIT；本机快照保留完整 `LICENSE` |
 | 来源版本 | 包元数据为 `2.0.0`；来源接入记录标注上游快照 `48f99dd7b20f072f3ae65285ba8d1c70516c6d97`，并含本地接口修正 |
-| 项目范围 | 本项目 `.agents/skills/solidworks-automation/` 的独立本机快照；不安装到全局 Skill 目录 |
+| 项目范围 | 本项目 `.agents/skills/solidworks-automation/` 的独立项目级快照；不安装到全局 Skill 目录 |
 | 保留内容 | 完整源包，包括脚本、参考资料、子技能、能力清单及本地接口修正 |
 | 执行入口 | 使用指定本机 Python 解释器调用脚本，通过 COM 连接本机已打开的 SOLIDWORKS |
 | 服务范围 | 不配置、注册或启动 MCP；源包附带的 MCP 文件只随完整快照保留 |
-| 公开边界 | `.agents/` 已列为本机协作层并忽略，不向上游提交；公开仓库只保存脱敏来源、范围及必要证据 |
+| 公开边界 | `.agents/` 作为项目级快照随仓库交接；运行缓存和机器配置不提交 |
 
 源包的本地接口修正包括 `sw_part.shell()` 的原生方法调用、工程图中文标准视图名称回退，以及 PDF 导出应用连接和页名选择。完整复制保留这些修正；后续升级时须重新核对，不能用未修正的上游版本直接覆盖。
 
@@ -41,7 +41,7 @@
 |---|---|
 | 官方来源 | [easyeda-api-skill](https://github.com/easyeda/easyeda-api-skill)、[easyeda-client-cli](https://github.com/easyeda/easyeda-client-cli)、[Run API Gateway](https://github.com/easyeda/eext-run-api-gateway) |
 | 来源版本与许可 | 项目快照元数据 `1.1.28`，Skill入口声明MIT；保留来源说明与依赖锁文件 |
-| 项目范围 | `.agents/skills/easyeda-api/` 独立实体副本，仅本机使用；无全局Skill、目录联接或MCP注册 |
+| 项目范围 | `.agents/skills/easyeda-api/` 独立项目级实体副本；无全局Skill、目录联接或MCP注册 |
 | 保留与排除 | 保留入口、执行脚本、API参考、源码格式、package及锁文件；排除依赖缓存、运行目录、历史验证记录和旧工程材料 |
 | 直接调用 | 在项目对话调用 `$easyeda-api`；从项目根运行 `node .agents/skills/easyeda-api/scripts/native-client.mjs status` 查询连接 |
 | 在线窗口 | 只有实际需要时按锁文件安装 `ws` 并启动官方网关桥接；桥接启动不等于编辑器连通 |

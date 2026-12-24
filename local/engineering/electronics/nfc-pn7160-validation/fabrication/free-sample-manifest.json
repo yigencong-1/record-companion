@@ -1,0 +1,204 @@
+{
+  "revision": "B_FREE_BARE_PCB_2026-10-11",
+  "saved_copy_reload_verified": true,
+  "core_j1_holes_mm": [
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999
+  ],
+  "pad_net_readback_checks": 119,
+  "core_drc": [],
+  "antenna_drc": [],
+  "antenna_three_corrected_objects_persisted": true,
+  "plane_retained_from_saved_B": "Existing B static Fill is the retained 0.8 mm J1 design geometry; original Gerber CAM audit and ground-plane evidence match",
+  "erc_warning_count": 1,
+  "erc_warning_scope": "同一原理图1项warning，在3页重复返回；GUI已定位为27器件供应商属性匹配警告",
+  "erc_count_correction": "原来的3项是逐页合计误读；当前接口检查同一原理图全部图页，三次调用重复返回同一计数",
+  "erc_scope_evidence": "../evidence/erc-interface/erc-interface-findings.md",
+  "erc_warning_reasons_verified": true,
+  "packages": [
+    {
+      "board": "Core",
+      "layers": 4,
+      "size_mm": [
+        45,
+        32
+      ],
+      "quantity": 5,
+      "file": "RC07-B-Free-Core-4L-Gerber.zip",
+      "included": [
+        "Gerber_TopLayer.GTL",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_TopSolderMaskLayer.GTS",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Drill_PTH_Through.DRL",
+        "PCB下单必读.txt"
+      ],
+      "excluded": [
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Drill_PTH_Through_Via.DRL"
+      ],
+      "size_bytes": 46260,
+      "quote": {
+        "verified": true,
+        "pcb_cny": 0,
+        "shipping_cny": 0,
+        "total_cny": 0,
+        "order_check_completed": true,
+        "evidence": "../evidence/fabrication/jlc-core-quote.json"
+      }
+    },
+    {
+      "board": "Antenna",
+      "layers": 2,
+      "size_mm": [
+        44,
+        44
+      ],
+      "quantity": 5,
+      "file": "RC07-B-Free-Antenna-2L-Gerber.zip",
+      "included": [
+        "Gerber_TopLayer.GTL",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_TopSolderMaskLayer.GTS",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Drill_PTH_Through.DRL",
+        "PCB下单必读.txt"
+      ],
+      "excluded": [
+        "Drill_PTH_Through_Via.DRL"
+      ],
+      "size_bytes": 15669,
+      "quote": {
+        "verified": true,
+        "pcb_cny": 0,
+        "shipping_cny": 0,
+        "total_cny": 0,
+        "order_check_completed": true,
+        "evidence": "../evidence/fabrication/jlc-antenna-quote.json"
+      }
+    }
+  ],
+  "fabrication_parameters": {
+    "material": "FR-4",
+    "thickness_mm": 1.6,
+    "solder_mask": "green",
+    "silkscreen": "white",
+    "surface_finish": "OSP",
+    "outer_copper_oz": 1,
+    "inner_copper": "0.5 oz, standard factory 4-layer stack",
+    "delivery": "single boards",
+    "impedance_control": false,
+    "vippo": false,
+    "smt": false,
+    "stencil": false,
+    "core_layer_order": [
+      "Gerber_TopLayer.GTL",
+      "Gerber_InnerLayer1.G1",
+      "Gerber_InnerLayer2.G2",
+      "Gerber_BottomLayer.GBL"
+    ]
+  },
+  "coupon": {
+    "observed_claimed": 2,
+    "kind": "PCB 1-6 layer OSP EDA-specific; SMT not free",
+    "observed_date": "2026-10-11",
+    "order_quote_verified": true,
+    "order_quote_observed_at": "2026-10-10T19:45:51.396Z"
+  },
+  "limitations": [
+    "Hardware/RF not tested",
+    "One ATTRMATCHCODE warning retained; descriptive property differences reviewed, software internal comparison not fully reproduced",
+    "J1/J2 and antenna interfaces use directly soldered 26 AWG wire; generic connector codes are not mall purchase SKUs",
+    "PN7160 EP requires controlled manual paste, preheat and hot-air/reflow",
+    "Raw EP paste is one 100% opening; paste files excluded from bare PCB package; not a stencil design",
+    "Core Y12 and antenna Y13 confirmed and zero-CNY payment completed; final list shows both orders completed and free shipping",
+    "Antenna Y13 factory review passed; ordinary 0.3mm drill request remains an order note without a separate explicit factory reply",
+    "Core system automatic review does not prove manual CAM review; production start and shipment not verified",
+    "Stock, price and MOQ of electronic components not queried"
+  ],
+  "evidence_files": [
+    "../evidence/fabrication/antenna-cam-review.json",
+    "../evidence/fabrication/antenna-cam-preview.png",
+    "../evidence/fabrication/core-cam-review.json",
+    "../evidence/fabrication/core-cam-preview.png",
+    "../evidence/fabrication/core-manufacturing-summary.json",
+    "../evidence/fabrication/ground-plane-plan.json",
+    "../evidence/fabrication/ground-plane-audit.json",
+    "../evidence/fabrication/antenna-correction-plan.json",
+    "../evidence/fabrication/jlc-core-quote.json",
+    "../evidence/fabrication/jlc-antenna-quote.json",
+    "../evidence/fabrication/jlc-orders.json",
+    "../evidence/procurement/B-procurement-audit.json"
+  ],
+  "erc_warning_rule": "ATTRMATCHCODE",
+  "erc_warning_affected_component_count": 27,
+  "erc_warning_gui_evidence": "../evidence/erc-interface/B-erc-ui-observation.json",
+  "erc_warning_explanation_evidence": "../evidence/erc-interface/B-erc-explanation.json",
+  "supplier_attribute_differences_reviewed": true,
+  "bom_consistency_scope": "720 original engineering checks plus 180 procurement-field checks; 17 electronic purchase codes including DNP confirmed in current catalog",
+  "orders_submitted": true,
+  "quoted_total_cny": 0,
+  "orders_payment_completed": true,
+  "orders": [
+    {
+      "board": "Core",
+      "order_number": "Y12",
+      "submitted": true,
+      "status_zh": "下单完成",
+      "payment_completed": true,
+      "total_cny_observed": 0
+    },
+    {
+      "board": "Antenna",
+      "order_number": "Y13",
+      "submitted": true,
+      "status_zh": "下单完成",
+      "payment_completed": true,
+      "total_cny_observed": 0,
+      "factory_review_passed": true,
+      "market_review_time_local": "2026-10-11 04:37:29",
+      "timezone": "Asia/Shanghai",
+      "factory_reply_zh": "5片、单片出货，并提示排产截止时间",
+      "payment_reference": "JPay20261011005897",
+      "payment_receipt_cny": 0,
+      "checkout_shipping_cny": 0,
+      "checkout_tax_cny": 0,
+      "checkout_fee_cny": 0,
+      "coupon_discount_cny": 20,
+      "drill_process_explicit_reply_verified": false
+    }
+  ],
+  "order_evidence": "../evidence/fabrication/jlc-orders.json",
+  "previous_order_status_observed_at": "2026-10-10T20:36:12.576Z",
+  "latest_order_list_observed_date": "2026-10-11",
+  "latest_order_status_observed_at": "2026-10-10T21:34:32.7870172Z",
+  "latest_order_list": {
+    "both_status_zh": "下单完成",
+    "each_total_cny": 0,
+    "each_shipping_cny": 0,
+    "awaiting_shipment_count": 2,
+    "unpaid_order_count": 0,
+    "production_started_verified": false,
+    "shipment_verified": false
+  },
+  "supplier_attribute_review_scope": "27 affected refs: purchase identity/common catalog fields reviewed; ERC normalization not performed and internal comparator not reproduced",
+  "procurement_evidence": "../evidence/procurement/B-procurement-audit.json",
+  "purchase_list": "buy-and-solder.md"
+}

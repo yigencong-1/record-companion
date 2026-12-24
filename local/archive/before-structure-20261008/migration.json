@@ -1,0 +1,149 @@
+{
+  "date": "2026-10-08",
+  "base_commit": "9e061ea55f078361a8305b4fae6fa509239ac958",
+  "public_written": [
+    "AGENTS.md",
+    "CONTRIBUTING.md",
+    "README.md",
+    "assets/concepts/epaper-product-render-prompt.md",
+    "features/audio/README.md",
+    "features/display/README.md",
+    "features/enclosure/README.md",
+    "features/lighting-motion/README.md",
+    "features/network/README.md",
+    "features/power/README.md",
+    "features/records/README.md",
+    "firmware/README.md",
+    "hardware/README.md",
+    "mechanical/README.md",
+    "product/README.md",
+    "product/decisions.md",
+    "product/development.md",
+    "product/interfaces.md",
+    "product/validation.md",
+    "references/README.md",
+    "references/sources.md",
+    "web/README.md"
+  ],
+  "local_written": [
+    "private/README.md",
+    "private/coordination/controller-start.md",
+    "private/coordination/workspace.md",
+    "private/materials/inventory.md"
+  ],
+  "removed_from_public_tree": [
+    "docs/app-setup.md",
+    "docs/controller-prompt.md",
+    "docs/decisions.md",
+    "docs/development-process.md",
+    "docs/first-round-review.md",
+    "docs/function-spec.md",
+    "docs/git-workflow.md",
+    "docs/next-stage-plan.md",
+    "docs/project-brief.md",
+    "docs/repository-map.md",
+    "docs/skill-plan.md",
+    "docs/verification.md",
+    "hardware/inventory.md",
+    "references/index.md"
+  ],
+  "archived": [
+    {
+      "path": ".gitignore",
+      "sha256": "21fc399b93b851798cfb2338911bebb9ea176dfe31af72391d1b62446a41e548"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "e64aa1ed5ae923eeb2955b75606f9067578c320c3b2a6b6ba02b9a4b3fa7090f"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "798ddd7336dc4e0119df0afbc2c5891704e6c26610ce527ad80c639c5be719f8"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e78ba76fb221f3bb65d08c7f861bb678f841a22d02a3b84f4493090b575d4f3f"
+    },
+    {
+      "path": "assets/concepts/epaper-product-render-prompt.md",
+      "sha256": "9e4c31eff6a3bae57e01492970f9193718fda61c4dae6220fdf816260a301e06"
+    },
+    {
+      "path": "docs/app-setup.md",
+      "sha256": "a66a4c965bb08c388e6f56cc44cd4b7309b458c20d785c1670cc8c784b97652d"
+    },
+    {
+      "path": "docs/controller-prompt.md",
+      "sha256": "df6a32d93a36ac2765868a31a1e60ca89d362bd3d3270d29345b3e3f73dc6950"
+    },
+    {
+      "path": "docs/decisions.md",
+      "sha256": "96348f31616996a49c792066bf7e580487e10eef946c1fb1815c9f3755649b6a"
+    },
+    {
+      "path": "docs/development-process.md",
+      "sha256": "e5c32a0732ca663f430940da54cfb9ba9627834d901f4afb3b56248a4f4e350c"
+    },
+    {
+      "path": "docs/first-round-review.md",
+      "sha256": "a7c16631df53498bc18fc4dbed02cde7c8fd3e1f169c593d66139790c0efbd09"
+    },
+    {
+      "path": "docs/function-spec.md",
+      "sha256": "d9d8c8e17857af1cb39696f9422c4aa0bff4929fe9c55036c842e50165b1d71d"
+    },
+    {
+      "path": "docs/git-workflow.md",
+      "sha256": "8ac4690d28683977e0e255b96b3e753c4d64f4ed0a663e6a6da3dac7ef9a2dec"
+    },
+    {
+      "path": "docs/next-stage-plan.md",
+      "sha256": "95e11d1f325d5f27e092939f36eec64ceaef5c8fb6f94e7def9e8172446ac226"
+    },
+    {
+      "path": "docs/project-brief.md",
+      "sha256": "d51b838024a4369b5098cfd6eced4948f2568e804dfc89d71c5242d83c21c44b"
+    },
+    {
+      "path": "docs/repository-map.md",
+      "sha256": "41fdae3638855a5ecbe09c6089b568369c814c7c1161107eca7d4aa46437f4e8"
+    },
+    {
+      "path": "docs/skill-plan.md",
+      "sha256": "44a46720702092981424a4a8297436f218750c75d919f5f0735c018a84dd423a"
+    },
+    {
+      "path": "docs/verification.md",
+      "sha256": "e7720f7c0a10f1c051ad6b515360bec5fbac14d98ee5c3fc7820700f72b0dbcf"
+    },
+    {
+      "path": "firmware/README.md",
+      "sha256": "835d409a4d593bf320e78dc1765a99abb3eaed2b57f9e898c31e23df939d3846"
+    },
+    {
+      "path": "hardware/README.md",
+      "sha256": "215a2d94789bba1e0dcc40a48c635c6f736be1ef2201686d5d5ab03c80f26c56"
+    },
+    {
+      "path": "hardware/inventory.md",
+      "sha256": "f76910ad17e25fa984141c37c12015194069a1e83d818743c8acad252b8de267"
+    },
+    {
+      "path": "mechanical/README.md",
+      "sha256": "ac5a9fba1cbb038fddd8d80f0c052037d5fe49d803b3a8d99675565d1be66b62"
+    },
+    {
+      "path": "references/index.md",
+      "sha256": "952fe3c19ba968901cca51c3fccaa664d0f256c4584b582daea2ee4bf0bf3d56"
+    },
+    {
+      "path": "references/sources.md",
+      "sha256": "9d633a12ad50e49601a368e50fadf1500a1bbd0c49f84fcb3611438668ec5dcd"
+    },
+    {
+      "path": "web/README.md",
+      "sha256": "f3c4a85c86766a9884d78e17536e53afadc600f54b47b87322c6ee75595264da"
+    }
+  ],
+  "scope": "Documentation and directory organization only; no product implementation or hardware tests."
+}

@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "value": {
+    "session": "49f5fe4a-88b5-46c8-b178-88a983988ca5",
+    "project": "cec94cd4c3e030ec513b687f2d4dfc97aa5782930656346f855680d737863ae9",
+    "results": [
+      {
+        "current": {
+          "documentType": 1,
+          "uuid": "f491049689531f10",
+          "tabId": "f491049689531f10@cec94cd4c3e030ec513b687f2d4dfc97aa5782930656346f855680d737863ae9",
+          "parentProjectUuid": "cec94cd4c3e030ec513b687f2d4dfc97aa5782930656346f855680d737863ae9"
+        },
+        "detailed": [
+          {
+            "type": "warn",
+            "count": 1
+          }
+        ],
+        "booleanResult": false,
+        "detailKeys": [
+          [
+            "type",
+            "count"
+          ]
+        ]
+      },
+      {
+        "current": {
+          "documentType": 1,
+          "uuid": "e478054ed7185f2b",
+          "tabId": "e478054ed7185f2b@cec94cd4c3e030ec513b687f2d4dfc97aa5782930656346f855680d737863ae9",
+          "parentProjectUuid": "cec94cd4c3e030ec513b687f2d4dfc97aa5782930656346f855680d737863ae9"
+        },
+        "detailed": [
+          {
+            "type": "warn",
+            "count": 1
+          }
+        ],
+        "booleanResult": false,
+        "detailKeys": [
+          [
+            "type",
+            "count"
+          ]
+        ]
+      },
+      {
+        "current": {
+          "documentType": 1,
+          "uuid": "0555a131af835473",
+          "tabId": "0555a131af835473@cec94cd4c3e030ec513b687f2d4dfc97aa5782930656346f855680d737863ae9",
+          "parentProjectUuid": "cec94cd4c3e030ec513b687f2d4dfc97aa5782930656346f855680d737863ae9"
+        },
+        "detailed": [
+          {
+            "type": "warn",
+            "count": 1
+          }
+        ],
+        "booleanResult": false,
+        "detailKeys": [
+          [
+            "type",
+            "count"
+          ]
+        ]
+      }
+    ],
+    "scope": "read-only API checks; no save or rule modification"
+  },
+  "logs": [],
+  "durationMs": 4962
+}

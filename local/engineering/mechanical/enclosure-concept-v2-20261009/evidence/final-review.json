@@ -1,0 +1,33 @@
+{
+  "native_active_model": "record-companion_v2_flat_complete.SLDASM",
+  "reviews": [
+    {
+      "report": "flat_complete_review_report.json",
+      "status": "pass",
+      "interference_count": 0
+    },
+    {
+      "report": "flat_cutaway_review_report.json",
+      "status": "pass",
+      "interference_count": 0
+    },
+    {
+      "report": "slot_complete_review_report.json",
+      "status": "pass",
+      "interference_count": 0
+    },
+    {
+      "report": "slot_cutaway_review_report.json",
+      "status": "pass",
+      "interference_count": 0
+    }
+  ],
+  "visual_review": "isometric and front/top/right inspected",
+  "removed_superseded_task_parts": [
+    "v2_light_back.SLDPRT",
+    "v2_light_board.SLDPRT",
+    "v2_light_channel.SLDPRT",
+    "v2_light_diffuser.SLDPRT",
+    "v2_slot_reader_back.SLDPRT"
+  ]
+}

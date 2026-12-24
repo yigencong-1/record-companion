@@ -1,0 +1,8 @@
+{
+  "request_id": "new-media",
+  "command": "PUBLISH_MEDIA",
+  "payload": {
+    "track_id": "t1",
+    "upload_id": "f0c7f1a9ec864736bef800971131fcd9"
+  }
+}

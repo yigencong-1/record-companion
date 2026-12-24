@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "value": {
+    "info": {
+      "documentType": 1,
+      "uuid": "0555a131af835473",
+      "tabId": "0555a131af835473@cec94cd4c3e030ec513b687f2d4dfc97aa5782930656346f855680d737863ae9",
+      "parentProjectUuid": "cec94cd4c3e030ec513b687f2d4dfc97aa5782930656346f855680d737863ae9"
+    },
+    "result": [
+      {
+        "type": "warn",
+        "count": 1
+      }
+    ],
+    "logs": [],
+    "note": "Official SYS_Log returns system Log panel, not schematic DRC log; check UI flag only in own headless session."
+  },
+  "logs": [],
+  "durationMs": 47
+}

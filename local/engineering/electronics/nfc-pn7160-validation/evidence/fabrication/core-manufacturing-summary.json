@@ -1,0 +1,251 @@
+{
+  "scope": "仅核对实际落盘并重开后导出的制造输入；不等于实物焊接、电源、NCI或RF已通过。",
+  "input_zip": "<TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/RC07-B-Core-Persisted-Gerber.zip",
+  "generator_stamp": "EasyEDA Pro v4.1.60, 2026-10-11 01:41:37",
+  "selected_j1_hole": "最终保留系统库标称0.8mm孔。先前1.0mm修改未持久保存，旧1.0mm报告不得用于最终打样。",
+  "readback_crosscheck": {
+    "original": "<TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/read-final-reopen-B.json",
+    "persisted_copy": "<TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/B-free-persisted-board-readback.json",
+    "source_changed_lines": [
+      1
+    ],
+    "changed_dochead_fields": [
+      "client",
+      "updateTime",
+      "version"
+    ],
+    "source_geometry_and_net_records_identical": true,
+    "component_count": 36,
+    "pad_id_position_shape_net_differences": [],
+    "j1_persisted_native_hole_mil": 31.496,
+    "original_drc": [],
+    "persisted_drc": [],
+    "audit_basis": "完整旧版重开readback提供旋转/via字段；持久副本的全部几何和网名源码记录与其逐行相同，pad读回也一致，仅DOCHEAD运行元数据变化。"
+  },
+  "verified": {
+    "four_actual_copper_layers": [
+      "top",
+      "l2",
+      "l3",
+      "bottom"
+    ],
+    "closed_outline": true,
+    "outline_size_mm": [
+      44.999998999999995,
+      32.0
+    ],
+    "via_count": 41,
+    "total_pth_count": 51,
+    "via_matches_source": true,
+    "combined_matches_source": true,
+    "j1_actual_hole_mm": [
+      0.799998,
+      0.799998,
+      0.799998,
+      0.799998,
+      0.799998,
+      0.799998,
+      0.799998,
+      0.799998
+    ],
+    "j1_nominal_hole_mm": 0.8,
+    "j1_quantization_tolerance_mm": 3e-06,
+    "j1_minimum_annular_ring_mm": 0.3498607845752882,
+    "j1_pin_nets": [
+      "+5V_READER",
+      "+3V3_IO",
+      "GND",
+      "SDA",
+      "SCL",
+      "IRQ",
+      "VEN",
+      "DWL_REQ"
+    ],
+    "l2_continuous_ground_regions": 1,
+    "l2_antipad_holes": 18,
+    "nongnd_th_objects": 19,
+    "ground_th_contacts": 32,
+    "missing_ground_contacts": [],
+    "minimum_nongnd_to_l2_ground_mm": 0.2019069283376793,
+    "minimum_required_isolation_mm": 0.2,
+    "l2_native_boundary_max_difference_mm": 5.65685429047745e-07,
+    "l2_native_symmetric_difference_mm2": 6.531801800215771e-05,
+    "minimum_copper_to_board_edge_mm": 0.5000119999999981,
+    "copper_outside_board_area_mm2": 0.0
+  },
+  "comparison_to_original_0_8mm_zip": {
+    "baseline_zip": "<TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/RC07-B-Core-Gerber.zip",
+    "layer_geometry": {
+      "Gerber_TopLayer.GTL": {
+        "geometrically_equal": true,
+        "symmetric_difference_mm2": 0.0,
+        "baseline_flash_stroke_region_counts": [
+          160,
+          181,
+          0
+        ],
+        "current_flash_stroke_region_counts": [
+          160,
+          181,
+          0
+        ]
+      },
+      "Gerber_InnerLayer1.G1": {
+        "geometrically_equal": true,
+        "symmetric_difference_mm2": 0.0,
+        "baseline_flash_stroke_region_counts": [
+          51,
+          0,
+          1
+        ],
+        "current_flash_stroke_region_counts": [
+          51,
+          0,
+          1
+        ]
+      },
+      "Gerber_InnerLayer2.G2": {
+        "geometrically_equal": true,
+        "symmetric_difference_mm2": 0.0,
+        "baseline_flash_stroke_region_counts": [
+          51,
+          4,
+          0
+        ],
+        "current_flash_stroke_region_counts": [
+          51,
+          4,
+          0
+        ]
+      },
+      "Gerber_BottomLayer.GBL": {
+        "geometrically_equal": true,
+        "symmetric_difference_mm2": 0.0,
+        "baseline_flash_stroke_region_counts": [
+          51,
+          36,
+          0
+        ],
+        "current_flash_stroke_region_counts": [
+          51,
+          36,
+          0
+        ]
+      },
+      "Gerber_BoardOutlineLayer.GKO": {
+        "geometrically_equal": true,
+        "symmetric_difference_mm2": 0.0,
+        "baseline_flash_stroke_region_counts": [
+          0,
+          4,
+          0
+        ],
+        "current_flash_stroke_region_counts": [
+          0,
+          4,
+          0
+        ]
+      },
+      "Gerber_TopSolderMaskLayer.GTS": {
+        "geometrically_equal": true,
+        "symmetric_difference_mm2": 0.0,
+        "baseline_flash_stroke_region_counts": [
+          119,
+          0,
+          0
+        ],
+        "current_flash_stroke_region_counts": [
+          119,
+          0,
+          0
+        ]
+      },
+      "Gerber_BottomSolderMaskLayer.GBS": {
+        "geometrically_equal": true,
+        "symmetric_difference_mm2": 0.0,
+        "baseline_flash_stroke_region_counts": [
+          10,
+          0,
+          0
+        ],
+        "current_flash_stroke_region_counts": [
+          10,
+          0,
+          0
+        ]
+      },
+      "Gerber_TopPasteMaskLayer.GTP": {
+        "geometrically_equal": true,
+        "symmetric_difference_mm2": 0.0,
+        "baseline_flash_stroke_region_counts": [
+          87,
+          0,
+          22
+        ],
+        "current_flash_stroke_region_counts": [
+          87,
+          0,
+          22
+        ]
+      },
+      "Gerber_TopSilkscreenLayer.GTO": {
+        "geometrically_equal": true,
+        "symmetric_difference_mm2": 0.0,
+        "baseline_flash_stroke_region_counts": [
+          0,
+          1258,
+          0
+        ],
+        "current_flash_stroke_region_counts": [
+          0,
+          1258,
+          0
+        ]
+      },
+      "Gerber_BottomSilkscreenLayer.GBO": {
+        "geometrically_equal": true,
+        "symmetric_difference_mm2": 0.0,
+        "baseline_flash_stroke_region_counts": [
+          0,
+          0,
+          0
+        ],
+        "current_flash_stroke_region_counts": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "drill_lists_equal": {
+      "Drill_PTH_Through.DRL": true,
+      "Drill_PTH_Through_Via.DRL": true
+    },
+    "conclusion": "四铜层、板框、双面阻焊、焊膏和丝印几何均一致，总PTH/via列表一致；未宣称文件字节相同。"
+  },
+  "assembly": {
+    "selected_process": "免费裸板、手工少量点膏，本轮不订钢网。",
+    "connector_fit": "0.8mm孔不能视为常见0.64mm方针已适配，须核实手头针脚尺寸；首轮可焊导线。",
+    "ep_size_mm": [
+      4.099992,
+      4.099992
+    ],
+    "ep_paste_coverage_percent": 100.0,
+    "ep_paste_windows": 1,
+    "ep_via_count": 9,
+    "ep_bottom_holes_mask_tented": true,
+    "ep_paste_limit": "GTP为100%单窗口工程参考，不能直接用于钢网下单；底面盖油不等于填孔或电镀盖帽。"
+  },
+  "silkscreen": {
+    "mask_opening_overlap_mm2": 10.102757163821067,
+    "affected_pad_count": 64,
+    "affected_reference_count": 26,
+    "conclusion": "丝印进入焊接开口，制造CAM需裁剪，部分位号或轮廓可能残缺。"
+  },
+  "limitations": [
+    "Gerber没有网名；隔离网名映射依同版源码及readback，不能替代IPC网表核对。",
+    "圆形/圆弧使用细分近似，via采用精确source尺寸，连接器readback中心比较容差为0.002mm。",
+    "Through含51个总孔；Through_Via重复其中41个via，不能加总为92个独立孔。",
+    "阻焊文件只表述盖油要求，不能证明工厂实物已塞孔或不透光。"
+  ]
+}

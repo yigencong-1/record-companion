@@ -1,0 +1,148 @@
+{
+  "parts": 106,
+  "assemblies": 8,
+  "actual_SW_views": 32,
+  "all_parts_saved_reopened_single_body_fully_defined_without_fix": true,
+  "native_profile_volumes_verified_where_analytic": true,
+  "BRep_hole_diameter_and_position_checks": [
+    {
+      "part": "baseline_bridge",
+      "diameter_mm": 6.4,
+      "center_xy_mm": [
+        15,
+        0
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "baseline_lid",
+      "diameter_mm": 42,
+      "center_xy_mm": [
+        15,
+        20.0
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "compact_bridge",
+      "diameter_mm": 6.4,
+      "center_xy_mm": [
+        15,
+        0
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "compact_lid",
+      "diameter_mm": 42,
+      "center_xy_mm": [
+        15,
+        16.0
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "baffle",
+      "diameter_mm": 63.0,
+      "center_xy_mm": [
+        0,
+        0
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "baffle",
+      "diameter_mm": 4.2,
+      "center_xy_mm": [
+        -23.82,
+        -23.82
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "baffle",
+      "diameter_mm": 4.2,
+      "center_xy_mm": [
+        -23.82,
+        23.82
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "baffle",
+      "diameter_mm": 4.2,
+      "center_xy_mm": [
+        23.82,
+        -23.82
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "baffle",
+      "diameter_mm": 4.2,
+      "center_xy_mm": [
+        23.82,
+        23.82
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "speaker_flange",
+      "diameter_mm": 62,
+      "center_xy_mm": [
+        0,
+        0
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "speaker_flange",
+      "diameter_mm": 4.2,
+      "center_xy_mm": [
+        -23.82,
+        -23.82
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "speaker_flange",
+      "diameter_mm": 4.2,
+      "center_xy_mm": [
+        -23.82,
+        23.82
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "speaker_flange",
+      "diameter_mm": 4.2,
+      "center_xy_mm": [
+        23.82,
+        -23.82
+      ],
+      "native_BRep_verified": true
+    },
+    {
+      "part": "speaker_flange",
+      "diameter_mm": 4.2,
+      "center_xy_mm": [
+        23.82,
+        23.82
+      ],
+      "native_BRep_verified": true
+    }
+  ],
+  "assembly_reopen_references_fixed_and_transforms_verified": true,
+  "physical_interference_count_each": {
+    "baseline_flat_complete": 0,
+    "compact_flat_complete": 0,
+    "compact_slot_complete": 0,
+    "compact_flat_cutaway": 0,
+    "compact_slot_cutaway": 0,
+    "shaft_section": 0,
+    "flat_dock_section": 0,
+    "slot_dock_section": 0
+  },
+  "functional_test_status": "NOT_TESTED",
+  "boundary": "固定占位和剖半几何检查；非制造、运动、声学或RF通过。"
+}

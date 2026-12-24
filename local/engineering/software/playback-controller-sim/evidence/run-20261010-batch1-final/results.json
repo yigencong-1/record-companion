@@ -1,0 +1,288 @@
+{
+  "implementation_version": "0.1.2-batch1",
+  "shared_baseline": "5262430cb385316403daadc68f4142c04d6f2259",
+  "executed_at_utc": "2026-10-09T19:52:39.535041+00:00",
+  "runtime": "3.13.5",
+  "source_sha256": {
+    "controller.py": "95915b17aa7b94e5e4efb3c3d46d524954bdbeddc3865d85d38298a6d53f1b5c",
+    "scenarios.py": "9e77118db0057e8f88249b2a621399ecbd5150cfaa99f11a2af323b684988b9b",
+    "run.py": "4897a0177b751c5382d02527f7e442f67e1ee99460137cfcab923bcb521ea1b2"
+  },
+  "fault_threshold_ms": 1000,
+  "evidence_kind": "PC_VIRTUAL_CONTROLLER_ONLY",
+  "counts": {
+    "PASS": 25,
+    "FAIL": 0,
+    "UNRESOLVED": 1,
+    "DEFERRED": 6
+  },
+  "cases": [
+    {
+      "id": "X01",
+      "title": "A once, trusted removal and late raw UID",
+      "status": "PASS",
+      "coverage": "D066,D067,D069;L01,L02",
+      "assertions": 5,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "X02",
+      "title": "B pause/STOP/removal",
+      "status": "PASS",
+      "coverage": "D066,D075;L26,L29",
+      "assertions": 3,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "X03",
+      "title": "C loop/re-placement/STOP/NEXT/PLAY",
+      "status": "PASS",
+      "coverage": "D067,D071,D079,D082;L08,L09,E02",
+      "assertions": 8,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "X04",
+      "title": "boot-held and C reset",
+      "status": "PASS",
+      "coverage": "D052,D073;L19,L23",
+      "assertions": 9,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "X05",
+      "title": "precheck failure vs asynchronous start failure",
+      "status": "PASS",
+      "coverage": "D074;L13,L24",
+      "assertions": 7,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "X06",
+      "title": "short fault/recovery/timeout/trusted re-placement",
+      "status": "PASS",
+      "coverage": "D072;L18,L28",
+      "assertions": 12,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "L05",
+      "title": "B new placement restarts at zero",
+      "status": "PASS",
+      "coverage": "D066;L04,L05",
+      "assertions": 4,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "L06",
+      "title": "manual exit consumes placement",
+      "status": "PASS",
+      "coverage": "D067;L06",
+      "assertions": 4,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "L27",
+      "title": "C same card does not release STOP",
+      "status": "PASS",
+      "coverage": "D071,D075;E03,C24-partial",
+      "assertions": 2,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "L12",
+      "title": "pause freezes time and PLAY resumes",
+      "status": "PASS",
+      "coverage": "D068,D079;L12,L20-partial",
+      "assertions": 5,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "E01",
+      "title": "sixth song STOP/PLAY then seventh",
+      "status": "PASS",
+      "coverage": "D079;L22,E01",
+      "assertions": 10,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "E15",
+      "title": "two NEXTs after STOP plus delayed callback",
+      "status": "PASS",
+      "coverage": "D082;E15",
+      "assertions": 2,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "L15",
+      "title": "old B/audio callbacks cannot stop new track",
+      "status": "PASS",
+      "coverage": "D068;L15",
+      "assertions": 7,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "RACE01",
+      "title": "same session old EOF rejected by operation id",
+      "status": "PASS",
+      "coverage": "D068,D082",
+      "assertions": 4,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "RACE02",
+      "title": "STOP during async start",
+      "status": "PASS",
+      "coverage": "D075,D082",
+      "assertions": 1,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "L13",
+      "title": "missing/unbound new card preserves C",
+      "status": "PASS",
+      "coverage": "D074;L13",
+      "assertions": 3,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "L25",
+      "title": "independent removal cannot be rolled back",
+      "status": "PASS",
+      "coverage": "D066,D074;L14,L25",
+      "assertions": 2,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "L10",
+      "title": "valid A ends C before start",
+      "status": "PASS",
+      "coverage": "D068;L10",
+      "assertions": 4,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "D074-A",
+      "title": "failed A consumed, real re-place can retry",
+      "status": "PASS",
+      "coverage": "D074",
+      "assertions": 3,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "ADAPTER01",
+      "title": "raw UID/uncertain are not removal",
+      "status": "PASS",
+      "coverage": "D072;L07-domain-only,L16-suggestion",
+      "assertions": 3,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "RACE03",
+      "title": "stale B removal cannot exit new placement",
+      "status": "PASS",
+      "coverage": "D068",
+      "assertions": 3,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "LOOP01",
+      "title": "B single track EOF loop",
+      "status": "PASS",
+      "coverage": "D067",
+      "assertions": 3,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "IDENTITY01",
+      "title": "technology/UID length and separate identifiers",
+      "status": "PASS",
+      "coverage": "D069;RC-08A-02",
+      "assertions": 5,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "BOOT02",
+      "title": "boot-held eligibility survives reader recovery",
+      "status": "PASS",
+      "coverage": "D052,D073;L19",
+      "assertions": 4,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "ADAPTER02",
+      "title": "fault cannot be erased by queued placement/removal",
+      "status": "PASS",
+      "coverage": "D072;adapter boundary",
+      "assertions": 5,
+      "failure": null,
+      "unresolved_paths": []
+    },
+    {
+      "id": "RC-08A-01",
+      "title": "C1->B2/C2 policy barrier",
+      "status": "UNRESOLVED",
+      "coverage": "UNRESOLVED product behavior",
+      "assertions": 4,
+      "failure": null,
+      "unresolved_paths": [
+        "C:a1b2c3d4->B:01020304050607",
+        "C:a1b2c3d4->C:a2b2c3d4"
+      ]
+    },
+    {
+      "id": "X07",
+      "status": "DEFERRED",
+      "reason": "Second batch: configured binding/playlist commits and frozen active snapshots"
+    },
+    {
+      "id": "X08",
+      "status": "DEFERRED",
+      "reason": "Second batch: track/playlist/active/startup references and deletion protection"
+    },
+    {
+      "id": "X09",
+      "status": "DEFERRED",
+      "reason": "Second batch: runtime bad-track skip and validated media publication"
+    },
+    {
+      "id": "X10",
+      "status": "DEFERRED",
+      "reason": "Second batch: all-bad STOP_ERROR and explicit PLAY after repair"
+    },
+    {
+      "id": "X11",
+      "status": "DEFERRED",
+      "reason": "Second batch: last successful save, state notification order and persistence"
+    },
+    {
+      "id": "X12",
+      "status": "DEFERRED",
+      "reason": "Second batch: lost reply/idempotency and durable commit/receipt recovery"
+    }
+  ]
+}

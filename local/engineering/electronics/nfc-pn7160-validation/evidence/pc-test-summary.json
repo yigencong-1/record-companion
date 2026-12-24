@@ -1,0 +1,15 @@
+{
+  "language": "C++17",
+  "compile_flags": [
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "compile_previously_completed": true,
+  "rerun_exit_code": 0,
+  "pass_count": 12,
+  "stdout": "12 PASS; portable PC tests only; no hardware evidence",
+  "hardware_tested": false,
+  "mcu_hal_compiled": false
+}

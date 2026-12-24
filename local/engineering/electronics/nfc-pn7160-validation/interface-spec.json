@@ -1,0 +1,98 @@
+{
+  "status": "local_validation_draft_not_for_manufacture",
+  "confirmed": {
+    "split_reader_antenna": true,
+    "core_copper_layers": 4,
+    "coil_copper_layers": 2,
+    "product_dimensions_frozen": false,
+    "order_authorized": false
+  },
+  "reader": {
+    "chip_candidate": "PN7160A1HN/C100Y",
+    "package": "HVQFN40 SOT618-1, candidate library footprint",
+    "host_transport": "I2C/NCI2",
+    "i2c_7bit_address": "0x28",
+    "gpio_assignment": "04_resource_review_pending",
+    "j1": {
+      "1": "+5V_READER",
+      "2": "+3V3_IO",
+      "3": "GND",
+      "4": "SDA",
+      "5": "SCL",
+      "6": "IRQ",
+      "7": "VEN",
+      "8": "DWL_REQ"
+    },
+    "rails": {
+      "VBAT_VBAT2_VDDUP": "external 5V CFG2 candidate",
+      "VDDPAD": "external 3.3V",
+      "pins_26_27_31": "internal CORE_1V8; never external 3.3V",
+      "pins_14_18_22": "TXLDO_OUT"
+    },
+    "irq": "configured data-ready polarity; not presence",
+    "rf": {
+      "frequency_mhz": 13.56,
+      "technology": "NFC-A / ISO14443A",
+      "connector": "J2 1x2 2.54mm candidate",
+      "matching_values": "TUNE; connector/cable/installation included in VNA measurement",
+      "coil_reference": {
+        "outer_copper_mm": [
+          40,
+          40
+        ],
+        "turns": 4,
+        "track_width_mm": 0.4,
+        "spacing_mm": 0.3,
+        "copper_target_um": 35,
+        "source": "AN13219 Rev1.6 table1 p4"
+      }
+    }
+  },
+  "events": {
+    "diagnostic_only": [
+      "UID_OBSERVED",
+      "CARD_UNCERTAIN",
+      "READER_FAULT",
+      "RECOVERED"
+    ],
+    "uid": "raw bytes + length",
+    "metadata": [
+      "boot_epoch",
+      "monotonic_ms",
+      "event_seq"
+    ],
+    "placement_id": "only trusted presence adapter; not assigned by raw diagnostic",
+    "physical_events": [
+      "CARD_INSERTED",
+      "CARD_REMOVED",
+      "BOOT_HELD"
+    ],
+    "physical_events_status": "adapter and real presence/empty-seat evidence pending",
+    "playback_calls": false
+  },
+  "tag": {
+    "type": "purchased passive NTAG213",
+    "sample_count_suggested": 3,
+    "typical_uid_length": 7,
+    "binding": "host-side mapping"
+  },
+  "mechanical": {
+    "diagnostic_sample_diameter_mm": 35,
+    "diagnostic_sample_thickness_mm": [
+      2.5,
+      3.0
+    ],
+    "product_card_diameter_mm": 50,
+    "product_thick_pack_nominal_mm": [
+      2.92,
+      3.06
+    ],
+    "product_pack_reserved_mm": 3.5,
+    "slot_candidate_mm": 4.2,
+    "tag_pocket_depth_assumption_mm": 1.1,
+    "condition": "H_gap - H_load >= 0.2mm; verify actual tag/glue/warp",
+    "measure_card_thickness_and_coil_gap_separately": true
+  },
+  "hardware_results": "NOT_RUN",
+  "reference_module": "optional comparison, never a design prerequisite"
+}

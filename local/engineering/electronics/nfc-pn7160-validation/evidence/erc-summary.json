@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "page": 1,
+      "uuid": "f491049689531f10",
+      "strict_erc": [
+        {
+          "type": "warn",
+          "count": 1
+        }
+      ],
+      "details_available": false
+    },
+    {
+      "page": 2,
+      "uuid": "e478054ed7185f2b",
+      "strict_erc": [
+        {
+          "type": "warn",
+          "count": 1
+        }
+      ],
+      "details_available": false
+    },
+    {
+      "page": 3,
+      "uuid": "0555a131af835473",
+      "strict_erc": [
+        {
+          "type": "warn",
+          "count": 1
+        }
+      ],
+      "details_available": false
+    }
+  ],
+  "status": "WARN_UNRESOLVED",
+  "note": "API returned only one warning per page; cause not available from summary. No zero-error claim."
+}

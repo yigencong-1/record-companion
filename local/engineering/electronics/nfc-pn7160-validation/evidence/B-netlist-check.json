@@ -1,0 +1,353 @@
+{
+  "source_file": "B-pn7160-netlist-export.enet",
+  "pass_count": 85,
+  "fail_count": 0,
+  "checks": [
+    {
+      "check": "36 distinct component references",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 1 = GND",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 2 = DWL_REQ",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 3 = GND",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 4 = GND",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 5 = SDA",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 6 = +3V3_IO",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 7 = SCL",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 8 = IRQ",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 9 = GND",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 10 = VEN",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 12 = +5V_READER",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 13 = +5V_READER",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 14 = TXLDO_OUT",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 15 = RXN",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 16 = RXP",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 17 = VMID",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 18 = TXLDO_OUT",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 19 = TX2",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 20 = GND",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 21 = TX1",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 22 = TXLDO_OUT",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 26 = CORE_1V8",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 27 = CORE_1V8",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 28 = +5V_READER",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 29 = XTAL2",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 30 = XTAL1",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 31 = CORE_1V8",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 39 = WKUP_REQ",
+      "passed": true
+    },
+    {
+      "check": "U1 pin 41 = GND",
+      "passed": true
+    },
+    {
+      "check": "U1 mandatory open pin 11",
+      "passed": true
+    },
+    {
+      "check": "U1 mandatory open pin 32",
+      "passed": true
+    },
+    {
+      "check": "U1 mandatory open pin 33",
+      "passed": true
+    },
+    {
+      "check": "U1 mandatory open pin 34",
+      "passed": true
+    },
+    {
+      "check": "U1 mandatory open pin 35",
+      "passed": true
+    },
+    {
+      "check": "U1 mandatory open pin 36",
+      "passed": true
+    },
+    {
+      "check": "U1 mandatory open pin 38",
+      "passed": true
+    },
+    {
+      "check": "U1 37 DCDC_EN library name correct",
+      "passed": true
+    },
+    {
+      "check": "C1 rail and ground",
+      "passed": true
+    },
+    {
+      "check": "C2 rail and ground",
+      "passed": true
+    },
+    {
+      "check": "C3 rail and ground",
+      "passed": true
+    },
+    {
+      "check": "C4 rail and ground",
+      "passed": true
+    },
+    {
+      "check": "C5 rail and ground",
+      "passed": true
+    },
+    {
+      "check": "C6 rail and ground",
+      "passed": true
+    },
+    {
+      "check": "C7 rail and ground",
+      "passed": true
+    },
+    {
+      "check": "C8 rail and ground",
+      "passed": true
+    },
+    {
+      "check": "C9 rail and ground",
+      "passed": true
+    },
+    {
+      "check": "J1 pin 1 = +5V_READER",
+      "passed": true
+    },
+    {
+      "check": "J1 pin 2 = +3V3_IO",
+      "passed": true
+    },
+    {
+      "check": "J1 pin 3 = GND",
+      "passed": true
+    },
+    {
+      "check": "J1 pin 4 = SDA",
+      "passed": true
+    },
+    {
+      "check": "J1 pin 5 = SCL",
+      "passed": true
+    },
+    {
+      "check": "J1 pin 6 = IRQ",
+      "passed": true
+    },
+    {
+      "check": "J1 pin 7 = VEN",
+      "passed": true
+    },
+    {
+      "check": "J1 pin 8 = DWL_REQ",
+      "passed": true
+    },
+    {
+      "check": "R1 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "R2 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "R3 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "R4 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "R5 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "L1 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "L2 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "C12 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "C13 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "C14 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "C15 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "C16 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "C17 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "R6 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "R7 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "C18 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "C19 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "R8 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "R9 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "R10 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "R11 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "J2 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "C10 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "C11 two-pin topology",
+      "passed": true
+    },
+    {
+      "check": "Y1 pin 1",
+      "passed": true
+    },
+    {
+      "check": "Y1 pin 2",
+      "passed": true
+    },
+    {
+      "check": "Y1 pin 3",
+      "passed": true
+    },
+    {
+      "check": "Y1 pin 4",
+      "passed": true
+    },
+    {
+      "check": "CORE domain distinct from external IO",
+      "passed": true
+    },
+    {
+      "check": "TX domain distinct from external 5V",
+      "passed": true
+    }
+  ],
+  "limits": [
+    "Connectivity only; no electrical/ERC clearance assertion",
+    "23/24/25 reader-only treatment still pending",
+    "RX branch mutual exclusion is an assembly rule, not proven by netlist",
+    "No evidence of RF matching or actual board function"
+  ]
+}

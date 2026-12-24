@@ -1,0 +1,27 @@
+[
+  {
+    "file": "ES8311.DS.pdf",
+    "official_url": "https://www.waveshare.net/w/upload/6/65/ES8311.DS.pdf",
+    "status": "not_downloaded",
+    "reason": "official upload URL returned HTML; alternate CDN attempts returned 404"
+  },
+  {
+    "file": "ES8311.user.Guide.pdf",
+    "official_url": "https://www.waveshare.net/w/upload/5/56/ES8311.user.Guide.pdf",
+    "status": "not_downloaded",
+    "reason": "official upload URL returned HTML; alternate CDN attempts returned 404"
+  },
+  {
+    "file": "ES7210-datasheet.pdf",
+    "official_url": "https://www.waveshare.net/w/upload/5/54/ES7210-datasheet.pdf",
+    "status": "not_downloaded",
+    "reason": "official upload URL returned HTML; alternate CDN attempts returned 404"
+  },
+  {
+    "file": "ESP32-S3-AUDIO-Board_1.1.pdf",
+    "url": "https://files.waveshare.com/wiki/ESP32-S3-AUDIO-Board/ESP32-S3-AUDIO-Board_1.1.pdf",
+    "bytes": 279016,
+    "identical_to_existing_local": true,
+    "duplicate_saved": false
+  }
+]

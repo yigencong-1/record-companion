@@ -1,26 +1,18 @@
-# Dependencies, generated builds and caches
-node_modules/
-build/
-dist/
-.cache/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-
-# Local runtime credentials/configuration
-.env
-.env.*
-!.env.example
-credentials/
-secrets/
-
-# Local Codex workspace files; keep these outside upstream commits
-/AGENTS.md
-/.agents/
-/local/
-
-# Local logs and OS metadata
-*.log
-.DS_Store
-Thumbs.db
-
+# Project source and handoff material are versioned.
+# Exclude account databases, credentials and local generated state.
+/0819f05c4eef4c71ace90d822a990e87
+**/*.eprj2
+**/~$*
+**/.git/
+**/.config/
+**/toolchain.local.json
+/firmware/prototypes/s3-audio-board/sdkconfig
+**/build/
+**/node_modules/
+**/.runtime/
+**/__pycache__/
+*.pyc
+**/.env
+**/.env.*
+*.pem
+*.key

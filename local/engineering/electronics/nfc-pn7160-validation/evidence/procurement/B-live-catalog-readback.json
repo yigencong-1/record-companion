@@ -1,0 +1,899 @@
+{
+  "ok": true,
+  "value": {
+    "observed_at": "2026-10-10T20:11:28.194Z",
+    "read_only": true,
+    "queries": [
+      {
+        "code": "C3303790",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "2a0b3f40d99b4417975a3eafcbd9c024",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "HVQFN-40_L6.0-W6.0-P0.50-BL-EP4.1",
+            "footprintUuid": "df5fa0f31e7f4953bd81b970ba882678",
+            "model3DName": "HVQFN-40_L6.0-W6.0-P0.50-BL-EP4.1",
+            "model3DUuid": "b57ed762d7c541039a35ef49fd9e54e5",
+            "manufacturer": "NXP(恩智浦)",
+            "manufacturerId": "PN7160A1HN/C100Y",
+            "supplier": "LCSC",
+            "supplierId": "C3303790",
+            "otherProperty": {
+              "LCSC Part Name": "近场通信（NFC）控制器",
+              "Supplier Part": "C3303790",
+              "Manufacturer": "NXP(恩智浦)",
+              "Manufacturer Part": "PN7160A1HN/C100Y",
+              "Supplier Footprint": "HVQFN-40(6x6)",
+              "JLCPCB Part Class": "Extended Part",
+              "Datasheet": "https://www.nxp.com/docs/en/data-sheet/PN7160_PN7161.pdf",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "c8b52911080f41bfb8d21e5abfd86214",
+              "Designator": "U?",
+              "Footprint": "df5fa0f31e7f4953bd81b970ba882678",
+              "3D Model": "b57ed762d7c541039a35ef49fd9e54e5",
+              "3D Model Title": "HVQFN-40_L6.0-W6.0-P0.50-BL-EP4.1",
+              "3D Model Transform": "236.299,236.299,0,0,0,0,0,0,0",
+              "agreement": "FeliCa,ISO 14443A,ISO 14443B,ISO 15693,MIFARE,NFC",
+              "Interface": "I2C",
+              "transmission rate": "-",
+              "Value": "13.56MHz",
+              "Voltage - Supply": "3V~3.6V；1.65V~1.95V",
+              "Quiescent Current": "10.5uA",
+              "Features": "内置天线驱动；低功耗唤醒；内置非易失性存储",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C3008209",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "5bcf8dc14ebb4f7baf25c76112864a67",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "CRYSTAL-SMD_4P-L2.0-W1.6-BL",
+            "footprintUuid": "270b6360e330499a979e95981e1dcea3",
+            "model3DName": "CRYSTAL-SMD_4P-L2.0-W1.6-BL",
+            "model3DUuid": "5d2c7f6d96ec4dd1b062bb930f1f4d30",
+            "manufacturer": "NDK",
+            "manufacturerId": "NX2016SA-27.12MHZ-EXS00A-CS06346",
+            "supplier": "LCSC",
+            "supplierId": "C3008209",
+            "otherProperty": {
+              "LCSC Part Name": "27.12MHz 10pF",
+              "Supplier Part": "C3008209",
+              "Manufacturer": "NDK",
+              "Manufacturer Part": "NX2016SA-27.12MHZ-EXS00A-CS06346",
+              "Supplier Footprint": "SMD2016-4P",
+              "JLCPCB Part Class": "Extended Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/NX2016SA-27.12MHZ-EXS00A-CS06346/3499043.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "e2876b1a282042eaa85e36482f1f9931",
+              "Designator": "U?",
+              "Footprint": "270b6360e330499a979e95981e1dcea3",
+              "3D Model": "5d2c7f6d96ec4dd1b062bb930f1f4d30",
+              "3D Model Title": "CRYSTAL-SMD_4P-L2.0-W1.6-BL",
+              "3D Model Transform": "80.709,64.961,0,0,0,0,0,0,0",
+              "Value": "27.12MHz",
+              "Load Capacitance": "10pF",
+              "Equivalent Series Resistance(ESR)": "60Ω",
+              "Operating Temperature": "-40℃~+125℃",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C437367",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "d3633bc08f1745698a74cec597589567",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "IND-SMD_L1.6-W0.8-1",
+            "footprintUuid": "8d74409e62a2424981ccbf2fc73ffc4c",
+            "model3DName": "IND-SMD_L1.6-W0.8-1",
+            "model3DUuid": "c53e04ff6aeb4f98a8dd32c7ddaa416f",
+            "manufacturer": "muRata(村田)",
+            "manufacturerId": "LQW18CNR16J00D",
+            "supplier": "LCSC",
+            "supplierId": "C437367",
+            "otherProperty": {
+              "LCSC Part Name": "160nH ±5%",
+              "Supplier Part": "C437367",
+              "Manufacturer": "muRata(村田)",
+              "Manufacturer Part": "LQW18CNR16J00D",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Extended Part",
+              "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20191016/C437367_397461E80D86244659B73BD109111241.pdf",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "eecd98264729487cb94e71a1ae21f83a",
+              "Designator": "L?",
+              "Footprint": "8d74409e62a2424981ccbf2fc73ffc4c",
+              "3D Model": "c53e04ff6aeb4f98a8dd32c7ddaa416f",
+              "3D Model Title": "IND-SMD_L1.6-W0.8-1",
+              "3D Model Transform": "62.992,31.496,0,0,0,0,0,-0.005,0",
+              "Value": "160nH",
+              "Tolerance": "±5%",
+              "Rated Current": "1A",
+              "Saturation Current (Isat)": "-",
+              "DC Resistance (DCR)": "100mΩ",
+              "Q @ Freq": "-",
+              "Frequency - Self Resonant": "900MHz",
+              "Ratings": "-",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C19666",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "9d6a8d9b94504b8e8615128aa8b87628",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "C0603",
+            "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+            "model3DName": "C0603_L1.6-W0.8-H0.8",
+            "model3DUuid": "ac125912035d415993ca9572d50418b1",
+            "manufacturer": "SAMSUNG(三星)",
+            "manufacturerId": "CL10A475KO8NNNC",
+            "supplier": "LCSC",
+            "supplierId": "C19666",
+            "otherProperty": {
+              "LCSC Part Name": "4.7uF ±10% 16V",
+              "Supplier Part": "C19666",
+              "Manufacturer": "SAMSUNG(三星)",
+              "Manufacturer Part": "CL10A475KO8NNNC",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Basic Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/CL10A475KO8NNNC/20375.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "b57fd487f99d446e9826ddf73df1bc08",
+              "Designator": "C?",
+              "Footprint": "76d6c29a47804db487f8a92b2621751b",
+              "3D Model": "ac125912035d415993ca9572d50418b1",
+              "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+              "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+              "Value": "4.7uF",
+              "Tolerance": "±10%",
+              "Voltage Rating": "16V",
+              "Temperature Coefficient": "X5R",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C14663",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "96b39256cc3f4d80bd3b503deb4f3328",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "C0603",
+            "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+            "model3DName": "C0603_L1.6-W0.8-H0.8",
+            "model3DUuid": "ac125912035d415993ca9572d50418b1",
+            "manufacturer": "YAGEO(国巨)",
+            "manufacturerId": "CC0603KRX7R9BB104",
+            "supplier": "LCSC",
+            "supplierId": "C14663",
+            "otherProperty": {
+              "LCSC Part Name": "100nF ±10% 50V",
+              "Supplier Part": "C14663",
+              "Manufacturer": "YAGEO(国巨)",
+              "Manufacturer Part": "CC0603KRX7R9BB104",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Basic Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "061a2c804ac94030b09af596bddca03c",
+              "Designator": "C?",
+              "Footprint": "76d6c29a47804db487f8a92b2621751b",
+              "3D Model": "ac125912035d415993ca9572d50418b1",
+              "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+              "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+              "Value": "100nF",
+              "Tolerance": "±10%",
+              "Voltage Rating": "50V",
+              "Temperature Coefficient": "X7R",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C15849",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "f4744ff7405a46a48e360c2c6fadeca3",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "C0603",
+            "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+            "model3DName": "C0603_L1.6-W0.8-H0.8",
+            "model3DUuid": "ac125912035d415993ca9572d50418b1",
+            "manufacturer": "SAMSUNG(三星)",
+            "manufacturerId": "CL10A105KB8NNNC",
+            "supplier": "LCSC",
+            "supplierId": "C15849",
+            "otherProperty": {
+              "LCSC Part Name": "1uF ±10% 50V",
+              "Supplier Part": "C15849",
+              "Manufacturer": "SAMSUNG(三星)",
+              "Manufacturer Part": "CL10A105KB8NNNC",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Basic Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/CL10A105KB8NNNC/16531.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "e92a0c4e0c82442c95b9f681928ac7a5",
+              "Designator": "C?",
+              "Footprint": "76d6c29a47804db487f8a92b2621751b",
+              "3D Model": "ac125912035d415993ca9572d50418b1",
+              "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+              "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+              "Value": "1uF",
+              "Tolerance": "±10%",
+              "Voltage Rating": "50V",
+              "Temperature Coefficient": "X5R",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C23630",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "6190094a031a4d0abfa2344d5a476e28",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "C0603",
+            "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+            "model3DName": "C0603_L1.6-W0.8-H0.8",
+            "model3DUuid": "ac125912035d415993ca9572d50418b1",
+            "manufacturer": "SAMSUNG(三星)",
+            "manufacturerId": "CL10A225KO8NNNC",
+            "supplier": "LCSC",
+            "supplierId": "C23630",
+            "otherProperty": {
+              "LCSC Part Name": "2.2uF ±10% 16V",
+              "Supplier Part": "C23630",
+              "Manufacturer": "SAMSUNG(三星)",
+              "Manufacturer Part": "CL10A225KO8NNNC",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Basic Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/CL10A225KO8NNNC/24366.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "0a34d8376e93480098d57d024896cc28",
+              "Designator": "C?",
+              "Footprint": "76d6c29a47804db487f8a92b2621751b",
+              "3D Model": "ac125912035d415993ca9572d50418b1",
+              "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+              "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+              "Value": "2.2uF",
+              "Tolerance": "±10%",
+              "Voltage Rating": "16V",
+              "Temperature Coefficient": "X5R",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C519488",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "f15c2e69c7dd4481a33ebc804a23dce6",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "C0603",
+            "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+            "model3DName": "C0603_L1.6-W0.8-H0.8",
+            "model3DUuid": "ac125912035d415993ca9572d50418b1",
+            "manufacturer": "YAGEO(国巨)",
+            "manufacturerId": "CC0603FRNPO9BN130",
+            "supplier": "LCSC",
+            "supplierId": "C519488",
+            "otherProperty": {
+              "LCSC Part Name": "13pF ±1% 50V",
+              "Supplier Part": "C519488",
+              "Manufacturer": "YAGEO(国巨)",
+              "Manufacturer Part": "CC0603FRNPO9BN130",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Extended Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/CC0603FRNPO9BN130/536159.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "e1d4fbeb23d0407a9685af226b09fee8",
+              "Designator": "C?",
+              "Footprint": "76d6c29a47804db487f8a92b2621751b",
+              "3D Model": "ac125912035d415993ca9572d50418b1",
+              "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+              "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+              "Value": "13pF",
+              "Tolerance": "±1%",
+              "Voltage Rating": "50V",
+              "Temperature Coefficient": "NP0",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C519562",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "3627a315572e450e9da8bc3ae13a720d",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "C0603",
+            "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+            "model3DName": "C0603_L1.6-W0.8-H0.8",
+            "model3DUuid": "ac125912035d415993ca9572d50418b1",
+            "manufacturer": "YAGEO(国巨)",
+            "manufacturerId": "CC0603FRNPO9BN331",
+            "supplier": "LCSC",
+            "supplierId": "C519562",
+            "otherProperty": {
+              "LCSC Part Name": "330pF ±1% 50V",
+              "Supplier Part": "C519562",
+              "Manufacturer": "YAGEO(国巨)",
+              "Manufacturer Part": "CC0603FRNPO9BN331",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Extended Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/CC0603FRNPO9BN331/536233.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "24dedf1a2aa4473cb4523af5d92d2996",
+              "Designator": "C?",
+              "Footprint": "76d6c29a47804db487f8a92b2621751b",
+              "3D Model": "ac125912035d415993ca9572d50418b1",
+              "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+              "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+              "Value": "330pF",
+              "Tolerance": "±1%",
+              "Voltage Rating": "50V",
+              "Temperature Coefficient": "NP0",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C513699",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "50427b22ce51436abb7e72115f61d606",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "C0603",
+            "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+            "model3DName": "C0603_L1.6-W0.8-H0.8",
+            "model3DUuid": "ac125912035d415993ca9572d50418b1",
+            "manufacturer": "YAGEO(国巨)",
+            "manufacturerId": "CC0603FRNPO9BN680",
+            "supplier": "LCSC",
+            "supplierId": "C513699",
+            "otherProperty": {
+              "LCSC Part Name": "68pF ±1% 50V",
+              "Supplier Part": "C513699",
+              "Manufacturer": "YAGEO(国巨)",
+              "Manufacturer Part": "CC0603FRNPO9BN680",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Extended Part",
+              "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20211215/54733DF2632557A8AE50A8937E4FE63D.pdf",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "37b422695e744b8781b33178b2bb25cd",
+              "Designator": "C?",
+              "Footprint": "76d6c29a47804db487f8a92b2621751b",
+              "3D Model": "ac125912035d415993ca9572d50418b1",
+              "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+              "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+              "Value": "68pF",
+              "Tolerance": "±1%",
+              "Voltage Rated": "50V",
+              "Temperature Coefficient": "NP0",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C513648",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "1014f998604e4d7fbba159da7dc93d35",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "C0603",
+            "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+            "model3DName": "C0603_L1.6-W0.8-H0.8",
+            "model3DUuid": "ac125912035d415993ca9572d50418b1",
+            "manufacturer": "YAGEO(国巨)",
+            "manufacturerId": "CC0603FRNPO9BN101",
+            "supplier": "LCSC",
+            "supplierId": "C513648",
+            "otherProperty": {
+              "LCSC Part Name": "100pF ±1% 50V",
+              "Supplier Part": "C513648",
+              "Manufacturer": "YAGEO(国巨)",
+              "Manufacturer Part": "CC0603FRNPO9BN101",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Extended Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/CC0603FRNPO9BN101/528475.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "32e79bb0c9fd484ab170c97c38708fff",
+              "Designator": "C?",
+              "Footprint": "76d6c29a47804db487f8a92b2621751b",
+              "3D Model": "ac125912035d415993ca9572d50418b1",
+              "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+              "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+              "Value": "100pF",
+              "Tolerance": "±1%",
+              "Voltage Rating": "50V",
+              "Temperature Coefficient": "NP0",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C77026",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "230833b8d5c34ef6ad479034195157e9",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "C0603",
+            "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+            "model3DName": "C0603_L1.6-W0.8-H0.8",
+            "model3DUuid": "ac125912035d415993ca9572d50418b1",
+            "manufacturer": "muRata(村田)",
+            "manufacturerId": "GRM1885C1H102JA01D",
+            "supplier": "LCSC",
+            "supplierId": "C77026",
+            "otherProperty": {
+              "LCSC Part Name": "1nF ±5% 50V",
+              "Supplier Part": "C77026",
+              "Manufacturer": "muRata(村田)",
+              "Manufacturer Part": "GRM1885C1H102JA01D",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Extended Part",
+              "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200305/C490387_23319AE8C154DEB24C505E6C82A8106A.pdf",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "39460fd3f00b407b9ddd694a99e530d4",
+              "Designator": "C?",
+              "Footprint": "76d6c29a47804db487f8a92b2621751b",
+              "3D Model": "ac125912035d415993ca9572d50418b1",
+              "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+              "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+              "Value": "1nF",
+              "Tolerance": "±5%",
+              "Voltage Rated": "50V",
+              "Temperature Coefficient": "C0G",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C23162",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "0f0661658cdd4f45888ea39caf7e9650",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "R0603",
+            "footprintUuid": "50b4943912284dab97752312e589e9e2",
+            "model3DName": "R0603",
+            "model3DUuid": "fc143cca1e79419f9cd78b61e9279f08",
+            "manufacturer": "UNI-ROYAL(厚声)",
+            "manufacturerId": "0603WAF4701T5E",
+            "supplier": "LCSC",
+            "supplierId": "C23162",
+            "otherProperty": {
+              "LCSC Part Name": "厚膜电阻 4.7kΩ ±1%",
+              "Supplier Part": "C23162",
+              "Manufacturer": "UNI-ROYAL(厚声)",
+              "Manufacturer Part": "0603WAF4701T5E",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Basic Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF4701T5E/23889.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "f0d0fbaf53fd47efac1bc2b7375ab3ea",
+              "Designator": "R?",
+              "Footprint": "50b4943912284dab97752312e589e9e2",
+              "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+              "3D Model Title": "R0603",
+              "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+              "Type": "厚膜电阻",
+              "Value": "4.7kΩ",
+              "Tolerance": "±1%",
+              "Power(Watts)": "100mW",
+              "Voltage-Supply(Max)": "75V",
+              "Temperature Coefficient": "±100ppm/℃",
+              "Operating Temperature": "-55℃~+155℃",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C25804",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "b948db94476e4027ac8953235755ec96",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "R0603",
+            "footprintUuid": "50b4943912284dab97752312e589e9e2",
+            "model3DName": "R0603",
+            "model3DUuid": "fc143cca1e79419f9cd78b61e9279f08",
+            "manufacturer": "UNI-ROYAL(厚声)",
+            "manufacturerId": "0603WAF1002T5E",
+            "supplier": "LCSC",
+            "supplierId": "C25804",
+            "otherProperty": {
+              "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+              "Supplier Part": "C25804",
+              "Manufacturer": "UNI-ROYAL(厚声)",
+              "Manufacturer Part": "0603WAF1002T5E",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Basic Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "e23085a8f904493eb2ce369cbc1b267c",
+              "Designator": "R?",
+              "Footprint": "50b4943912284dab97752312e589e9e2",
+              "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+              "3D Model Title": "R0603",
+              "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+              "Type": "厚膜电阻",
+              "Value": "10kΩ",
+              "Tolerance": "±1%",
+              "Power(Watts)": "100mW",
+              "Voltage-Supply(Max)": "75V",
+              "Temperature Coefficient": "±100ppm/℃",
+              "Operating Temperature": "-55℃~+155℃",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C17952",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "3fe84dd9d7b1470fb2a7cb2d05dcebb8",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "R1206",
+            "footprintUuid": "5a1c051c2d374964995f659053b54f02",
+            "model3DName": "R1206_L3.2-W1.6-H0.6",
+            "model3DUuid": "89a1f13db2384da588040e0b3c55bf66",
+            "manufacturer": "UNI-ROYAL(厚声)",
+            "manufacturerId": "1206W4F270KT5E",
+            "supplier": "LCSC",
+            "supplierId": "C17952",
+            "otherProperty": {
+              "LCSC Part Name": "厚膜电阻 2.7Ω ±1%",
+              "Supplier Part": "C17952",
+              "Manufacturer": "UNI-ROYAL(厚声)",
+              "Manufacturer Part": "1206W4F270KT5E",
+              "Supplier Footprint": "1206",
+              "JLCPCB Part Class": "Extended Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/1206W4F270KT5E/18640.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "91175477c9674ed58131eb6e08757e0e",
+              "Designator": "R?",
+              "Footprint": "5a1c051c2d374964995f659053b54f02",
+              "3D Model": "89a1f13db2384da588040e0b3c55bf66",
+              "3D Model Title": "R1206_L3.2-W1.6-H0.6",
+              "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+              "Type": "厚膜电阻",
+              "Value": "2.7Ω",
+              "Tolerance": "±1%",
+              "Power(Watts)": "250mW",
+              "Voltage-Supply(Max)": "200V",
+              "Temperature Coefficient": "±200ppm/℃",
+              "Operating Temperature": "-55℃~+155℃",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C4190",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "98df714a70bd4b05a6b4009c95d1c8aa",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "R0603",
+            "footprintUuid": "50b4943912284dab97752312e589e9e2",
+            "model3DName": "R0603",
+            "model3DUuid": "fc143cca1e79419f9cd78b61e9279f08",
+            "manufacturer": "UNI-ROYAL(厚声)",
+            "manufacturerId": "0603WAF2201T5E",
+            "supplier": "LCSC",
+            "supplierId": "C4190",
+            "otherProperty": {
+              "LCSC Part Name": "厚膜电阻 2.2kΩ ±1%",
+              "Supplier Part": "C4190",
+              "Manufacturer": "UNI-ROYAL(厚声)",
+              "Manufacturer Part": "0603WAF2201T5E",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Basic Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF2201T5E/4597.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "47f5fbfdeb1b47d1892134fc19994816",
+              "Designator": "R?",
+              "Footprint": "50b4943912284dab97752312e589e9e2",
+              "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+              "3D Model Title": "R0603",
+              "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+              "Type": "厚膜电阻",
+              "Value": "2.2kΩ",
+              "Tolerance": "±1%",
+              "Power(Watts)": "100mW",
+              "Voltage-Supply(Max)": "75V",
+              "Temperature Coefficient": "±100ppm/℃",
+              "Operating Temperature": "-55℃~+155℃",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C23212",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "e2cd673089d84efc8ae5db715408598b",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "R0603",
+            "footprintUuid": "50b4943912284dab97752312e589e9e2",
+            "model3DName": "R0603",
+            "model3DUuid": "fc143cca1e79419f9cd78b61e9279f08",
+            "manufacturer": "UNI-ROYAL(厚声)",
+            "manufacturerId": "0603WAF6801T5E",
+            "supplier": "LCSC",
+            "supplierId": "C23212",
+            "otherProperty": {
+              "LCSC Part Name": "厚膜电阻 6.8kΩ ±1%",
+              "Supplier Part": "C23212",
+              "Manufacturer": "UNI-ROYAL(厚声)",
+              "Manufacturer Part": "0603WAF6801T5E",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Basic Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF6801T5E/23939.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "aebf32ecfe1749b0a8d81cbc7a9d746f",
+              "Designator": "R?",
+              "Footprint": "50b4943912284dab97752312e589e9e2",
+              "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+              "3D Model Title": "R0603",
+              "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+              "Type": "厚膜电阻",
+              "Value": "6.8kΩ",
+              "Tolerance": "±1%",
+              "Power(Watts)": "100mW",
+              "Voltage-Supply(Max)": "75V",
+              "Temperature Coefficient": "±100ppm/℃",
+              "Operating Temperature": "-55℃~+155℃",
+              "Name": "={Value}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C9900018349",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "62496d523f234310b180f0dce5988089",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "HDR-TH_8P-P2.54-V-M-3",
+            "footprintUuid": "968432f5da5b47499f55ecd8b1b8e739",
+            "model3DName": "HDR-TH_8P-P2.54-V-M-3",
+            "model3DUuid": "3d61472b84ef4447984f7dfef0e95d9b",
+            "manufacturer": "",
+            "manufacturerId": "TH2.54_8P_0.6",
+            "supplier": "LCSC",
+            "supplierId": "C9900018349",
+            "otherProperty": {
+              "LCSC Part Name": "TH2.54_8P_0.6",
+              "Supplier Part": "C9900018349",
+              "Manufacturer": "",
+              "Manufacturer Part": "TH2.54_8P_0.6",
+              "Supplier Footprint": "HDR-TH-8P",
+              "JLCPCB Part Class": "Extended Part",
+              "Datasheet": "",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "528d38a465ac4022a45e82d28bd961a1",
+              "Designator": "U?",
+              "Footprint": "968432f5da5b47499f55ecd8b1b8e739",
+              "3D Model": "3d61472b84ef4447984f7dfef0e95d9b",
+              "3D Model Title": "HDR-TH_8P-P2.54-V-M-3",
+              "3D Model Transform": "799.998,100,0,0,0,0,0,0,-157.48",
+              "Name": "={Manufacturer Part}"
+            }
+          }
+        ]
+      },
+      {
+        "code": "C9900010030",
+        "status": "fulfilled",
+        "value": [
+          {
+            "uuid": "75deb6b8f00547acbb71a567c2dd03b2",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "classification": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "libraryType": "3"
+            },
+            "ordinal": 0,
+            "footprintName": "HDR-TH_2P-P2.54-V-M",
+            "footprintUuid": "dab68a6adbcd41feaaacbb580297e3ac",
+            "model3DName": "HDR2.54-M-LI-1X2P",
+            "model3DUuid": "e35305ec3aa84b66b849f914b715e73f",
+            "manufacturer": "",
+            "manufacturerId": "HEAD2",
+            "supplier": "LCSC",
+            "supplierId": "C9900010030",
+            "otherProperty": {
+              "LCSC Part Name": "HEAD2",
+              "Supplier Part": "C9900010030",
+              "Manufacturer": "",
+              "Manufacturer Part": "HEAD2",
+              "Supplier Footprint": "HDR-TH_2P-P2.54",
+              "JLCPCB Part Class": "Extended Part",
+              "Datasheet": "",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "b8ddff194126419281f02611fb631a01",
+              "Designator": "U?",
+              "Footprint": "dab68a6adbcd41feaaacbb580297e3ac",
+              "3D Model": "e35305ec3aa84b66b849f914b715e73f",
+              "3D Model Title": "HDR2.54-M-LI-1X2P",
+              "3D Model Transform": "200,100,0,0,0,0,0,0,-118.11",
+              "Name": "={Manufacturer Part}"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "logs": [],
+  "durationMs": 425
+}

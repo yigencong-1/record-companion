@@ -1,0 +1,114 @@
+{
+  "status": "OFFLINE_CANDIDATE_EDA_DRC_AND_NEW_GERBER_REQUIRED",
+  "source_native": "<WORKSPACE>/local/engineering/electronics/nfc-pn7160-validation/eda/B-antenna-native.epcb",
+  "operation_zh": "保留两个接线焊孔；整条四匝线圈Y增加0.35mm，仅第一点接线锚点保留。过孔同移，底面回线前两点同移，末端焊孔锚点保留。",
+  "objects": [
+    {
+      "type": "VIA",
+      "id": "a8bd594ca1056fd0",
+      "x_mil": 169.2913,
+      "y_mil": 210.62992755905512,
+      "x_mm": 4.29999902,
+      "y_mm": 5.35000016
+    },
+    {
+      "type": "POLY",
+      "id": "f422c2ee4936c9a4",
+      "layer": 1,
+      "path_mil": [
+        86.6142,
+        51.1811,
+        "L",
+        86.6142,
+        100.39372755905512,
+        1645.6693,
+        100.39372755905512,
+        1645.6693,
+        1659.4488275590552,
+        86.6142,
+        1659.4488275590552,
+        86.6142,
+        127.95272755905512,
+        1618.1102,
+        127.95272755905512,
+        1618.1102,
+        1631.8897275590552,
+        114.1732,
+        1631.8897275590552,
+        114.1732,
+        155.51182755905512,
+        1590.5512,
+        155.51182755905512,
+        1590.5512,
+        1604.3307275590553,
+        141.7323,
+        1604.3307275590553,
+        141.7323,
+        183.07082755905512,
+        1562.9921,
+        183.07082755905512,
+        1562.9921,
+        1576.771627559055,
+        169.2913,
+        1576.771627559055,
+        169.2913,
+        210.62992755905512
+      ],
+      "width_mil": 15.748
+    },
+    {
+      "type": "POLY",
+      "id": "1f0773ed47cbae3c",
+      "layer": 2,
+      "path_mil": [
+        169.2913,
+        210.62992755905512,
+        "L",
+        196.8504,
+        183.07082755905512,
+        196.8504,
+        51.1811
+      ],
+      "width_mil": 15.748
+    }
+  ],
+  "geometry_after": {
+    "desired_path": {
+      "pad1_to_top_coil": true,
+      "top_coil_to_via": true,
+      "bottom_via_to_pad2": true,
+      "full_terminal_path_present": true
+    },
+    "unintended_top_terminal_short": false,
+    "pad2_closest_top_stroke": {
+      "segment": 1,
+      "a_mm": [
+        2.20000068,
+        2.55000068
+      ],
+      "b_mm": [
+        41.80000022,
+        2.55000068
+      ],
+      "signed_pad2_to_trace_gap_mm": 0.29943114000000004
+    },
+    "minimum_nonadjacent_trace_gap": {
+      "segments": [
+        12,
+        15
+      ],
+      "gap_mm": 0.2999993999999995
+    },
+    "minimum_copper_to_board_edge_mm": 0.54942994,
+    "top_copper_components": 2,
+    "bottom_copper_components": 2,
+    "copper_bounds_mm": [
+      1.4490699999999996,
+      0.54942994,
+      41.99999982,
+      42.34999982
+    ]
+  },
+  "required_minimum_pad2_trace_gap_mm": 0.25,
+  "required_minimum_copper_to_edge_mm": 0.3
+}

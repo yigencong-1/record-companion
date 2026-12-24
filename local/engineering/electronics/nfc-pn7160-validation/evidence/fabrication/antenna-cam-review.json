@@ -1,0 +1,282 @@
+{
+  "status": "CAM_GEOMETRY_REVIEWED",
+  "inputs": {
+    "zip": "<TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/RC07-B-Antenna-Free-Gerber.zip",
+    "native": "<TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/antenna-cam-fixed-audit/B-antenna-after-fix-native.epcb",
+    "source_evidence": "<TASK_TEMP_DIRECTORY>/nfc-redesign-20261010/apply-antenna-fix-result.json"
+  },
+  "members": [
+    {
+      "name": "Gerber_TopLayer.GTL",
+      "size_bytes": 1275
+    },
+    {
+      "name": "Gerber_BottomLayer.GBL",
+      "size_bytes": 902
+    },
+    {
+      "name": "Gerber_TopSilkscreenLayer.GTO",
+      "size_bytes": 627
+    },
+    {
+      "name": "Gerber_BottomSilkscreenLayer.GBO",
+      "size_bytes": 630
+    },
+    {
+      "name": "Gerber_TopSolderMaskLayer.GTS",
+      "size_bytes": 706
+    },
+    {
+      "name": "Gerber_BottomSolderMaskLayer.GBS",
+      "size_bytes": 709
+    },
+    {
+      "name": "Gerber_BoardOutlineLayer.GKO",
+      "size_bytes": 739
+    },
+    {
+      "name": "Gerber_DrillDrawingLayer.GDD",
+      "size_bytes": 55771
+    },
+    {
+      "name": "Drill_PTH_Through.DRL",
+      "size_bytes": 288
+    },
+    {
+      "name": "Drill_PTH_Through_Via.DRL",
+      "size_bytes": 218
+    },
+    {
+      "name": "PCB下单必读.txt",
+      "size_bytes": 94
+    }
+  ],
+  "checks": {
+    "native_vs_api_source_equal": true,
+    "readback_layers": 2,
+    "readback_drc": [],
+    "source_evidence": {
+      "type": "OFFICIAL_API_SOURCE_AFTER_SAVE",
+      "saved": true,
+      "reopen_verified": false,
+      "layer_count_basis": "Two-layer antenna baseline; edits only two POLY and one VIA, CAM has two copper layers."
+    },
+    "Gerber_TopLayer.GTL_strokes": {
+      "pass": true,
+      "count": 17,
+      "maximum_coordinate_or_size_delta_mm": 1.0200000000182285e-06,
+      "tolerance_mm": 3e-06
+    },
+    "Gerber_TopLayer.GTL_flashes": {
+      "pass": true,
+      "count": 3,
+      "maximum_coordinate_or_size_delta_mm": 5.400000002708794e-07,
+      "tolerance_mm": 3e-06
+    },
+    "Gerber_BottomLayer.GBL_strokes": {
+      "pass": true,
+      "count": 2,
+      "maximum_coordinate_or_size_delta_mm": 6.800000003082118e-07,
+      "tolerance_mm": 3e-06
+    },
+    "Gerber_BottomLayer.GBL_flashes": {
+      "pass": true,
+      "count": 3,
+      "maximum_coordinate_or_size_delta_mm": 5.400000002708794e-07,
+      "tolerance_mm": 3e-06
+    },
+    "Gerber_BoardOutlineLayer.GKO_strokes": {
+      "pass": true,
+      "count": 4,
+      "maximum_coordinate_or_size_delta_mm": 1.0000000116860974e-07,
+      "tolerance_mm": 3e-06
+    },
+    "complete_PTH_drill": {
+      "pass": true,
+      "count": 3,
+      "maximum_coordinate_or_size_delta_mm": 5.400000002708794e-07,
+      "tolerance_mm": 3e-06
+    },
+    "Gerber_TopSolderMaskLayer.GTS": {
+      "pass": true,
+      "count": 2,
+      "maximum_coordinate_or_size_delta_mm": 6.000000007944095e-08,
+      "tolerance_mm": 3e-06,
+      "stroke_count": 0
+    },
+    "Gerber_BottomSolderMaskLayer.GBS": {
+      "pass": true,
+      "count": 2,
+      "maximum_coordinate_or_size_delta_mm": 6.000000007944095e-08,
+      "tolerance_mm": 3e-06,
+      "stroke_count": 0
+    }
+  },
+  "outline": {
+    "closed": true,
+    "valid": true,
+    "bounds_mm": [
+      0.0,
+      0.0,
+      44.000001,
+      44.000001
+    ],
+    "area_mm2": 1936.0000880000007
+  },
+  "layer_geometry": {
+    "Gerber_TopLayer.GTL": {
+      "stroke_count": 17,
+      "flash_count": 3
+    },
+    "Gerber_BottomLayer.GBL": {
+      "stroke_count": 2,
+      "flash_count": 3
+    },
+    "Gerber_TopSilkscreenLayer.GTO": {
+      "stroke_count": 0,
+      "flash_count": 0
+    },
+    "Gerber_BottomSilkscreenLayer.GBO": {
+      "stroke_count": 0,
+      "flash_count": 0
+    },
+    "Gerber_TopSolderMaskLayer.GTS": {
+      "stroke_count": 0,
+      "flash_count": 2
+    },
+    "Gerber_BottomSolderMaskLayer.GBS": {
+      "stroke_count": 0,
+      "flash_count": 2
+    },
+    "Gerber_BoardOutlineLayer.GKO": {
+      "stroke_count": 4,
+      "flash_count": 0
+    }
+  },
+  "drills": {
+    "per_file": {
+      "Drill_PTH_Through.DRL": [
+        {
+          "x": 4.299999,
+          "y": 5.35,
+          "d": 0.29972
+        },
+        {
+          "x": 2.19964,
+          "y": 1.3,
+          "d": 0.700001
+        },
+        {
+          "x": 5.00126,
+          "y": 1.3,
+          "d": 0.700001
+        }
+      ],
+      "Drill_PTH_Through_Via.DRL": [
+        {
+          "x": 4.299999,
+          "y": 5.35,
+          "d": 0.29972
+        }
+      ]
+    },
+    "unique_physical_holes": [
+      {
+        "x": 4.299999,
+        "y": 5.35,
+        "d": 0.29972
+      },
+      {
+        "x": 2.19964,
+        "y": 1.3,
+        "d": 0.700001
+      },
+      {
+        "x": 5.00126,
+        "y": 1.3,
+        "d": 0.700001
+      }
+    ],
+    "duplicate_entries": [
+      {
+        "files": [
+          "Drill_PTH_Through.DRL",
+          "Drill_PTH_Through_Via.DRL"
+        ],
+        "hole": {
+          "x": 4.299999,
+          "y": 5.35,
+          "d": 0.29972
+        }
+      }
+    ]
+  },
+  "geometry_findings": {
+    "desired_path": {
+      "pad1_to_top_coil": true,
+      "top_coil_to_via": true,
+      "bottom_via_to_pad2": true,
+      "full_terminal_path_present": true
+    },
+    "unintended_top_terminal_short": false,
+    "pad2_closest_top_stroke": {
+      "segment": 1,
+      "a_mm": [
+        2.200001,
+        2.550001
+      ],
+      "b_mm": [
+        41.8,
+        2.550001
+      ],
+      "signed_pad2_to_trace_gap_mm": 0.29943156000000004
+    },
+    "minimum_nonadjacent_trace_gap": {
+      "segments": [
+        0,
+        4
+      ],
+      "gap_mm": 0.2999989999999999
+    },
+    "minimum_copper_to_board_edge_mm": 0.5494300000000001,
+    "top_copper_components": 2,
+    "bottom_copper_components": 2,
+    "copper_bounds_mm": [
+      1.44907,
+      0.5494300000000001,
+      41.999999499999994,
+      42.349999499999996
+    ]
+  },
+  "issues": [
+    {
+      "severity": "WARNING",
+      "code": "DUPLICATE_VIA_DRILL_FILE",
+      "message_zh": "完整PTH钻孔文件已包含过孔；Via专用文件又列同一孔。制造导入应避免重复处理。",
+      "duplicates": [
+        {
+          "files": [
+            "Drill_PTH_Through.DRL",
+            "Drill_PTH_Through_Via.DRL"
+          ],
+          "hole": {
+            "x": 4.299999,
+            "y": 5.35,
+            "d": 0.29972
+          }
+        }
+      ]
+    }
+  ],
+  "notes_zh": [
+    "两面丝印均无绘制对象，与原生无TEXT/丝印POLY一致。",
+    "焊膏文件未导出；天线只有两个通孔接线焊盘，不包含SMD焊盘。",
+    "过孔两面阻焊不开窗，两个接线孔两面开窗直径1.60274mm，单边扩展0.0508mm。",
+    "GDD仅作为钻孔标注图，不作为制造钻孔文件。"
+  ],
+  "limits_zh": [
+    "仅审阅RS274X实际使用的圆孔径、直线描边、闪光及Excellon圆孔；未进行第三方CAM引擎解析。",
+    "几何审阅不验证射频电感、Q值、谐振、阻抗、匹配参数或真实读卡效果。",
+    "整网ANT_LOOP的EDA DRC不能排除同网线圈旁路。"
+  ]
+}

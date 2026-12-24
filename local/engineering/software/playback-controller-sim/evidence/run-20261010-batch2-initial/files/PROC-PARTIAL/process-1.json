@@ -1,0 +1,8 @@
+{
+  "command": "PUBLISH_MEDIA",
+  "request_id": "partial",
+  "payload": {
+    "track_id": "t1",
+    "upload_id": "41dbf5b5a4ba4d4e99ab8fce1b418fb4"
+  }
+}

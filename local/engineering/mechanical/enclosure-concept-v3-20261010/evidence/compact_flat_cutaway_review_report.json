@@ -1,0 +1,903 @@
+{
+  "model": {
+    "title": "record-companion_v3_compact_flat_cutaway.SLDASM",
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v3-20261010/record-companion_v3_compact_flat_cutaway.SLDASM",
+    "type": 2,
+    "feature_count": 112,
+    "features": [
+      {
+        "name": "收藏",
+        "type": "FavoriteFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "历史记录",
+        "type": "HistoryFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "选择集",
+        "type": "SelectionSetFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "传感器",
+        "type": "SensorFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "设计活页夹",
+        "type": "DocsFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "注解",
+        "type": "DetailCabinet",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "标注",
+        "type": "InkMarkupFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "光源与相机",
+        "type": "EnvFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "备注",
+        "type": "CommentsFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "方程式",
+        "type": "EqnFolder",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "前视基准面",
+        "type": "RefPlane",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "上视基准面",
+        "type": "RefPlane",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "右视基准面",
+        "type": "RefPlane",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "原点",
+        "type": "OriginProfileFeature",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_compact_floor_center-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_compact_floor_side-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_compact_side-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_divider-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_baffle-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_rear_cell-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_flange-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_front_rim-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_cone-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_surround-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_neck-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_back_envelope-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_terminal_envelope-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_terminal_envelope-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_fastener-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_fastener-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_fastener-3",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_fastener-4",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_ledge-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_ledge-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_compact_floor_side-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_compact_side-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_divider-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_baffle-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_rear_cell-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_flange-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_front_rim-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_cone-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_surround-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_neck-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_back_envelope-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_terminal_envelope-3",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_terminal_envelope-4",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_fastener-5",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_fastener-6",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_fastener-7",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_speaker_fastener-8",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_ledge-3",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_ledge-4",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_compact_rear_header-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_compact_rear_jamb-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_compact_rear_jamb-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_compact_rear_strip-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_usb_fixed_reference-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_frame_post-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_frame_post-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_frame_post-3",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_frame_post-4",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_compact_bridge-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_bearing_holder-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_bearing_626-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_bearing_626-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_thrust_seat-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_thrust_F6_14M-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_collar-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_hub-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_carrier-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_record-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_record_label-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_shaft_6mm-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_coupler_lower-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_coupler_upper-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_motor_1596_body-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_motor_3mm_shaft-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_motor_shelf-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_motor_side-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_motor_side-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_motor_leg-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_motor_leg-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_light_base-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_light_inner_wall-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_light_outer_wall-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_led_install_band-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_diffuser-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_battery_tray-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_battery_side-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_battery_side-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_battery_5035-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_power_reserve-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_mainboard_120_90-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_board_post-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_board_post-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_board_post-3",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_board_post-4",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_amp_DFR0954-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_amp_DFR0954-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_sd_SD3947-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_nfc_PN7160-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_foot-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_foot-2",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_foot-3",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_foot-4",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_flat_base-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_flat_rim-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_flat_antenna-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_flat_window-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "v3_thick_birthday-1",
+        "type": "Reference",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      },
+      {
+        "name": "配合",
+        "type": "MateGroup",
+        "error_code": 0,
+        "is_warning": false,
+        "health_status": "healthy"
+      }
+    ],
+    "faulty_features": [],
+    "warning_features": [],
+    "unknown_feature_health": []
+  },
+  "cad_spec": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": null,
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [],
+    "cylindrical_faces": [],
+    "errors": [],
+    "unsupported_doc_type": 2,
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "sketch_quality": null,
+  "interference": {
+    "status": "pass",
+    "interference_count": 0,
+    "items": [],
+    "severity": "none",
+    "manual_review_required": true,
+    "options": {
+      "treat_subassemblies_as_components": false,
+      "treat_coincidence_as_interference": false,
+      "ignore_hidden_bodies": false,
+      "show_ignored_interferences": true,
+      "include_multibody_part_interferences": false
+    },
+    "errors": [],
+    "max_volume_mm3": null
+  },
+  "drawing_structure": null,
+  "drawing_layout": null,
+  "previews": [
+    {
+      "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v3-20261010/evidence/compact_flat_cutaway_isometric.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 271,
+      "dark_pixel_ratio": 1.0,
+      "likely_blank": false
+    },
+    {
+      "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v3-20261010/evidence/compact_flat_cutaway_front.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 230,
+      "dark_pixel_ratio": 0.9801432291666666,
+      "likely_blank": false
+    },
+    {
+      "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v3-20261010/evidence/compact_flat_cutaway_top.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 160,
+      "dark_pixel_ratio": 1.0,
+      "likely_blank": false
+    },
+    {
+      "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v3-20261010/evidence/compact_flat_cutaway_right.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 251,
+      "dark_pixel_ratio": 1.0,
+      "likely_blank": false
+    }
+  ],
+  "expected_outputs": [
+    {
+      "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v3-20261010/record-companion_v3_compact_flat_cutaway.SLDASM",
+      "exists": true,
+      "size_bytes": 296920
+    }
+  ],
+  "checks": {
+    "rebuild_succeeded": true,
+    "model_available": true,
+    "previews_created": true,
+    "previews_not_blank": true,
+    "expected_outputs_exist": true,
+    "feature_summary_available": true,
+    "geometry_measurements_available": false,
+    "geometry_measurements_error_free": true,
+    "feature_errors_absent": true
+  },
+  "review_notes": [
+    "人工或视觉模型仍需检查预览图中的主体、比例、方向、关键部件、重叠/悬空问题。",
+    "若 previews_not_blank 为 false，优先检查视图缩放、模型是否为空、SaveBMP 是否成功。",
+    "若 expected_outputs_exist 为 false，优先检查保存/导出路径和 COM 错误码。"
+  ],
+  "evaluation": {
+    "status": "pass",
+    "score": 100,
+    "issues": [],
+    "recommendations": [],
+    "manual_review_required": true,
+    "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+  },
+  "summary_path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v3-20261010/evidence/compact_flat_cutaway_review_summary.md"
+}

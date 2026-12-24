@@ -1,0 +1,338 @@
+{
+  "status": "CAD_layout_screen_only",
+  "acoustic": {
+    "air_size_mm": [
+      80,
+      98,
+      172
+    ],
+    "gross_volume_l_each": 1.34848,
+    "deductions": [
+      {
+        "name": "speaker_back_envelope",
+        "quantity": 1,
+        "volume_mm3_each": 97817.885499,
+        "fraction_inside_air": 1
+      },
+      {
+        "name": "speaker_terminal_envelope",
+        "quantity": 2,
+        "volume_mm3_each": 140.0,
+        "fraction_inside_air": 1
+      },
+      {
+        "name": "ledge",
+        "quantity": 2,
+        "volume_mm3_each": 2752.0,
+        "fraction_inside_air": 1
+      },
+      {
+        "name": "speaker_fastener",
+        "quantity": 4,
+        "volume_mm3_each": 81.430082,
+        "fraction_inside_air": 0.25,
+        "clip_note": "原生8mm长钉位于depth -3..5；原始空气depth 3..175，恒截面2mm在空气内。"
+      }
+    ],
+    "modeled_displacement_l_each": 0.103683315581,
+    "remaining_after_modeled_displacement_l_each": 1.2447966844190002,
+    "actual_net_volume_l_each": null,
+    "unknown_displacement": [
+      "真实驱动单元与圆柱占位的排量差",
+      "线束、护套、密封、接缝、最终紧固及额外支架"
+    ],
+    "target_formula": "Vfinal = Vremaining - Dunknown; fill_to_target = Vremaining - Dunknown - Vtarget (must be nonnegative)",
+    "boundary": "BRep排量来自每个零件保存重开后的IMassProperty.Volume；原始空气是壁内面限定的长方体。吸声棉不按实体填块扣减。模型的简化振膜/悬边只表达封闭通路，不证明实物密封。"
+  },
+  "candidates": {
+    "baseline": {
+      "shell_mm": [
+        356,
+        210,
+        108
+      ],
+      "shell_box_l": 8.07408,
+      "central_width_mm": 184,
+      "mainboard_mm": [
+        120,
+        4,
+        90
+      ],
+      "each_audio_air_mm": [
+        80,
+        98,
+        172
+      ],
+      "board_to_rear_inner_wall_mm": 15
+    },
+    "compact": {
+      "shell_mm": [
+        336,
+        202,
+        108
+      ],
+      "shell_box_l": 7.330176,
+      "central_width_mm": 164,
+      "mainboard_mm": [
+        120,
+        4,
+        90
+      ],
+      "each_audio_air_mm": [
+        80,
+        98,
+        172
+      ],
+      "board_to_rear_inner_wall_mm": 7
+    }
+  },
+  "compact_shell_box_reduction_percent": 9.213483146067425,
+  "maintenance": {
+    "mainboard_to_rear": {
+      "bbox_x_height_depth_mm": [
+        [
+          -60,
+          60
+        ],
+        [
+          43,
+          61
+        ],
+        [
+          102,
+          302
+        ]
+      ],
+      "operation": "先拔连接线、卸中央后盖及固定；含SD/功放高度的假设板组向后抽。连接器与工具空间尚待真实输入。",
+      "excluded_moving_or_removed_parts": [
+        "amp_DFR0954",
+        "compact_rear_hatch",
+        "mainboard_120_90",
+        "sd_SD3947"
+      ],
+      "AABB_obstacle_candidates": [],
+      "status": "clear_in_layout_screen",
+      "actual_disassembly": "NOT_TESTED"
+    },
+    "battery_tray_down": {
+      "bbox_x_height_depth_mm": [
+        [
+          -71.5,
+          1.5
+        ],
+        [
+          -90,
+          32
+        ],
+        [
+          17,
+          78
+        ]
+      ],
+      "operation": "机身抬起至少90mm；先拔电池线、卸底盖及托架固定；整组向下拆出。底框AABB覆盖开口，所以由原生76x63矩形孔与73x61托架尺寸另核。",
+      "excluded_moving_or_removed_parts": [
+        "battery_5035",
+        "battery_bottom_hatch",
+        "battery_side",
+        "battery_tray",
+        "compact_floor_center"
+      ],
+      "AABB_obstacle_candidates": [],
+      "status": "clear_in_layout_screen",
+      "actual_disassembly": "NOT_TESTED"
+    },
+    "rear_hatch_straight_out": {
+      "bbox_x_height_depth_mm": [
+        [
+          -78.0,
+          78.0
+        ],
+        [
+          4,
+          76
+        ],
+        [
+          199,
+          232
+        ]
+      ],
+      "operation": "下部中央维护盖向后退出30mm；上部固定Type-C不随盖移动。",
+      "excluded_moving_or_removed_parts": [
+        "compact_rear_hatch"
+      ],
+      "AABB_obstacle_candidates": [],
+      "status": "clear_in_layout_screen",
+      "actual_disassembly": "NOT_TESTED"
+    },
+    "usb_plug_and_bend": {
+      "bbox_x_height_depth_mm": [
+        [
+          -8,
+          8
+        ],
+        [
+          85,
+          97
+        ],
+        [
+          205,
+          277
+        ]
+      ],
+      "operation": "16x12插件截面、直插35mm及后方总75mm为维护占位假设；实际接头/弯线到手后重核。",
+      "excluded_moving_or_removed_parts": [],
+      "AABB_obstacle_candidates": [],
+      "status": "clear_in_layout_screen",
+      "actual_disassembly": "NOT_TESTED"
+    }
+  },
+  "card_and_clasp_sweeps": {
+    "baseline_flat": {
+      "anchor_x_height_depth_mm": [
+        135.0,
+        116.5,
+        168
+      ],
+      "sweep_radius_mm": 70.46453008429134,
+      "disc_and_fixed_light_outer_radius_mm": 78,
+      "minimum_planar_clearance_mm": 22.967672258209063,
+      "status": "clear_in_conservative_planar_screen",
+      "RF_status": "NOT_TESTED",
+      "boundary": "70mm长软带+扣具，以及15mm宽/6mm厚扣具形成70.47mm半径保守球。仅保证此理想包络未碰半径78的盘/灯圆柱；不等于RF安全距或真实运动通过。",
+      "200mm_dependency": {
+        "record_radius_mm": 100,
+        "assumed_light_frame_radius_mm": 103,
+        "clearance_mm": -2.0323277417909367,
+        "status": "reposition_dock_or_constrain_strap_required",
+        "note": "仅依赖筛查；200mm盘、光框103半径及同一布局不是已建装配。"
+      },
+      "card_pose_assumption": "采用已保存固定装配的居中卡姿态；未覆盖卡在宽导向内平移、倾斜及卡座紧固变化。需在最终导向与真实取放中重核。"
+    },
+    "baseline_slot": {
+      "anchor_x_height_depth_mm": [
+        135.0,
+        157,
+        150
+      ],
+      "sweep_radius_mm": 70.46453008429134,
+      "disc_and_fixed_light_outer_radius_mm": 78,
+      "minimum_planar_clearance_mm": 15.01329715842681,
+      "status": "clear_in_conservative_planar_screen",
+      "RF_status": "NOT_TESTED",
+      "boundary": "70mm长软带+扣具，以及15mm宽/6mm厚扣具形成70.47mm半径保守球。仅保证此理想包络未碰半径78的盘/灯圆柱；不等于RF安全距或真实运动通过。",
+      "200mm_dependency": {
+        "record_radius_mm": 100,
+        "assumed_light_frame_radius_mm": 103,
+        "clearance_mm": -9.98670284157319,
+        "status": "reposition_dock_or_constrain_strap_required",
+        "note": "仅依赖筛查；200mm盘、光框103半径及同一布局不是已建装配。"
+      },
+      "card_pose_assumption": "采用已保存固定装配的居中卡姿态；未覆盖卡在宽导向内平移、倾斜及卡座紧固变化。需在最终导向与真实取放中重核。"
+    },
+    "compact_flat": {
+      "anchor_x_height_depth_mm": [
+        125.0,
+        116.5,
+        168
+      ],
+      "sweep_radius_mm": 70.46453008429134,
+      "disc_and_fixed_light_outer_radius_mm": 78,
+      "minimum_planar_clearance_mm": 14.289886138433616,
+      "status": "clear_in_conservative_planar_screen",
+      "RF_status": "NOT_TESTED",
+      "boundary": "70mm长软带+扣具，以及15mm宽/6mm厚扣具形成70.47mm半径保守球。仅保证此理想包络未碰半径78的盘/灯圆柱；不等于RF安全距或真实运动通过。",
+      "200mm_dependency": {
+        "record_radius_mm": 100,
+        "assumed_light_frame_radius_mm": 103,
+        "clearance_mm": -10.710113861566384,
+        "status": "reposition_dock_or_constrain_strap_required",
+        "note": "仅依赖筛查；200mm盘、光框103半径及同一布局不是已建装配。"
+      },
+      "card_pose_assumption": "采用已保存固定装配的居中卡姿态；未覆盖卡在宽导向内平移、倾斜及卡座紧固变化。需在最终导向与真实取放中重核。"
+    },
+    "compact_slot": {
+      "anchor_x_height_depth_mm": [
+        125.0,
+        157,
+        150
+      ],
+      "sweep_radius_mm": 70.46453008429134,
+      "disc_and_fixed_light_outer_radius_mm": 78,
+      "minimum_planar_clearance_mm": 5.888960320039985,
+      "status": "clear_in_conservative_planar_screen",
+      "RF_status": "NOT_TESTED",
+      "boundary": "70mm长软带+扣具，以及15mm宽/6mm厚扣具形成70.47mm半径保守球。仅保证此理想包络未碰半径78的盘/灯圆柱；不等于RF安全距或真实运动通过。",
+      "200mm_dependency": {
+        "record_radius_mm": 100,
+        "assumed_light_frame_radius_mm": 103,
+        "clearance_mm": -19.111039679960015,
+        "status": "reposition_dock_or_constrain_strap_required",
+        "note": "仅依赖筛查；200mm盘、光框103半径及同一布局不是已建装配。"
+      },
+      "card_pose_assumption": "采用已保存固定装配的居中卡姿态；未覆盖卡在宽导向内平移、倾斜及卡座紧固变化。需在最终导向与真实取放中重核。"
+    }
+  },
+  "card_distance_chain": {
+    "formula": "D=d_card+d_seat+g",
+    "d_card_mm": null,
+    "flat_window_mm": 1.5,
+    "slot_wall_mm": 3,
+    "slot_card_face_to_wall_mm": 0.35,
+    "antenna_placeholder_thickness_mm": 1.5,
+    "RF_status": "NOT_TESTED"
+  },
+  "static_clearances_mm": {
+    "carrier_to_diffuser": 6,
+    "record_to_diffuser": 8,
+    "thick_card_to_slot_total": 0.7,
+    "thin_window_to_slot_total": 1.9,
+    "bearing_outer_radial_candidate": 0.1,
+    "shaft_to_bearing_nominal_radial": 0,
+    "note": "目录6mm轴承孔与6mm轴按名义相接；实际轴公差、轴承配合和座配合未冻结。"
+  },
+  "motion_stack": {
+    "shaft_mm": [
+      6,
+      75
+    ],
+    "bearing_centers_height_mm": [
+      87,
+      105
+    ],
+    "motor_body_height_mm": [
+      22,
+      51.1
+    ],
+    "motor_shaft_height_mm": [
+      51.1,
+      61.1
+    ],
+    "coupler_height_mm": [
+      52,
+      77
+    ],
+    "independent_shaft_height_mm": [
+      65,
+      140
+    ],
+    "carrier_height_mm": [
+      133,
+      135
+    ],
+    "record_height_mm": [
+      135,
+      137
+    ],
+    "diffuser_height_mm": [
+      125,
+      127
+    ],
+    "changes": "70mm轴增至75mm对照；承载盘4mm旧占位改2mm片材候选；金属承座/防脱/紧固细节尚未冻结。"
+  },
+  "test_limits": [
+    "没有实物声音、NFC、机械运动、受力、温升及拆装证据",
+    "固定装配零干涉只覆盖已建实体",
+    "主板/电源/天线/线缆/工具占位仍需准确输入",
+    "带原壳的声音对照路线不是本版密闭腔里的第二个封装"
+  ]
+}

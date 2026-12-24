@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "solidworks_STEP_roundtrip_solids": 53,
+  "all_valid": true,
+  "extent_mm": [
+    400.0,
+    260.0,
+    152.0
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "assembly": "record-companion_v3_slot_dock_section.SLDASM",
+  "component_count": 7,
+  "placements": [
+    {
+      "part": "slot_floor_half",
+      "position_mm": [
+        125.0,
+        109.5,
+        141.5
+      ],
+      "rotation_x_rad": 0,
+      "flip_local_xy": false,
+      "label": "slot_pedestal_to_fixed_deck",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.125,
+        0.1095,
+        -0.1415,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_slot_floor_half.SLDPRT"
+    },
+    {
+      "part": "slot_floor_half",
+      "position_mm": [
+        125.0,
+        112.5,
+        141.5
+      ],
+      "rotation_x_rad": 0,
+      "flip_local_xy": false,
+      "label": "slot_floor",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.125,
+        0.1125,
+        -0.1415,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_slot_floor_half.SLDPRT"
+    },
+    {
+      "part": "slot_wall_half",
+      "position_mm": [
+        125.0,
+        121,
+        144.9
+      ],
+      "rotation_x_rad": 0,
+      "flip_local_xy": false,
+      "label": "slot_front_wall",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.125,
+        0.121,
+        -0.1449,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_slot_wall_half.SLDPRT"
+    },
+    {
+      "part": "slot_wall_half",
+      "position_mm": [
+        125.0,
+        121,
+        152.1
+      ],
+      "rotation_x_rad": 0,
+      "flip_local_xy": false,
+      "label": "slot_rear_wall",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.125,
+        0.121,
+        -0.15209999999999999,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_slot_wall_half.SLDPRT"
+    },
+    {
+      "part": "slot_antenna_half",
+      "position_mm": [
+        125.0,
+        136,
+        155.2
+      ],
+      "rotation_x_rad": 0,
+      "flip_local_xy": false,
+      "label": "slot_antenna",
+      "role": "assumed_device",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.125,
+        0.136,
+        -0.15519999999999998,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_slot_antenna_half.SLDPRT"
+    },
+    {
+      "part": "slot_reader_cover_half",
+      "position_mm": [
+        125.0,
+        136,
+        156.7
+      ],
+      "rotation_x_rad": 0,
+      "flip_local_xy": false,
+      "label": "slot_reader_cover",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.125,
+        0.136,
+        -0.15669999999999998,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_slot_reader_cover_half.SLDPRT"
+    },
+    {
+      "part": "thick_round_half",
+      "position_mm": [
+        125.0,
+        139,
+        148.25
+      ],
+      "rotation_x_rad": 0,
+      "flip_local_xy": false,
+      "label": "3p5mm_card_envelope",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.125,
+        0.139,
+        -0.14825,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_thick_round_half.SLDPRT"
+    }
+  ],
+  "checks": {
+    "rebuild_succeeded": true,
+    "model_available": true,
+    "previews_created": true,
+    "previews_not_blank": true,
+    "expected_outputs_exist": true,
+    "feature_summary_available": true,
+    "geometry_measurements_available": false,
+    "geometry_measurements_error_free": true,
+    "feature_errors_absent": true
+  },
+  "interference": {
+    "status": "pass",
+    "interference_count": 0,
+    "items": [],
+    "severity": "none",
+    "manual_review_required": true,
+    "options": {
+      "treat_subassemblies_as_components": false,
+      "treat_coincidence_as_interference": false,
+      "ignore_hidden_bodies": false,
+      "show_ignored_interferences": true,
+      "include_multibody_part_interferences": false
+    },
+    "errors": [],
+    "max_volume_mm3": null
+  },
+  "review_status": "pass",
+  "report": "evidence\\slot_dock_section_review_report.json"
+}

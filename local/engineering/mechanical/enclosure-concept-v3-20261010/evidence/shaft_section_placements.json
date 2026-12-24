@@ -1,0 +1,624 @@
+{
+  "assembly": "record-companion_v3_shaft_section.SLDASM",
+  "component_count": 19,
+  "placements": [
+    {
+      "part": "bearing_holder_half",
+      "position_mm": [
+        -15,
+        81,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "bearing_holder_81",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.081,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_bearing_holder_half.SLDPRT"
+    },
+    {
+      "part": "bearing_626_half",
+      "position_mm": [
+        -15,
+        84,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "bearing_626_84",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.084,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_bearing_626_half.SLDPRT"
+    },
+    {
+      "part": "bearing_626_half",
+      "position_mm": [
+        -15,
+        102,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "bearing_626_102",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.102,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_bearing_626_half.SLDPRT"
+    },
+    {
+      "part": "thrust_seat_half",
+      "position_mm": [
+        -15,
+        110,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "thrust_seat_110",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.11,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_thrust_seat_half.SLDPRT"
+    },
+    {
+      "part": "thrust_F6_14M_half",
+      "position_mm": [
+        -15,
+        113,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "thrust_F6_14M_113",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.113,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_thrust_F6_14M_half.SLDPRT"
+    },
+    {
+      "part": "collar_half",
+      "position_mm": [
+        -15,
+        118,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "collar_118",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.118,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_collar_half.SLDPRT"
+    },
+    {
+      "part": "hub_half",
+      "position_mm": [
+        -15,
+        121,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "hub_121",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.121,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_hub_half.SLDPRT"
+    },
+    {
+      "part": "carrier",
+      "position_mm": [
+        -15,
+        133,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "carrier_133",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.133,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_carrier.SLDPRT"
+    },
+    {
+      "part": "record",
+      "position_mm": [
+        -15,
+        135,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "record_135",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.135,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_record.SLDPRT"
+    },
+    {
+      "part": "shaft_6mm",
+      "position_mm": [
+        -15,
+        65,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "shaft_6mm_65",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.065,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_shaft_6mm.SLDPRT"
+    },
+    {
+      "part": "coupler_lower_half",
+      "position_mm": [
+        -15,
+        52,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "coupler_lower_52",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.052,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_coupler_lower_half.SLDPRT"
+    },
+    {
+      "part": "coupler_upper_half",
+      "position_mm": [
+        -15,
+        64.5,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "coupler_upper_64.5",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.0645,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_coupler_upper_half.SLDPRT"
+    },
+    {
+      "part": "motor_1596_body",
+      "position_mm": [
+        -15,
+        36.55,
+        80
+      ],
+      "rotation_x_rad": 0,
+      "flip_local_xy": false,
+      "label": "motor_1596_body",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -0.015,
+        0.03655,
+        -0.08,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_motor_1596_body.SLDPRT"
+    },
+    {
+      "part": "motor_3mm_shaft",
+      "position_mm": [
+        -15,
+        51.1,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "motor_3mm_shaft",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.0511,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_motor_3mm_shaft.SLDPRT"
+    },
+    {
+      "part": "light_base_half",
+      "position_mm": [
+        -15,
+        108,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "light_base",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.108,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_light_base_half.SLDPRT"
+    },
+    {
+      "part": "light_inner_wall_half",
+      "position_mm": [
+        -15,
+        110,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "light_inner_wall",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.11,
+        -0.08500000000000002,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_light_inner_wall_half.SLDPRT"
+    },
+    {
+      "part": "light_outer_wall_half",
+      "position_mm": [
+        -15,
+        110,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "light_outer_wall",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.11,
+        -0.08500000000000002,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_light_outer_wall_half.SLDPRT"
+    },
+    {
+      "part": "led_install_band_half",
+      "position_mm": [
+        -15,
+        110,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "led_install_band",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.11,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_led_install_band_half.SLDPRT"
+    },
+    {
+      "part": "diffuser_half",
+      "position_mm": [
+        -15,
+        125,
+        85
+      ],
+      "rotation_x_rad": 1.5707963267948966,
+      "flip_local_xy": false,
+      "label": "diffuser",
+      "role": "physical",
+      "transform": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        1.0,
+        -6.123233995736766e-17,
+        -0.015,
+        0.125,
+        -0.085,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "file": "v3_diffuser_half.SLDPRT"
+    }
+  ],
+  "checks": {
+    "rebuild_succeeded": true,
+    "model_available": true,
+    "previews_created": true,
+    "previews_not_blank": true,
+    "expected_outputs_exist": true,
+    "feature_summary_available": true,
+    "geometry_measurements_available": false,
+    "geometry_measurements_error_free": true,
+    "feature_errors_absent": true
+  },
+  "interference": {
+    "status": "pass",
+    "interference_count": 0,
+    "items": [],
+    "severity": "none",
+    "manual_review_required": true,
+    "options": {
+      "treat_subassemblies_as_components": false,
+      "treat_coincidence_as_interference": false,
+      "ignore_hidden_bodies": false,
+      "show_ignored_interferences": true,
+      "include_multibody_part_interferences": false
+    },
+    "errors": [],
+    "max_volume_mm3": null
+  },
+  "review_status": "pass",
+  "report": "evidence\\shaft_section_review_report.json"
+}

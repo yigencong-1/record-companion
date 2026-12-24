@@ -1,0 +1,17 @@
+{
+  "saved_copy_reload_verified": true,
+  "core_j1_holes_mm": [
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999,
+    0.7999983999999999
+  ],
+  "pad_net_readback_checks": 119,
+  "core_drc": [],
+  "antenna_drc": [],
+  "antenna_three_corrected_objects_persisted": true
+}

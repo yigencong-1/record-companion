@@ -1,0 +1,12 @@
+{
+  "name": "easyeda-api",
+  "version": "1.1.28",
+  "description": "EasyEDA Pro official CLI/API skill with optional online gateway bridge",
+  "type": "module",
+  "scripts": {
+    "server": "node scripts/bridge-server.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.21.3"
+  }
+}

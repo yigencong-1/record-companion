@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "status": "WARNING_REASON_IDENTIFIED_SUPPLIER_DIFFERENCES_PENDING",
+  "source_gui": "B-erc-ui-observation.json",
+  "fatal": 0,
+  "error": 0,
+  "warning": 1,
+  "information": 0,
+  "rule": "ATTRMATCHCODE",
+  "warning_text": "[警告] : 元件的属性与供应商编号不匹配。，建议使用器件标准化: U1($1I4),J1($1I34),R1($1I43),R2($1I46),R3($1I49),R4($1I52),R5($1I55),Y1($2I40),C10($2I41),C11($2I42),L1($3I2),L2($3I5),J2($3I32),C18($3I35),C19($3I38),R6($3I53),R7($3I54),R8($3I55),R9($3I56),R10($3I57),R11($3I58),C12($3I59),C13($3I60),C16($3I63),C17($3I64),C14($3I65),C15($3I66)",
+  "schematic_scope": "Schematic1; all three pages, one aggregate warning",
+  "affected_refs": [
+    "U1",
+    "J1",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "Y1",
+    "C10",
+    "C11",
+    "L1",
+    "L2",
+    "J2",
+    "C18",
+    "C19",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "C12",
+    "C13",
+    "C16",
+    "C17",
+    "C14",
+    "C15"
+  ],
+  "affected_component_count": 27,
+  "unaffected_refs": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+  ],
+  "warning_reason_verified": true,
+  "supplier_attribute_differences_reviewed": false,
+  "exact_differing_attribute_keys_known": false,
+  "current_attribute_readback": [
+    {
+      "ref": "U1",
+      "Name": "PN7160A1HN/C100Y",
+      "Value": "PN7160A1HN/C100Y",
+      "MPN": "PN7160A1HN/C100Y",
+      "SupplierPart": "C3303790",
+      "DNP": false
+    },
+    {
+      "ref": "J1",
+      "Name": "HOST 1x8 / 2.54mm",
+      "Value": null,
+      "MPN": "TH2.54_8P_0.6",
+      "SupplierPart": "C9900018349",
+      "DNP": false
+    },
+    {
+      "ref": "R1",
+      "Name": "4.7k pullup - removable",
+      "Value": "4.7kΩ",
+      "MPN": "0603WAF4701T5E",
+      "SupplierPart": "C23162",
+      "DNP": false
+    },
+    {
+      "ref": "R2",
+      "Name": "4.7k pullup - removable",
+      "Value": "4.7kΩ",
+      "MPN": "0603WAF4701T5E",
+      "SupplierPart": "C23162",
+      "DNP": false
+    },
+    {
+      "ref": "R3",
+      "Name": "10k VEN default LOW",
+      "Value": "10kΩ",
+      "MPN": "0603WAF1002T5E",
+      "SupplierPart": "C25804",
+      "DNP": false
+    },
+    {
+      "ref": "R4",
+      "Name": "10k DWL default LOW",
+      "Value": "10kΩ",
+      "MPN": "0603WAF1002T5E",
+      "SupplierPart": "C25804",
+      "DNP": false
+    },
+    {
+      "ref": "R5",
+      "Name": "10k wake default LOW",
+      "Value": "10kΩ",
+      "MPN": "0603WAF1002T5E",
+      "SupplierPart": "C25804",
+      "DNP": false
+    },
+    {
+      "ref": "Y1",
+      "Name": "27.12MHz CL10pF NX2016SA",
+      "Value": "27.12MHz",
+      "MPN": "NX2016SA-27.12MHZ-EXS00A-CS06346",
+      "SupplierPart": "C3008209",
+      "DNP": false
+    },
+    {
+      "ref": "C10",
+      "Name": "13pF C0G INITIAL TUNE",
+      "Value": "13pF",
+      "MPN": "CC0603FRNPO9BN130",
+      "SupplierPart": "C519488",
+      "DNP": false
+    },
+    {
+      "ref": "C11",
+      "Name": "13pF C0G INITIAL TUNE",
+      "Value": "13pF",
+      "MPN": "CC0603FRNPO9BN130",
+      "SupplierPart": "C519488",
+      "DNP": false
+    },
+    {
+      "ref": "L1",
+      "Name": "160nH LQW18CNR16J00D INITIAL",
+      "Value": "160nH",
+      "MPN": "LQW18CNR16J00D",
+      "SupplierPart": "C437367",
+      "DNP": false
+    },
+    {
+      "ref": "L2",
+      "Name": "160nH LQW18CNR16J00D INITIAL",
+      "Value": "160nH",
+      "MPN": "LQW18CNR16J00D",
+      "SupplierPart": "C437367",
+      "DNP": false
+    },
+    {
+      "ref": "J2",
+      "Name": "SPLIT COIL / paired lead",
+      "Value": null,
+      "MPN": "HEAD2",
+      "SupplierPart": "C9900010030",
+      "DNP": false
+    },
+    {
+      "ref": "C18",
+      "Name": "1nF C0G / RX AC coupling",
+      "Value": "1nF",
+      "MPN": "GRM1885C1H102JA01D",
+      "SupplierPart": "C77026",
+      "DNP": false
+    },
+    {
+      "ref": "C19",
+      "Name": "1nF C0G / RX AC coupling",
+      "Value": "1nF",
+      "MPN": "GRM1885C1H102JA01D",
+      "SupplierPart": "C77026",
+      "DNP": false
+    },
+    {
+      "ref": "R6",
+      "Name": "2.7ohm 250mW RF damping INITIAL",
+      "Value": "2.7Ω",
+      "MPN": "1206W4F270KT5E",
+      "SupplierPart": "C17952",
+      "DNP": false
+    },
+    {
+      "ref": "R7",
+      "Name": "2.7ohm 250mW RF damping INITIAL",
+      "Value": "2.7Ω",
+      "MPN": "1206W4F270KT5E",
+      "SupplierPart": "C17952",
+      "DNP": false
+    },
+    {
+      "ref": "R8",
+      "Name": "2.2k RX EMC INITIAL TUNE",
+      "Value": "2.2kΩ",
+      "MPN": "0603WAF2201T5E",
+      "SupplierPart": "C4190",
+      "DNP": false
+    },
+    {
+      "ref": "R9",
+      "Name": "2.2k RX EMC INITIAL TUNE",
+      "Value": "2.2kΩ",
+      "MPN": "0603WAF2201T5E",
+      "SupplierPart": "C4190",
+      "DNP": false
+    },
+    {
+      "ref": "R10",
+      "Name": "DNP 6.8k RX ANT alternate",
+      "Value": "6.8kΩ",
+      "MPN": "0603WAF6801T5E",
+      "SupplierPart": "C23212",
+      "DNP": true
+    },
+    {
+      "ref": "R11",
+      "Name": "DNP 6.8k RX ANT alternate",
+      "Value": "6.8kΩ",
+      "MPN": "0603WAF6801T5E",
+      "SupplierPart": "C23212",
+      "DNP": true
+    },
+    {
+      "ref": "C12",
+      "Name": "330pF C0G INITIAL TUNE",
+      "Value": "330pF",
+      "MPN": "CC0603FRNPO9BN331",
+      "SupplierPart": "C519562",
+      "DNP": false
+    },
+    {
+      "ref": "C13",
+      "Name": "330pF C0G INITIAL TUNE",
+      "Value": "330pF",
+      "MPN": "CC0603FRNPO9BN331",
+      "SupplierPart": "C519562",
+      "DNP": false
+    },
+    {
+      "ref": "C16",
+      "Name": "100pF C0G INITIAL TUNE",
+      "Value": "100pF",
+      "MPN": "CC0603FRNPO9BN101",
+      "SupplierPart": "C513648",
+      "DNP": false
+    },
+    {
+      "ref": "C17",
+      "Name": "100pF C0G INITIAL TUNE",
+      "Value": "100pF",
+      "MPN": "CC0603FRNPO9BN101",
+      "SupplierPart": "C513648",
+      "DNP": false
+    },
+    {
+      "ref": "C14",
+      "Name": "68pF C0G INITIAL TUNE",
+      "Value": "68pF",
+      "MPN": "CC0603FRNPO9BN680",
+      "SupplierPart": "C513699",
+      "DNP": false
+    },
+    {
+      "ref": "C15",
+      "Name": "68pF C0G INITIAL TUNE",
+      "Value": "68pF",
+      "MPN": "CC0603FRNPO9BN680",
+      "SupplierPart": "C513699",
+      "DNP": false
+    }
+  ],
+  "bom_audit_scope": {
+    "source": "../B-bom-final-audit.json",
+    "status": "PASS",
+    "checks": 720,
+    "meaning": "Engineering-file consistency among schematic, PCB and CSV; not complete supplier-catalog comparison",
+    "historical_unresolved_note": "The immutable source retains an older per-page warning description; the current interpretation is one aggregate warning."
+  },
+  "interpretation": [
+    "Many current Name fields describe function or tuning state. This may contribute to catalog differences, but all 27 cases and exact differing keys have not been individually reviewed.",
+    "The identified rule is supplier-attribute matching, not a floating-pin or net-connectivity rule.",
+    "This warning does not overturn separately verified Gerber geometry; supplier/procurement consistency remains unresolved."
+  ],
+  "preserved_design_decisions": [
+    "No automatic device standardization or design-rule disabling was performed.",
+    "R6/R7 remain 2.7 ohm / 250 mW / C17952; rejected C47782 is not restored.",
+    "R10/R11 remain DNP and alternate to fitted R8/R9.",
+    "Crystal/RF values remain initial measured-tuning candidates; J1/J2 procurement is unverified."
+  ],
+  "hardware_tested": false,
+  "installed_rule_implementation": {
+    "file": "<LCEDA_INSTALLATION>/resources/app/assets/pro-sch/4.1.54.bfdf9a4d/js/sch.js",
+    "size_bytes": 6897218,
+    "excerpts": [
+      {
+        "offset": 6722160,
+        "excerpt": "dPe=async(i,t)=>{if(t){hPe!==q.lastModify&&($re={},hPe=q.lastModify);let r=$re[t];if(r)return r;let n=I.messageBus.rpcCall(\"sch/getDeviceStandardizationWaitDeterminedRes\",{data:Object.values(i)}).then(({message:s})=>s);return $re[t]=n,n}let{message:e}=await I.messageBus.rpcCall(\"sch/getDeviceStandardizationWaitDeterminedRes\",{data:Object.values(i)});return e}"
+      },
+      {
+        "offset": 6739832,
+        "excerpt": "async function mut(i,t=!1){if(I.designRule.ATTRMATCHCODE.enforce){let e=$P(!0,i.uuid),r=[],n=await dPe(e,i.uuid);V(n,(s,a)=>{let{Designator:o,symbolId:l,tabIdArr:c,displayId:u}=a;V(l,(h,d,p)=>{r.push(zt({text:`${o}(${u[p]})`,attr:{id:d,sheet:c[p],type:\"rect\"}}))})}),In(r,s=>{hr(\"ATTRMATCHCODE\",ir.ATTRMATCHCODE.linkLog[0],{objectID:s.join(\",\"),logType:t?\"schDrcLog\":\"Log\"})})}}"
+      },
+      {
+        "offset": 1940730,
+        "excerpt": "ATTRMATCHCODE:{level:2,enforce:!nl,value:\"Component attributes need to match the Supplier Part\",linkLog:[\"Component attributes does not match the Supplier Part, It is recommended to use Device Standardization: : {ObjectID}\",\"Non-Electronic Flag attributes does not match the Supplier Part, It is recommended to use Device Standardization: : {ObjectID}\"]}"
+      }
+    ],
+    "finding": "ATTRMATCHCODE calls dPe -> sch/getDeviceStandardizationWaitDeterminedRes; the inspected frontend returns affected components, not differing attribute keys."
+  }
+}

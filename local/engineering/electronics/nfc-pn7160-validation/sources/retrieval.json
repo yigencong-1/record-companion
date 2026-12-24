@@ -1,0 +1,49 @@
+[
+  {
+    "file": "PN7160_PN7161.pdf",
+    "url": "https://www.nxp.com/docs/en/data-sheet/PN7160_PN7161.pdf",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "AN13219-cache.pdf",
+    "url": "https://cache.nxp.com/docs/en/application-note/AN13219.pdf",
+    "bytes": 11595724,
+    "mime": "application/pdf",
+    "ok": true
+  },
+  {
+    "file": "format-v3.zip",
+    "url": "https://image.lceda.cn/files/lceda-pro-file-format-v3_2025.10.21.zip",
+    "ok": false,
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)>"
+  },
+  {
+    "file": "PN7160_PN7161.pdf",
+    "url": "https://raw.githubusercontent.com/zerobinhi/NFC-RFID-Reader-Design/main/PN7160/datasheet/PN7160_PN7161.pdf",
+    "bytes": 806294,
+    "mime": "application/octet-stream",
+    "ok": true
+  },
+  {
+    "file": "AN13219.pdf",
+    "url": "https://raw.githubusercontent.com/zerobinhi/NFC-RFID-Reader-Design/main/PN7160/datasheet/AN13219.pdf",
+    "bytes": 2839245,
+    "mime": "application/octet-stream",
+    "ok": true
+  },
+  {
+    "file": "AN13218.pdf",
+    "url": "https://raw.githubusercontent.com/zerobinhi/NFC-RFID-Reader-Design/main/PN7160/datasheet/AN13218.pdf",
+    "bytes": 19053428,
+    "mime": "application/octet-stream",
+    "ok": true
+  },
+  {
+    "file": "UM11495.pdf",
+    "url": "https://raw.githubusercontent.com/zerobinhi/NFC-RFID-Reader-Design/main/PN7160/datasheet/UM11495.pdf",
+    "bytes": 12337857,
+    "mime": "application/octet-stream",
+    "ok": true
+  }
+]

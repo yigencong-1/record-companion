@@ -1,3 +1,4 @@
-parts/
-meshes.json
-__pycache__/
+# Full-workspace handoff: original ignore rules are retained below as comments.
+# parts/
+# meshes.json
+# __pycache__/

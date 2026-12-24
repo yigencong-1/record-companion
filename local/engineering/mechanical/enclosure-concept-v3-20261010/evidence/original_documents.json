@@ -1,0 +1,277 @@
+[
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_floor_center.SLDPRT",
+    "title": "v2_floor_center.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_floor_side.SLDPRT",
+    "title": "v2_floor_side.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_side.SLDPRT",
+    "title": "v2_side.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_divider.SLDPRT",
+    "title": "v2_divider.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_baffle.SLDPRT",
+    "title": "v2_baffle.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_rear_side.SLDPRT",
+    "title": "v2_rear_side.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_top_ledge.SLDPRT",
+    "title": "v2_top_ledge.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_speaker_front.SLDPRT",
+    "title": "v2_speaker_front.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_speaker_back.SLDPRT",
+    "title": "v2_speaker_back.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_grille.SLDPRT",
+    "title": "v2_grille.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_front_center.SLDPRT",
+    "title": "v2_front_center.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_front_acrylic.SLDPRT",
+    "title": "v2_front_acrylic.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_screen_placeholder.SLDPRT",
+    "title": "v2_screen_placeholder.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_controls_reserve.SLDPRT",
+    "title": "v2_controls_reserve.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_rear_header.SLDPRT",
+    "title": "v2_rear_header.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_rear_sill.SLDPRT",
+    "title": "v2_rear_sill.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_rear_jamb.SLDPRT",
+    "title": "v2_rear_jamb.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_rear_hatch.SLDPRT",
+    "title": "v2_rear_hatch.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_lid.SLDPRT",
+    "title": "v2_lid.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_battery_reference_5035.SLDPRT",
+    "title": "v2_battery_reference_5035.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_board_placeholder.SLDPRT",
+    "title": "v2_board_placeholder.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_sd_install_placeholder.SLDPRT",
+    "title": "v2_sd_install_placeholder.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_amplifier_reference.SLDPRT",
+    "title": "v2_amplifier_reference.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_post.SLDPRT",
+    "title": "v2_post.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_motor_cradle_side.SLDPRT",
+    "title": "v2_motor_cradle_side.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_foot.SLDPRT",
+    "title": "v2_foot.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_motor_cradle_base.SLDPRT",
+    "title": "v2_motor_cradle_base.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_bridge.SLDPRT",
+    "title": "v2_bridge.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_motor_placeholder.SLDPRT",
+    "title": "v2_motor_placeholder.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_motor_shaft.SLDPRT",
+    "title": "v2_motor_shaft.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_coupler.SLDPRT",
+    "title": "v2_coupler.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_bearing_pedestal.SLDPRT",
+    "title": "v2_bearing_pedestal.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_bearing_holder.SLDPRT",
+    "title": "v2_bearing_holder.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_bearing_envelope.SLDPRT",
+    "title": "v2_bearing_envelope.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_independent_shaft.SLDPRT",
+    "title": "v2_independent_shaft.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_light_ring_frame.SLDPRT",
+    "title": "v2_light_ring_frame.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_light_ring_diffuser.SLDPRT",
+    "title": "v2_light_ring_diffuser.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_light_ring_shield.SLDPRT",
+    "title": "v2_light_ring_shield.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_light_wire_guide.SLDPRT",
+    "title": "v2_light_wire_guide.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_platter.SLDPRT",
+    "title": "v2_platter.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_large_record.SLDPRT",
+    "title": "v2_large_record.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_large_label.SLDPRT",
+    "title": "v2_large_label.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_usb_reserve.SLDPRT",
+    "title": "v2_usb_reserve.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_flat_dock_floor.SLDPRT",
+    "title": "v2_flat_dock_floor.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_reader_placeholder.SLDPRT",
+    "title": "v2_reader_placeholder.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_flat_reader_cover.SLDPRT",
+    "title": "v2_flat_reader_cover.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_flat_dock_rim.SLDPRT",
+    "title": "v2_flat_dock_rim.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_small_record.SLDPRT",
+    "title": "v2_small_record.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_small_label.SLDPRT",
+    "title": "v2_small_label.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_hanger.SLDPRT",
+    "title": "v2_hanger.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_shaft_collar.SLDPRT",
+    "title": "v2_shaft_collar.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_platter_hub.SLDPRT",
+    "title": "v2_platter_hub.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_light_inner_shield.SLDPRT",
+    "title": "v2_light_inner_shield.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/parts/v2_light_ring_board.SLDPRT",
+    "title": "v2_light_ring_board.SLDPRT",
+    "dirty": false
+  },
+  {
+    "path": "<WORKSPACE>/local/engineering/mechanical/enclosure-concept-v2-20261009/record-companion_v2_flat_complete.SLDASM",
+    "title": "record-companion_v2_flat_complete.SLDASM",
+    "dirty": false
+  }
+]

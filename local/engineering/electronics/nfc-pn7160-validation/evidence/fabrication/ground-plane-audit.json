@@ -1,0 +1,343 @@
+{
+  "valid": true,
+  "connected_regions": 1,
+  "holes": 18,
+  "copper_area_mm2": 1325.09847371,
+  "non_ground_objects": 19,
+  "through_pad_antipads": 9,
+  "through_via_antipads": 10,
+  "smd_antipads": 0,
+  "l2_signal_tracks": 0,
+  "min_measured_clearance_mm": 0.2020077,
+  "ground_contacts": 32,
+  "ground_contact_details": [
+    {
+      "kind": "TH_PAD",
+      "id": "f9b8f03bd72ffcb2e21",
+      "ref": "J1",
+      "pin": "3",
+      "net": "GND",
+      "overlap_mm2": 1.77554101
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "d05bc40f8293d9d2",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "6596e99b49f97733",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "ba3343accd20b641",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "93664b11df6bea06",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "18d823093d196954",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "2da3bfc5dbb85176",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "389a0625ddcb255b",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "416134461ee31fa2",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "4fe3f6827b7ebd58",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "1dba04b58dacfc66",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "4d888309bf53688a",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "40daddd4b486eccc",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "021d16faef66b02d",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "702e88ad6f1b39da",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "5d4ce1d086f701de",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "172709df871558f8",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "3993ae6e0517dae6",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "c58a8ce59c53538f",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "c404fefdeb0e8b5a",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "933b3f459c971e26",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "00a9bcf9d5735e4e",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "ee0d702fcc102727",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "1066d20f57ecedce",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "e9810893dc2023b3",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "724e95c37936bbd8",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "4050cc0005dff316",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "e1fe7b29b8601fe4",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "15345ef94471f1e1",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "5ba9faf19780c94d",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "90242685123b4c7b",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "787c9f274e55c0d9",
+      "net": "GND",
+      "overlap_mm2": 0.283126
+    }
+  ],
+  "antipad_clearances": [
+    {
+      "kind": "TH_PAD",
+      "id": "f9b8f03bd72ffcb2e16",
+      "ref": "J1",
+      "pin": "8",
+      "net": "DWL_REQ",
+      "clearance_mm": 0.20201598
+    },
+    {
+      "kind": "TH_PAD",
+      "id": "f9b8f03bd72ffcb2e17",
+      "ref": "J1",
+      "pin": "7",
+      "net": "VEN",
+      "clearance_mm": 0.20201598
+    },
+    {
+      "kind": "TH_PAD",
+      "id": "f9b8f03bd72ffcb2e18",
+      "ref": "J1",
+      "pin": "6",
+      "net": "IRQ",
+      "clearance_mm": 0.20201598
+    },
+    {
+      "kind": "TH_PAD",
+      "id": "f9b8f03bd72ffcb2e19",
+      "ref": "J1",
+      "pin": "5",
+      "net": "SCL",
+      "clearance_mm": 0.20201598
+    },
+    {
+      "kind": "TH_PAD",
+      "id": "f9b8f03bd72ffcb2e20",
+      "ref": "J1",
+      "pin": "4",
+      "net": "SDA",
+      "clearance_mm": 0.20201598
+    },
+    {
+      "kind": "TH_PAD",
+      "id": "f9b8f03bd72ffcb2e22",
+      "ref": "J1",
+      "pin": "2",
+      "net": "+3V3_IO",
+      "clearance_mm": 0.20201598
+    },
+    {
+      "kind": "TH_PAD",
+      "id": "f9b8f03bd72ffcb2e23",
+      "ref": "J1",
+      "pin": "1",
+      "net": "+5V_READER",
+      "clearance_mm": 0.20201381
+    },
+    {
+      "kind": "TH_PAD",
+      "id": "786d4cebeba9c0c0e10",
+      "ref": "J2",
+      "pin": "1",
+      "net": "ANT_P",
+      "clearance_mm": 0.20201381
+    },
+    {
+      "kind": "TH_PAD",
+      "id": "786d4cebeba9c0c0e11",
+      "ref": "J2",
+      "pin": "2",
+      "net": "ANT_N",
+      "clearance_mm": 0.20200966
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "0eaffd2e2dafbdc8",
+      "net": "RX_P_TAP",
+      "clearance_mm": 0.20201398
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "016ae220676bca5f",
+      "net": "RX_P_TAP",
+      "clearance_mm": 0.20201357
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "3b538c3d8d1701ff",
+      "net": "RX_P_TAP",
+      "clearance_mm": 0.20201512
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "5da6662087e96968",
+      "net": "+3V3_IO",
+      "clearance_mm": 0.2020077
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "3e9b8f69baa18caf",
+      "net": "SDA",
+      "clearance_mm": 0.20201541
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "db256a799329b2a9",
+      "net": "SCL",
+      "clearance_mm": 0.20201478
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "3ebe00ef1ff7e9d7",
+      "net": "IRQ",
+      "clearance_mm": 0.20201458
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "8be57f3fe0e0bb91",
+      "net": "TXLDO_OUT",
+      "clearance_mm": 0.20200913
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "f9dfe50d9b457490",
+      "net": "TXLDO_OUT",
+      "clearance_mm": 0.20201719
+    },
+    {
+      "kind": "THROUGH_VIA",
+      "id": "308666b5d05a33cf",
+      "net": "+5V_READER",
+      "clearance_mm": 0.20201719
+    }
+  ]
+}

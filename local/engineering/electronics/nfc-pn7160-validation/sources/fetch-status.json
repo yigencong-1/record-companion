@@ -1,0 +1,32 @@
+[
+  {
+    "file": "PN7160.pdf",
+    "url": "https://www.nxp.com/docs/en/data-sheet/PN7160.pdf",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "AN13219.pdf",
+    "url": "https://www.nxp.com/docs/en/application-note/AN13219.pdf",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "AN13218.pdf",
+    "url": "https://www.nxp.com/docs/en/application-note/AN13218.pdf",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "UM11495.pdf",
+    "url": "https://www.nxp.com/docs/en/user-guide/UM11495.pdf",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "product.html",
+    "url": "https://www.nxp.com/products/radio-frequency/rfid-nfc/nfc-hf/nfc-readers/nfc-plug-and-play-controller-with-integrated-firmware-and-nci-interface:PN7160",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+  }
+]

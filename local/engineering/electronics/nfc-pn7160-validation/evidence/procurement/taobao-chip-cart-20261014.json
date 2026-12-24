@@ -1,0 +1,30 @@
+{
+  "verificationDateLocal": "2026-10-14",
+  "timezone": "Asia/Shanghai",
+  "status": "CART_ONLY_NOT_ORDERED",
+  "platform": "Taobao",
+  "productId": "1076898620075",
+  "skuId": "6126974277269",
+  "productUrl": "https://item.taobao.com/item.htm?id=1076898620075",
+  "seller": "嘉德沣电子主营集成电路 芯片IC",
+  "model": "PN7160A1HN/C100Y",
+  "package": "HVQFN40",
+  "quantityInCart": 4,
+  "assemblyQuantity": 3,
+  "spareQuantity": 1,
+  "currency": "CNY",
+  "unitPrice": 16,
+  "goodsSubtotal": 64,
+  "subtotalMethod": "当前购物车单价16元乘以数量4；未提交订单，最终结算价待结算页面确认。",
+  "orderSubmitted": false,
+  "paymentMade": false,
+  "authenticityVerified": false,
+  "verification": {
+    "duplicateCheckBeforeAdd": "购物车内搜索PN7160，点击搜索图标后显示没有相关商品。",
+    "skuBeforeAdd": "PN7160A1HN/C100Y选项已选中。",
+    "quantityBeforeAdd": 4,
+    "cartReadbackAfterReload": "重新加载淘宝购物车，商品1076898620075的颜色分类为PN7160A1HN/C100Y，数量输入框为4，单价为16。",
+    "scope": "仅加入购物车；没有点击立即购买、提交订单或付款。"
+  },
+  "sourceNote": "型号、数量和价格来自本次商品页及购物车读回；卖家商品标题不作为原装来源证明。"
+}
