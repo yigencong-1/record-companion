@@ -12,7 +12,7 @@
 |NX2016SA系列数据表|2008F_NX2016SA_e，1页|电气表、引脚与推荐land|[NDK](https://www.ndk.com/images/products/catalog/c_NX2016SA_e.pdf)|
 |UM11495用户手册|Rev1.8，2025-06-02|21–22 I2C/NCI收发；配置与诊断章节按专项使用|[NXP手册镜像](https://raw.githubusercontent.com/zerobinhi/NFC-RFID-Reader-Design/main/PN7160/datasheet/UM11495.pdf)|
 
-官方www下载路径部分404，已注明cache.nxp.com实际来源；UM11495官方链接未取得，使用注明版本的镜像。资料留本机并保留版权；AN14518与NDK新增材料位置见[电气核对](research/electrical-redesign-audit.md)。嘉立创系统库符号/封装为候选库资料，不等于原厂审核。
+官方www下载路径部分404，已注明cache.nxp.com实际来源；UM11495官方链接未取得，使用注明版本的镜像。下载的PDF在`sources/`，版权归NXP，随D097收入仓库，是否继续公开保存待仓库所有者决定；AN14518与NDK新增材料位置见[电气核对](research/electrical-redesign-audit.md)。嘉立创系统库符号/封装为候选库资料，不等于原厂审核。
 
 开源参考为[19e2k67的PN7160读卡器](https://oshwhub.com/19e2k67/nfc-pn7160-du-ka-qi-rfid-3-3v)（平台详情API许可字段GPL 3.0）及[forlfs的RP2040项目](https://oshwhub.com/forlfs/rp2040-pn7160)（CC BY-NC-SA 4.0）。采用公开原理图、BOM、PCB预览中的连接/布局思路，未直接导入作者原生工程或驱动代码；两个项目许可分别记录。作者额外使用说明与平台许可字段分开保留。作者自述已打板不构成本项目硬件证据，参考匹配参数不能替代本板测量。见[参考审核](research/oshw-reference-review.md)。
 

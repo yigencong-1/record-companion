@@ -82,6 +82,6 @@ python tools/make-fixtures.py --font C:/Windows/Fonts/msyh.ttc
 
 ## 结果与后续NFC
 
-实际结果维护在`evidence/results.json`和`evidence/session.md`：分别记录资料核对、编译、ROM探测、烧录、实屏观察；未执行写NOT_RUN，缺准确输入写NOT_READY。照片、串口原始日志及本机路径只留此本机目录，公开整理由总规划处理。
+实际结果维护在`evidence/results.json`和`evidence/session.md`：分别记录资料核对、编译、ROM探测、烧录、实屏观察；未执行写NOT_RUN，缺准确输入写NOT_READY。构建日志中的本机路径已换成 `<PROJECT>`、`<IDF_PATH>`、`<IDF_TOOLS>`；照片、设备标识和本机路径不提交。
 
-NFC暂不采购/扩候选，主输入保持`PN7160_MINI_I2C`、匹配6P线束、NTAG213标签及实际天线。模块/线束齐备后核5V模块支路与3.3V逻辑、独立VEN/IRQ、总上拉/共享I2C、线圈/壳厚/金属；先有界UID读取与故障恢复，再做可信放取。输出原始身份、CARD_INSERTED/REMOVED、CARD_UNCERTAIN、READER_FAULT接02行为层，不用一次漏读控制播放；跨B/C替换仍UNRESOLVED。
+NFC按D091改用[自制PN7160 B版](../../../hardware/prototypes/nfc-pn7160-validation/README.md)，下面只是本板作为主机时的接线条件；早期`PN7160_MINI_I2C`与6P线束方案仅作可选对照。读卡板焊接上电后，核对其电源轨与3.3V逻辑、独立VEN/IRQ、总上拉/共享I2C、线圈/壳厚/金属；先有界UID读取与故障恢复，再做可信放取。输出原始身份、CARD_INSERTED/REMOVED、CARD_UNCERTAIN、READER_FAULT接行为层，不用一次漏读控制播放；跨B/C替换按D089由[主控制器](../../simulator/README.md)处理。

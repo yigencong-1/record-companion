@@ -1,6 +1,6 @@
 # 音频板官方资料核对
 
-2026-10-10。本目录是本机参考补充，不提交上游；原资料目录保持只读。来源为用户提供的[当前官网](https://docs.waveshare.net/ESP32-S3-AUDIO-Board/)及其子页。官方图片保持原样，图上现有标注来自厂商，不是本项目实物照片。
+2026-10-10。本目录原为本机参考补充，按D097随交接收入仓库；原资料目录保持只读。来源为用户提供的[当前官网](https://docs.waveshare.net/ESP32-S3-AUDIO-Board/)及其子页。官方图片保持原样，图上现有标注来自厂商，不是本项目实物照片。
 
 ## microSD / TF 卡槽
 
@@ -35,6 +35,6 @@ microSD 与 TF 是同一种卡的名称。将板子正面的 Type-C 接口朝上
 
 尚未取得的手册：[ES8311数据手册](https://www.waveshare.net/w/upload/6/65/ES8311.DS.pdf)、[ES8311用户手册](https://www.waveshare.net/w/upload/5/56/ES8311.user.Guide.pdf)、[ES7210数据手册](https://www.waveshare.net/w/upload/5/54/ES7210-datasheet.pdf)。不保存下载错误页为PDF，也不宣称资料齐全。
 
-图片来源：[接口图](https://www.waveshare.com/w/upload/7/73/Esp32s3_audio_boarddetails-inter-1.1.jpg)、[资源图](https://www.waveshare.com/w/upload/1/13/ESP32-S3-AUDIO-Board-details-intro.jpg)。只用于本机核对；未发现单独的图片再发布许可，不纳入公开工程。
+图片来源：[接口图](https://www.waveshare.com/w/upload/7/73/Esp32s3_audio_boarddetails-inter-1.1.jpg)、[资源图](https://www.waveshare.com/w/upload/1/13/ESP32-S3-AUDIO-Board-details-intro.jpg)。只用于核对引脚和接口；未发现单独的图片再发布许可，是否继续公开保存待仓库所有者决定（见[TASKS](../../../../TASKS.md#等仓库主人决定)）。
 
 本轮已确认16MB物理Flash、v2烧录、启动及I²C应答；用户确认尚未插卡，SD返回超时。实际结果在原型的 evidence/2026-10-10.md；先前音频与存储对话的 board-check-20261010.md 保持原样。

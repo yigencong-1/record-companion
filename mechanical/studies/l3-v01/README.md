@@ -40,7 +40,7 @@ v0.1原有47个部件；本次53个部件各为单个连通有效实体，最终
 盘下固定扩散件顶面与承载盘底面名义间隙 7 mm；不代表转动实测。
 geometry_report.json 为实际计算结果。
 
-本机SW结果：53个SLDPRT均保存重开并核对单实体、体积和包络；整机53组件、内部46组件两套SLDASM均保存重开，固定状态、位姿及文件引用通过，SW静态干涉为0。53项递归依赖均存在于本机交付目录。SW导出STEP回读53个有效实体、包络400×260×152 mm；STL按53个零件分别输出，已逐文件读回二进制三角面，总计13,048面。STL为无单位格式，导出坐标有整体平移，不能直接和研究坐标原点混用。完整API日志与原生工程留本机，脱敏结果见`solidworks_summary.json`。
+本机SW结果：53个SLDPRT均保存重开并核对单实体、体积和包络；整机53组件、内部46组件两套SLDASM均保存重开，固定状态、位姿及文件引用通过，SW静态干涉为0。53项递归依赖均存在于本机交付目录。SW导出STEP回读53个有效实体、包络400×260×152 mm；STL按53个零件分别输出，已逐文件读回二进制三角面，总计13,048面。STL为无单位格式，导出坐标有整体平移，不能直接和研究坐标原点混用。原生工程见[l3-integrated-sw-20261014](../l3-integrated-sw-20261014/README.md)，脱敏结果见`solidworks_summary.json`。
 
 ![实际SW保存的整机视角](sw_complete_z_up.png)
 
@@ -74,7 +74,7 @@ python verify_integration.py
 
 本机原生工程复现（先运行项目级Skill的`sw_preflight.py`，再提供本机输出位置）：
 `python import_solidworks.py --skill-dir <project-skill-directory> --output-dir <local-output-directory>`
-完整原生工程及API日志留本机，公开目录只保留研究源、STEP、图和脱敏摘要。导入实体仍可在SW中增加新特征，但原始几何尺寸应修改CadQuery源再重建，不能把导入件称作已完全参数化的SW设计。
+本目录只放研究源、STEP、图和脱敏摘要，原生SW工程在[同级目录](../l3-integrated-sw-20261014/README.md)。导入实体仍可在SW中增加新特征，但原始几何尺寸应修改CadQuery源再重建，不能把导入件称作已完全参数化的SW设计。
 build_model.py 会先生成常规预览；render_raster.py 再用逐像素深度缓冲生成交付质量视图。
 parameters.json 只控制源码中实际读取的部分研究尺寸，status 与 units 是说明元数据；它不是全约束的整机参数化模型。删除了此前没有被源码读取的 disc_top 与 shaft_diameter 两项，已有几何未改变。当前盘顶 152 mm、轴径 8 mm，以及顶板、盘体和部分支撑的高度仍由 build_model.py 中的固定值定义；修改 case_height 等单项不会自动联动这些零件。需要改形时须一并审阅源码尺寸和结构关系，再重新运行全部几何检查，不能只改 JSON 后直接下单。
 所有文本读写使用 UTF-8，避免 Windows 默认编码影响中文查看器生成。

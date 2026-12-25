@@ -1,10 +1,8 @@
 # 参与设计
 
-Record Companion 是公开的音乐唱片桌搭与唱片挂件项目。当前处于功能审阅、候选比较和模块原型规划阶段。
+Record Companion 是公开的音乐唱片桌搭与唱片挂件项目。软件规则已在PC上实现，硬件处于材料准备和模块验证阶段，各模块状态见[证据状态总览](product/validation.md#证据状态总览)。
 
 ## 从哪里开始
-
-本轮完整交接从 `main` 开始，详见 [CLAUDE_HANDOFF.md](CLAUDE_HANDOFF.md)。
 
 先读 [当前任务清单](TASKS.md)、[项目计划](product/plan.md) 和 [对应功能专项](features/)；涉及范围或共享资源时查 [整机规划](product/README.md) 与 [接口约束](product/interfaces.md)。一个PR围绕一个明确的问题，说明对应的F编号或专项、改动原因、影响范围、来源和验证状态。复杂功能可独立规划，涉及共享接口或整机取舍时交回总规划联合审阅。
 
@@ -12,9 +10,11 @@ Record Companion 是公开的音乐唱片桌搭与唱片挂件项目。当前处
 
 | 主题 | 入口 |
 |---|---|
+| 主控与系统架构 | [features/platform](features/platform/README.md) |
 | 音频、存储、左右声道 | [features/audio](features/audio/README.md) |
 | 显示与本体操作 | [features/display](features/display/README.md) |
-| 唱片挂件与识别 | [features/records](features/records/README.md) |
+| 唱片识别与绑定 | [features/records](features/records/README.md) |
+| 挂件外观、材料与封装 | [features/charms](features/charms/README.md) |
 | 灯光与转动 | [features/lighting-motion](features/lighting-motion/README.md) |
 | 网络与网页 | [features/network](features/network/README.md) |
 | 电池与充电 | [features/power](features/power/README.md) |
@@ -25,7 +25,7 @@ Record Companion 是公开的音乐唱片桌搭与唱片挂件项目。当前处
 受邀协作者拥有原仓库普通分支的写权限；`main` 由规则集限制为仅所有者更新，包括合并PR。其他贡献者仍可通过Fork参与。
 
 1. 受邀协作者接受GitHub邀请后克隆 [原仓库](https://github.com/yigencong-1/record-companion)；其他贡献者先点击Fork，再克隆自己的Fork。
-2. 本轮接手和重构从 `main` 创建工作分支，以包含全部交接文件；其他独立任务按共同基线创建分支。
+2. 从最新的 `main` 创建普通工作分支，一个分支只做一件事。
 3. 规划规则放入对应 `product/` 或 `features/` 入口；工程按下文的模块发布条件整理到对应工程目录。
 4. 需要合入主分支时发起 Pull Request，目标为 `yigencong-1/record-companion` 的 `main`。
 5. 描述已验证内容和未验证内容；区分概念图、模拟、编译、烧录、总线观测、实物运行和使用体验。
@@ -41,14 +41,14 @@ Record Companion 是公开的音乐唱片桌搭与唱片挂件项目。当前处
 | 功能细节、器件候选、报价依据、试验方法 | 对应 `features/` 专项；建议、已确认与实测结果分开 |
 | 已验证模块的固件、电路、PCB、网页、结构及配套BOM | 对应工程目录；保留必要可编辑源文件、依赖和验证对应关系 |
 | 外部资料、图片、测试数据和运行证据 | `references/`、`assets/` 或对应工程；核对许可并脱敏 |
-| 本轮授权的项目内库存、订单、素材、会话入口和迁移记录 | `local/` 及原工程位置；完整交接 |
+| 项目内库存、订单、素材和历史协作记录 | `local/` 及对应工程；脱敏后提交 |
 | 完整试验工程、在途实现、未通过模块与失败排查材料 | 各专业的 `prototypes/`、`studies/`；被取代的放 `archive/`。保留状态与证据 |
-| Agent规则与技能 | 根目录 `AGENTS.md`、`.agents/`；完整交接 |
+| Agent规则与技能 | 根目录 `AGENTS.md`、`.agents/` |
 | 真实凭据与非公开网络配置 | 仓库外受控配置或进程内；不写入普通文档和日志 |
 
 ## 模块工程发布条件
 
-本轮包含完整测试工程、在途实现和失败排查材料，保留原路径供 Claude 规整。文件可以在验证前入库，必须清楚标明阶段。下文的模块发布条件用于判断功能成熟度和对外交付能力。
+仓库包含完整测试工程、在途实现和失败排查材料。文件可以在验证前入库，但必须标明阶段；下面的条件用来判断一个模块能不能写成“已验证”。
 
 公开的规划、候选比较和试验方案可以包含未验证内容，但须明确状态。标记模块功能已通过验收时，应具备其声明范围的实际运行验证：固件须烧录并验证对应实物行为，电路须有上电和功能结果，网页须验证对应操作，结构须有相关样件或装配结果。PC逻辑仿真工具可在自身场景实际运行通过后发布；现行主版本位于`firmware/simulator/`，补充故障实验位于`firmware/simulations/`，包含独立复跑方法与脱敏结果，明确假适配器、PC存储和真实硬件的边界；不能据此把固件或电路标为实物验证通过。静态检查、仿真、编译或文件导出分别记录，不能替代对应硬件模块的实测。
 
@@ -60,4 +60,4 @@ Record Companion 是公开的音乐唱片桌搭与唱片挂件项目。当前处
 
 `main`维护联合审阅后的共同基线，行为与各硬件专项通过工作分支和PR提交更新。总规划负责跨PR规则、共享接口、决策编号及引用的一致性审阅；共享工作目录的Git状态由总规划协调，不由专项对话自行切换。合并以仓库所有者的授权和现行规则集为准。
 
-本次收录完整项目源与脱敏证据，并恢复排除账号数据库、机器配置、运行目录和可重建构建缓存的规则。所有层级的 `.git` 元数据和真实凭据仍不纳入。提交前运行 `python tools/check_repo.py`，并检查 `git status --short`、`git diff --cached` 与 `git ls-files`；推送前检查将发布的提交及其作者信息。文件正文、图片、元数据和历史都应符合公开边界，不用 `git add -f` 绕过本机排除规则。
+本次收录完整项目源与脱敏证据，并恢复排除账号数据库、机器配置、运行目录和可重建构建缓存的规则。所有层级的 `.git` 元数据和真实凭据仍不纳入。提交前运行 `python tools/check_repo.py`（检查链接、禁止入库的文件、疑似凭据和本机绝对路径），并检查 `git status --short`、`git diff --cached` 与 `git ls-files`；推送前检查将发布的提交及其作者信息。文件正文、图片、元数据和历史都应符合公开边界，不用 `git add -f` 绕过本机排除规则。

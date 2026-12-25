@@ -48,4 +48,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEnc
 
 30 秒素材用于首次发声和 EOF；30 分钟合成素材仅用于可控稳定性测试，还必须以实际 MP3 单独补证据。长素材不是已播放 30 分钟的证据；当前没有实际播放、功耗或断音结果。
 
-软件与硬件联合时使用原型 CONTROL_SEMANTICS.md 的底层事实；会话/媒体代次、NEXT、坏曲跳过与旧 EOF 隔离由行为层适配，跨 B/C 仍 UNRESOLVED。本轮不改共享规划，不联系其他对话，不开展 RTC/AP/双声道或制造。
+软件与硬件联合时使用原型 CONTROL_SEMANTICS.md 的底层事实；会话/媒体代次、NEXT、坏曲跳过与旧 EOF 隔离由行为层适配，规则以[主控制器](../../simulator/README.md)为准，跨 B/C 替换按 D089。本轮不改共享规划，不联系其他对话，不开展 RTC/AP/双声道或制造。

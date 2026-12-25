@@ -65,4 +65,4 @@ stateDiagram-v2
 
 控制器先决定并预检 `selected_track_id`、本次媒体版本与实际文件 URI，再调用底层启动/暂停/停止。建议启动上下文使用不可变的 `session_id + operation_seq + track_id + media_version`；停止旧管线并确认收束后才能绑定新上下文。旧回调失效、STOP 锁、坏曲跳过、NEXT 只选曲及模式退出由控制器维护；不得用读到回调时的“当前选曲”反填旧事件。
 
-本轮日志用于确认底层事实，尚未实现以上适配器，也没有 ABC 通过证据。跨 B/C 的完整替换继续标为 **UNRESOLVED**。
+本轮日志用于确认底层事实，尚未实现以上适配器，也没有 ABC 通过证据。跨 B/C 的完整替换规则已由 [D089](../../../product/decisions.md) 确认，本固件仍未实现或验证。
