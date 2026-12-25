@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>音乐盒 · 交互原型</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>音乐盒 · 交互原型</h1>
+  <p>电脑上的走查工具，不出声。本体和手机网页连着同一台模拟设备。</p>
+  <p id="offline" role="alert" hidden>连不上设备，正在重试。显示的是断开前的状态。</p>
+</header>
+<main>
+  <section id="body-panel" aria-label="本体">
+    <h2>本体</h2>
+    <div class="case">
+      <div id="screen" class="screen" aria-live="polite"></div>
+      <div class="controls" role="group" aria-label="本体控件（候选）">
+        <button id="turn-back" aria-label="旋钮向左">◀</button>
+        <button id="press" class="knob">按旋钮</button>
+        <button id="turn-next" aria-label="旋钮向右">▶</button>
+        <button id="back">返回</button>
+        <button id="toggle">播放 / 暂停</button>
+      </div>
+    </div>
+    <p class="note">控件是候选方案，数量和手势尚未定稿。在本体区域内也可以用方向键、回车和 Esc。</p>
+  </section>
+  <section id="phone-panel" aria-label="手机网页">
+    <h2>手机网页</h2>
+    <div class="phone">
+      <nav id="tabs" role="tablist" aria-label="网页栏目"></nav>
+      <div id="page" role="tabpanel"></div>
+      <p id="toast" role="status"></p>
+    </div>
+  </section>
+  <section id="bench-panel" aria-label="模拟台">
+    <h2>模拟台</h2>
+    <p class="note">代替真实的读卡器、音频和存储，用来制造各种情况。</p>
+    <div id="bench"></div>
+  </section>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>

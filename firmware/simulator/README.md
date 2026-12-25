@@ -52,7 +52,12 @@ python -B -m unittest discover -s firmware/simulator/tests -v
 
 | 文件 | 内容 |
 |---|---|
-| `rc_sim/controller.py` | 统一控制器：物理事件、用户命令、音频回调、内容管理 |
+| `rc_sim/controller.py` | 统一控制器：接收事件与命令，按D号编排下面四个模块，输出日志和状态 |
+| `rc_sim/presence.py` | 识别：可信放置、离座、读卡故障与重新取放（对应`PresenceFilter`） |
+| `rc_sim/session.py` | 会话：B/C进入时的歌单快照、选曲位置与坏曲记录（对应`ModeSessionController`的数据部分） |
+| `rc_sim/audio.py` | 音频：播放状态、操作代次与回调信封（对应`AudioService`） |
+| `rc_sim/catalog.py` | 内容：绑定解析、歌单与绑定保存、引用保护、媒体发布（对应`CardActionResolver`与`CatalogStore`） |
+| `rc_sim/states.py` | 共用的状态常量与候选阈值 |
 | `rc_sim/store.py` | 带持久化语义的虚拟存储：曲库、歌单、绑定、提交序号与 request_id 回执 |
 | `tests/test_x_scenarios.py` | [validation.md](../../product/validation.md) 的 X01–X12，每条一个测试 |
 | `tests/test_abc_rules.py` | L/C/E 系列中已确认、可纯逻辑验证的规则 |
@@ -85,7 +90,9 @@ python -B -m unittest discover -s firmware/simulator/tests -v
 3. **真实音频/NFC接口：** 已有PC异步回调信封，但UID仍为字符串夹具，未实现技术类型/原始字节编码、真实NCI放取判断、HTTP或屏幕页面。
 4. **座上有片时又读到另一张 UID：** 记 `SEAT_CONFLICT`，不切换（L16 为“建议”）。
 5. **读卡器恢复后UID不同或未读到：** 保留不确定/故障计时并记`NEEDS_RESEAT`，不合成取走；相同身份或独立可信空座才能结束这次不确定状态。
-6. **读卡故障保护阈值：** 默认 3000 ms，仅为检验规则的候选参数，真实阈值待实测（D072）。
+6. **普通歌单里的重复歌曲：** 普通选择只记曲目不记位置，同一首歌在歌单里出现两次时，NEXT会回到第一次出现处之后；是否允许重复待定，网页原型的编辑器不提供重复添加。
+7. **回执保留期：** `request_id`回执目前只增不删，真机存储需要定保留规则。
+8. **读卡故障保护阈值：** 默认 3000 ms，仅为检验规则的候选参数，真实阈值待实测（D072）。
 
 ## 不能用模拟验证的内容
 

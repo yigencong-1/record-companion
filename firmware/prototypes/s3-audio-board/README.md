@@ -4,7 +4,7 @@
 
 准确引脚、USB 下载切换、供电和直接所需材料见 [板级核对](BOARD.md)。来源、依赖及许可见 [第三方说明](THIRD_PARTY.md)。
 
-工程目前按本机排除规则保留，尚未发布。先完成工程后，用户已连接音频板；目前尚未插入 microSD/TF 卡，已记录无卡时 SD 挂载超时，没有执行播放。底层命令/事件与行为层的关系见 [控制语义](CONTROL_SEMANTICS.md)。
+工程已按D097收入仓库，播放功能尚未实测，不算已验证模块。用户已连接过音频板；目前尚未插入 microSD/TF 卡，已记录无卡时 SD 挂载超时，没有执行播放。底层命令/事件与行为层的关系见 [控制语义](CONTROL_SEMANTICS.md)。
 
 ```mermaid
 flowchart LR
@@ -21,7 +21,7 @@ flowchart LR
 
 - ESP-IDF **v5.5.2**，提交 `30aaf64524299d3bde422ca9a2848090d1bc5d0f`，使用该提交规定的子模块。
 - Xtensa GCC **esp-14.2.0_20251107**；CMake **3.30.2**；Ninja **1.12.1**。
-- `src/idf_component.yml` 固定直接依赖；`dependencies.lock` 固定传递依赖。组件由 IDF 管理器复制到本工程的 `managed_components/`，缓存不提交，可按锁文件恢复。
+- `src/idf_component.yml` 固定直接依赖；`dependencies.lock` 固定传递依赖。组件由 IDF 管理器放在本工程的 `managed_components/`，已随D097收入仓库，也可按锁文件重新下载；不要改动其中的文件。
 - `sdkconfig.defaults` 固定 **ESP32-S3、DIO/40MHz、4MB 地址范围、无 PSRAM、原生 USB Serial/JTAG 控制台**。这是保守启动配置，不表示实物只有 4MB Flash 或没有 PSRAM。厂商资料标称 16MB Flash、8MB PSRAM。
 - 分区仅含 NVS、PHY 和 3MB factory 应用；不启用 OTA。本程序不初始化 Wi-Fi/Bluetooth，不实现网页、RTC、录音或外接模块。
 
@@ -32,7 +32,7 @@ idf.py -B build/diagnostics-v2 -DIDF_TARGET=esp32s3 build
 idf.py -B build/diagnostics-v2 size
 ```
 
-构建输出为 `build/diagnostics-v2/record_companion_s3_audio.bin`、引导程序和分区表。v1 产物仍在 `build/verified/`，接入时使用 v2 的完整产物，不混用版本。不要单独把应用二进制烧到地址 0；后续按 IDF 的完整 flash 参数下载。生成的 `sdkconfig`、构建缓存、原始日志不提交。
+构建输出为 `build/diagnostics-v2/record_companion_s3_audio.bin`、引导程序和分区表。v1 产物仍在 `build/verified/`，接入时使用 v2 的完整产物，不混用版本。不要单独把应用二进制烧到地址 0；后续按 IDF 的完整 flash 参数下载。生成的 `sdkconfig` 和构建缓存不提交。
 
 v2 使用同一锁文件，新增 `vendor/esp_gmf_io_file.c` 替换 GMF 0.7.6 的单个读取源文件：在两次 `fread` 后均检查错误，包括部分数据伴随错误，避免将读取失败标为文件结束。CMake 只替换此编译源，不修改依赖缓存；来源及许可随工程保留。
 

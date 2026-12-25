@@ -1,12 +1,14 @@
 # Record Companion 完整仓库交接
 
-项目所有者希望你直接接手整个项目，核对资料，规整目录，梳理任务和分工，并通过 Pull Request 提交。当前入口是 main，不再依赖旧交接分支。
+项目所有者希望接手者核对资料、规整目录、梳理任务和分工，并通过 Pull Request 提交。入口是 main，不依赖旧交接分支。
 
-## 首轮工作
+首轮整理已经完成：工程按专业归位，职责、优先级与依赖见 [TASKS.md](TASKS.md)，各模块做到哪一步见[证据状态总览](product/validation.md#证据状态总览)，本轮检查记录见 V025、V026。
+
+## 继续工作时
 
 1. 先读 AGENTS.md、README.md、TASKS.md、product/plan.md，再按需核对 product/decisions.md、product/interfaces.md 和 product/validation.md。
-2. 以现有工程和证据为基础，提出并实施目录、任务和职责改进，保留有效决定、来源、许可与验证边界。
-3. 核对固件、EDA、CAD、网页、项目级技能与 local/交接材料的路径、依赖和复现入口。
+2. 从 TASKS 的 P0 任务里选一项，保留有效决定、来源、许可与验证边界；“等仓库主人决定”的事项先不动。
+3. 改动状态时同时更新证据状态总览和对应的 V 编号。
 4. 从 main 创建工作分支，提交可审阅的 PR，说明实际变更、验证命令和未完成项。
 
 ## 工程范围
@@ -16,10 +18,11 @@
 | product/、features/ | 产品范围、决定、接口、验收及专项 |
 | firmware/simulator/ | 软件唯一主开发入口 |
 | firmware/simulations/ | 补充仿真与证据 |
-| firmware/prototypes/s3-audio-board/ | 音频验证固件及固定依赖 |
-| mechanical/、local/engineering/mechanical/ | L3 主线、V1–V3 历史研究与原生 SolidWorks 工程 |
-| local/engineering/electronics/ | HXB、PN7160、音频辅助工程 |
-| local/engineering/software/ | 历史仿真与完整测试夹具 |
+| firmware/prototypes/ | 音频板固件及固定依赖、音频辅助工程、HXB 外设 |
+| web/prototype/ | 本体与网页交互原型 |
+| mechanical/studies/、mechanical/archive/ | L3 主线与原生 SolidWorks 工程；V1–V3 历史研究 |
+| hardware/prototypes/ | PN7160 读卡器 EDA 与诊断 |
+| firmware/archive/ | 历史仿真与完整测试夹具 |
 | .agents/skills/ | 项目级技能快照、脚本、参考资料和本地接口修正 |
 | local/materials/、local/coordination/、local/archive/ | 材料观察、协作职责和历史资料 |
 
